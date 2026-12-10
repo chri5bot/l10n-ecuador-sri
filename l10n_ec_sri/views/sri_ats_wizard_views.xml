@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<odoo>
+    <record id="view_sri_ats_wizard_form" model="ir.ui.view">
+        <field name="name">l10n_ec.sri.ats.wizard.form</field>
+        <field name="model">l10n_ec.sri.ats.wizard</field>
+        <field name="arch" type="xml">
+            <form>
+                <field name="state" invisible="1" />
+                <div
+                    class="alert alert-info"
+                    role="alert"
+                    attrs="{'invisible': [('state', '!=', 'draft')]}"
+                >
+                    <span
+                    >The ATS is built from the posted vendor bills, invoices, credit and debit notes and withholdings of the month. Documents voided in the SRI portal are not reported. Review the file in the SRI DIMM before uploading it.</span>
+                </div>
+                <group attrs="{'invisible': [('state', '!=', 'draft')]}">
+                    <field name="company_id" groups="base.group_multi_company" />
+                    <field name="year" options="{'format': false}" />
+                    <field name="month" />
+                    <field name="payment_form" />
+                </group>
+                <group attrs="{'invisible': [('state', '!=', 'done')]}">
+                    <field name="file_name" />
+                    <field name="summary" />
+                </group>
+                <div
+                    class="alert alert-warning"
+                    role="alert"
+                    attrs="{'invisible': ['|', ('state', '!=', 'done'), ('warnings', '=', False)]}"
+                >
+                    <strong>Review:</strong>
+                    <field name="warnings" nolabel="1" />
+                </div>
+                <footer>
+                    <button
+                        name="action_export"
+                        type="object"
+                        string="Generate"
+                        class="btn-primary"
+                        data-hotkey="q"
+                        attrs="{'invisible': [('state', '!=', 'draft')]}"
+                    />
+                    <button
+                        name="action_download"
+                        type="object"
+                        string="Download"
+                        class="btn-primary"
+                        data-hotkey="q"
+                        attrs="{'invisible': [('state', '!=', 'done')]}"
+                    />
+                    <button string="Close" special="cancel" data-hotkey="x" />
+                </footer>
+            </form>
+        </field>
+    </record>
+
+    <record id="action_sri_ats_wizard" model="ir.actions.act_window">
+        <field name="name">Export ATS</field>
+        <field name="res_model">l10n_ec.sri.ats.wizard</field>
+        <field name="view_mode">form</field>
+        <field name="target">new</field>
+    </record>
+</odoo>

@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<odoo>
+    <record id="view_sri_certificate_tree" model="ir.ui.view">
+        <field name="name">l10n_ec.sri.certificate.tree</field>
+        <field name="model">l10n_ec.sri.certificate</field>
+        <field name="arch" type="xml">
+            <tree
+                decoration-danger="state == 'expired'"
+                decoration-warning="state == 'expiring'"
+                decoration-muted="not active"
+            >
+                <field name="name" />
+                <field name="company_id" groups="base.group_multi_company" />
+                <field name="ruc" />
+                <field name="valid_to" />
+                <field name="days_left" />
+                <field
+                    name="state"
+                    widget="badge"
+                    decoration-success="state == 'valid'"
+                    decoration-warning="state == 'expiring'"
+                    decoration-danger="state == 'expired'"
+                />
+                <field name="active" invisible="1" />
+            </tree>
+        </field>
+    </record>
+
+    <record id="view_sri_certificate_form" model="ir.ui.view">
+        <field name="name">l10n_ec.sri.certificate.form</field>
+        <field name="model">l10n_ec.sri.certificate</field>
+        <field name="arch" type="xml">
+            <form>
+                <header>
+                    <button
+                        name="action_rotate_encryption"
+                        type="object"
+                        string="Rotate certificate password encryption"
+                        groups="l10n_ec_sri.group_sri_manager"
+                        help="Re-encrypt the stored secrets with the current master key version."
+                    />
+                </header>
+                <sheet>
+                    <widget
+                        name="web_ribbon"
+                        title="Archived"
+                        bg_color="bg-danger"
+                        attrs="{'invisible': [('active', '=', True)]}"
+                    />
+                    <group>
+                        <group string="Certificate">
+                            <field name="active" invisible="1" />
+                            <field name="name" />
+                            <field
+                                name="company_id"
+                                groups="base.group_multi_company"
+                            />
+                            <field name="p12_file" filename="p12_filename" />
+                            <field name="p12_filename" invisible="1" />
+                            <field
+                                name="password"
+                                password="True"
+                                placeholder="Write-only: leave empty to keep the current one"
+                            />
+                        </group>
+                        <group string="Details">
+                            <field name="subject" />
+                            <field name="issuer" />
+                            <field name="serial_number" />
+                            <field name="ruc" />
+                            <field name="valid_from" />
+                            <field name="valid_to" />
+                            <field
+                                name="state"
+                                widget="badge"
+                                decoration-success="state == 'valid'"
+                                decoration-warning="state == 'expiring'"
+                                decoration-danger="state == 'expired'"
+                            />
+                            <field name="key_version" />
+                        </group>
+                    </group>
+                    <p class="text-muted">
+                        The password is encrypted with a key that lives outside the database
+                        and can never be read back. Only one certificate per company is
+                        active: activating this one archives the others.
+                    </p>
+                </sheet>
+                <div class="oe_chatter">
+                    <field name="message_ids" />
+                    <field name="activity_ids" />
+                </div>
+            </form>
+        </field>
+    </record>
+
+    <record id="action_sri_certificate_rotate" model="ir.actions.server">
+        <field name="name">Rotate certificate password encryption</field>
+        <field name="model_id" ref="model_l10n_ec_sri_certificate" />
+        <field name="binding_model_id" ref="model_l10n_ec_sri_certificate" />
+        <field name="binding_view_types">list,form</field>
+        <field name="groups_id" eval="[(4, ref('l10n_ec_sri.group_sri_manager'))]" />
+        <field name="state">code</field>
+        <field name="code">action = records.action_rotate_encryption()</field>
+    </record>
+
+    <record id="action_sri_certificate" model="ir.actions.act_window">
+        <field name="name">SRI Certificates</field>
+        <field name="res_model">l10n_ec.sri.certificate</field>
+        <field name="view_mode">tree,form</field>
+    </record>
+</odoo>

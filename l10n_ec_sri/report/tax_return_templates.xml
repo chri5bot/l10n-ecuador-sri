@@ -1,0 +1,169 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<odoo>
+    <!-- The printout follows the SRI forms, whose casilleros, labels and notes are in
+         Spanish, so it is written in Spanish on purpose (like the RIDE). -->
+    <template id="report_tax_return">
+        <t t-call="web.html_container">
+            <t t-foreach="docs" t-as="o">
+                <div
+                    class="article page taxreturn"
+                    t-translation="off"
+                    t-att-data-oe-model="o._name"
+                    t-att-data-oe-id="o.id"
+                    style="font-size: 10px; font-family: Arial, sans-serif;"
+                >
+                    <style>
+                        .taxreturn table { width: 100%; border-collapse: collapse; margin-bottom: 8px; }
+                        .taxreturn td, .taxreturn th { padding: 2px 4px; vertical-align: top; border-bottom: 1px solid #ccc; }
+                        .taxreturn th { background: #ddd; text-align: left; }
+                        .taxreturn .num { text-align: right; white-space: nowrap; }
+                        .taxreturn .sec { background: #eee; font-weight: bold; }
+                        .taxreturn .verify { color: #9c5700; font-weight: bold; }
+                        .taxreturn .typed { background: #fff2cc; }
+                        .taxreturn .small { font-size: 8px; }
+                    </style>
+                    <h2>
+                        <t
+                            t-if="o.form == '104'"
+                        >Formulario 104 - Declaración de IVA</t>
+                        <t
+                            t-else=""
+                        >Formulario 103 - Retenciones en la fuente del impuesto a la renta</t>
+                    </h2>
+                    <table>
+                        <tr>
+                            <td>
+                                <strong>Contribuyente:</strong>
+                                <span t-out="o.company_id.name" />
+                            </td>
+                            <td>
+                                <strong>RUC:</strong>
+                                <span t-out="o.company_id.vat" />
+                            </td>
+                            <td>
+                                <strong>Período:</strong>
+                                <span t-out="'%s-%s' % (o.year, o.month)" />
+                            </td>
+                            <td>
+                                <strong>Calculado:</strong>
+                                <span
+                                    t-out="o.computed_on"
+                                    t-options="{'widget': 'datetime'}"
+                                />
+                            </td>
+                        </tr>
+                    </table>
+                    <p class="small">
+                        Borrador calculado desde los comprobantes contabilizados del período; no es una declaración presentada.
+                        Los casilleros <span
+                        class="verify"
+                    >por verificar</span> son totales cuya fórmula no consta en un documento del SRI.
+                        Los valores <span
+                        class="typed"
+                    >ingresados manualmente</span> los digitó el contador.
+                    </p>
+                    <t t-foreach="o._report_sections()" t-as="block">
+                        <table>
+                            <thead>
+                                <tr class="sec">
+                                    <th colspan="4" t-out="block['title']" />
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <t t-foreach="block['rows']" t-as="line">
+                                    <tr>
+                                        <td style="width: 8%;">
+                                            <strong t-out="line.code" />
+                                        </td>
+                                        <td t-out="line.label" />
+                                        <td
+                                            t-attf-class="num #{'typed' if line.typed_in else ''}"
+                                        >
+                                            <span t-out="line.value_text" />
+                                        </td>
+                                        <td style="width: 12%;">
+                                            <span
+                                                t-if="line.unverified"
+                                                class="verify"
+                                            >por verificar</span>
+                                        </td>
+                                    </tr>
+                                </t>
+                            </tbody>
+                        </table>
+                    </t>
+                    <t t-if="o.code_ids">
+                        <table>
+                            <thead>
+                                <tr class="sec">
+                                    <th colspan="4">Detalle por código de retención</th>
+                                </tr>
+                                <tr>
+                                    <th>Código</th>
+                                    <th>Casillero</th>
+                                    <th class="num">Base imponible</th>
+                                    <th class="num">Valor retenido</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <t t-foreach="o.code_ids" t-as="code">
+                                    <tr>
+                                        <td t-out="code.code" />
+                                        <td t-out="code.casillero" />
+                                        <td class="num" t-out="'%.2f' % code.base" />
+                                        <td
+                                            class="num"
+                                            t-out="'%.2f' % code.withheld"
+                                        />
+                                    </tr>
+                                </t>
+                            </tbody>
+                        </table>
+                    </t>
+                    <t t-if="o.discrepancy_ids">
+                        <table>
+                            <thead>
+                                <tr class="sec">
+                                    <th
+                                        colspan="5"
+                                    >Diferencias con el ATS del mismo período</th>
+                                </tr>
+                                <tr>
+                                    <th>Concepto</th>
+                                    <th>Casilleros</th>
+                                    <th class="num">Formulario</th>
+                                    <th class="num">ATS</th>
+                                    <th class="num">Diferencia</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <t t-foreach="o.discrepancy_ids" t-as="item">
+                                    <tr>
+                                        <td t-out="item.kind_label" />
+                                        <td t-out="item.casilleros" />
+                                        <td
+                                            class="num"
+                                            t-out="'%.2f' % item.form_value"
+                                        />
+                                        <td
+                                            class="num"
+                                            t-out="'%.2f' % item.ats_value"
+                                        />
+                                        <td
+                                            class="num"
+                                            t-out="'%.2f' % item.difference"
+                                        />
+                                    </tr>
+                                </t>
+                            </tbody>
+                        </table>
+                    </t>
+                    <p t-if="o.warnings" class="small">
+                        <strong>Avisos:</strong>
+                        <span t-out="o.warnings" />
+                    </p>
+                </div>
+            </t>
+        </t>
+    </template>
+</odoo>

@@ -1,0 +1,362 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<odoo>
+    <record id="view_sri_tax_return_line_tree" model="ir.ui.view">
+        <field name="name">l10n_ec.sri.tax.return.line.tree</field>
+        <field name="model">l10n_ec.sri.tax.return.line</field>
+        <field name="arch" type="xml">
+            <tree
+                create="0"
+                delete="0"
+                editable="bottom"
+                limit="300"
+                decoration-bf="display_type == 'line_section'"
+                decoration-primary="display_type == 'line_section'"
+                decoration-warning="unverified"
+                decoration-info="kind == 'manual'"
+                decoration-muted="not display_type and not value and kind != 'manual'"
+            >
+                <field name="sequence" invisible="1" />
+                <field name="company_id" invisible="1" />
+                <field name="return_id" invisible="1" />
+                <field name="display_type" invisible="1" />
+                <field name="shown" invisible="1" />
+                <field name="section" optional="hide" />
+                <field name="code" readonly="1" />
+                <field
+                    name="display_label"
+                    string="Description"
+                    readonly="1"
+                    class="text-wrap"
+                />
+                <field name="value_text" string="Value" readonly="1" class="text-end" />
+                <field
+                    name="value"
+                    string="Manual"
+                    attrs="{'readonly': [('kind', '!=', 'manual')], 'invisible': [('kind', '!=', 'manual')]}"
+                />
+                <field name="kind" widget="badge" readonly="1" optional="hide" />
+                <field
+                    name="typed_in"
+                    attrs="{'readonly': [('kind', '!=', 'manual')]}"
+                    optional="hide"
+                />
+                <field name="unverified" readonly="1" optional="hide" />
+                <field
+                    name="move_line_count"
+                    string="Items"
+                    readonly="1"
+                    optional="hide"
+                />
+                <button
+                    name="action_drill_down"
+                    type="object"
+                    icon="fa-search"
+                    title="Journal items"
+                    attrs="{'invisible': [('move_line_count', '=', 0)]}"
+                />
+            </tree>
+        </field>
+    </record>
+
+    <record id="view_sri_tax_return_line_form" model="ir.ui.view">
+        <field name="name">l10n_ec.sri.tax.return.line.form</field>
+        <field name="model">l10n_ec.sri.tax.return.line</field>
+        <field name="arch" type="xml">
+            <form create="0" delete="0">
+                <sheet>
+                    <group>
+                        <group>
+                            <field name="return_id" />
+                            <field name="code" />
+                            <field name="concept" />
+                            <field name="label" />
+                            <field name="kind" />
+                        </group>
+                        <group>
+                            <field name="value_text" />
+                            <field
+                                name="typed_in"
+                                attrs="{'readonly': [('kind', '!=', 'manual')]}"
+                            />
+                            <field
+                                name="value"
+                                attrs="{'readonly': [('kind', '!=', 'manual')], 'invisible': [('kind', '!=', 'manual')]}"
+                            />
+                            <field name="unverified" />
+                        </group>
+                    </group>
+                    <field name="move_line_ids" readonly="1" />
+                </sheet>
+            </form>
+        </field>
+    </record>
+
+    <record id="view_sri_tax_return_line_search" model="ir.ui.view">
+        <field name="name">l10n_ec.sri.tax.return.line.search</field>
+        <field name="model">l10n_ec.sri.tax.return.line</field>
+        <field name="arch" type="xml">
+            <search>
+                <field name="code" />
+                <field name="label" />
+                <filter
+                    name="with_value"
+                    string="With a value"
+                    domain="['|', ('value', '!=', 0), ('typed_in', '=', True)]"
+                />
+                <filter
+                    name="manual"
+                    string="Manual input"
+                    domain="[('kind', '=', 'manual')]"
+                />
+                <filter
+                    name="unverified"
+                    string="To verify"
+                    domain="[('unverified', '=', True)]"
+                />
+                <group expand="0" string="Group By">
+                    <filter
+                        name="group_section"
+                        string="Section"
+                        context="{'group_by': 'section'}"
+                    />
+                    <filter
+                        name="group_kind"
+                        string="Kind"
+                        context="{'group_by': 'kind'}"
+                    />
+                </group>
+            </search>
+        </field>
+    </record>
+
+    <record id="view_sri_tax_return_tree" model="ir.ui.view">
+        <field name="name">l10n_ec.sri.tax.return.tree</field>
+        <field name="model">l10n_ec.sri.tax.return</field>
+        <field name="arch" type="xml">
+            <tree
+                decoration-success="crosscheck_state == 'ok'"
+                decoration-warning="crosscheck_state == 'differences'"
+                decoration-muted="state == 'draft'"
+            >
+                <field name="name" />
+                <field name="form" />
+                <field name="year" />
+                <field name="month" />
+                <field name="company_id" groups="base.group_multi_company" />
+                <field name="state" widget="badge" />
+                <field name="computed_on" />
+                <field name="crosscheck_state" widget="badge" />
+            </tree>
+        </field>
+    </record>
+
+    <record id="view_sri_tax_return_form" model="ir.ui.view">
+        <field name="name">l10n_ec.sri.tax.return.form</field>
+        <field name="model">l10n_ec.sri.tax.return</field>
+        <field name="arch" type="xml">
+            <form>
+                <header>
+                    <button
+                        name="action_compute"
+                        type="object"
+                        string="Calculate"
+                        class="btn-primary"
+                        data-hotkey="q"
+                    />
+                    <button
+                        name="action_cross_check"
+                        type="object"
+                        string="Check against the ATS"
+                        attrs="{'invisible': [('state', '=', 'draft')]}"
+                    />
+                    <button
+                        name="action_print_pdf"
+                        type="object"
+                        string="Print PDF"
+                        attrs="{'invisible': [('state', '=', 'draft')]}"
+                    />
+                    <button
+                        name="action_export_xlsx"
+                        type="object"
+                        string="Export XLSX"
+                        attrs="{'invisible': [('state', '=', 'draft')]}"
+                    />
+                    <field
+                        name="state"
+                        widget="statusbar"
+                        statusbar_visible="draft,computed"
+                    />
+                </header>
+                <sheet>
+                    <div class="oe_title">
+                        <h1>
+                            <field name="name" />
+                        </h1>
+                    </div>
+                    <group>
+                        <group>
+                            <field
+                                name="form"
+                                attrs="{'readonly': [('state', '=', 'computed')]}"
+                            />
+                            <field
+                                name="company_id"
+                                groups="base.group_multi_company"
+                                attrs="{'readonly': [('state', '=', 'computed')]}"
+                            />
+                            <field
+                                name="year"
+                                attrs="{'readonly': [('state', '=', 'computed')]}"
+                            />
+                            <field
+                                name="month"
+                                attrs="{'readonly': [('state', '=', 'computed')]}"
+                            />
+                        </group>
+                        <group>
+                            <field name="computed_on" />
+                        </group>
+                    </group>
+                    <div
+                        class="alert alert-warning"
+                        role="alert"
+                        attrs="{'invisible': [('unverified_codes', '=', False)]}"
+                    >
+                        <strong class="me-1">To verify:</strong>
+                        <span
+                        >these totals use a formula that no SRI document states (it is inferred from the layout of the form). Check them against the SRI portal before filing. The payment casilleros and counters are manual input: type them in.</span>
+                        <div>Casilleros: <field
+                            name="unverified_codes"
+                            class="fw-bold"
+                        /></div>
+                    </div>
+                    <div
+                        class="alert alert-info"
+                        role="alert"
+                        attrs="{'invisible': [('warnings', '=', False)]}"
+                    >
+                        <strong>Review:</strong>
+                        <field name="warnings" nolabel="1" />
+                    </div>
+                    <notebook>
+                        <page string="Casilleros" name="casilleros">
+                            <field name="show_all_lines" invisible="1" />
+                            <div
+                                class="mb-2"
+                                attrs="{'invisible': [('state', '=', 'draft')]}"
+                            >
+                                <button
+                                    name="action_show_all_lines"
+                                    type="object"
+                                    string="Show all casilleros"
+                                    class="btn-secondary"
+                                    attrs="{'invisible': [('show_all_lines', '=', True)]}"
+                                />
+                                <button
+                                    name="action_show_filled_lines"
+                                    type="object"
+                                    string="Show only the casilleros with a value"
+                                    class="btn-secondary"
+                                    attrs="{'invisible': [('show_all_lines', '=', False)]}"
+                                />
+                            </div>
+                            <field
+                                name="shown_line_ids"
+                                nolabel="1"
+                                attrs="{'invisible': [('show_all_lines', '=', True)]}"
+                            />
+                            <field
+                                name="all_line_ids"
+                                nolabel="1"
+                                attrs="{'invisible': [('show_all_lines', '=', False)]}"
+                            />
+                        </page>
+                        <page
+                            string="By retention code"
+                            name="codes"
+                            attrs="{'invisible': [('form', '!=', '103')]}"
+                        >
+                            <field name="code_ids" readonly="1">
+                                <tree>
+                                    <field name="code" />
+                                    <field name="casillero" />
+                                    <field name="base" />
+                                    <field name="withheld" />
+                                    <button
+                                        name="action_drill_down"
+                                        type="object"
+                                        icon="fa-search"
+                                        title="Journal items"
+                                    />
+                                </tree>
+                            </field>
+                        </page>
+                        <page string="ATS cross-check" name="crosscheck">
+                            <group>
+                                <field name="crosscheck_state" widget="badge" />
+                                <field name="crosschecked_on" />
+                            </group>
+                            <div
+                                class="alert alert-danger"
+                                role="alert"
+                                attrs="{'invisible': [('crosscheck_state', '!=', 'error')]}"
+                            >
+                                <field name="crosscheck_message" nolabel="1" />
+                            </div>
+                            <field
+                                name="discrepancy_ids"
+                                readonly="1"
+                                attrs="{'invisible': [('crosscheck_state', '=', 'error')]}"
+                            >
+                                <tree decoration-danger="difference != 0">
+                                    <field name="kind" />
+                                    <field name="casilleros" />
+                                    <field name="form_value" string="Form" />
+                                    <field name="ats_value" string="ATS" />
+                                    <field name="difference" />
+                                    <field name="detail" />
+                                </tree>
+                            </field>
+                        </page>
+                    </notebook>
+                </sheet>
+            </form>
+        </field>
+    </record>
+
+    <record id="view_sri_tax_return_search" model="ir.ui.view">
+        <field name="name">l10n_ec.sri.tax.return.search</field>
+        <field name="model">l10n_ec.sri.tax.return</field>
+        <field name="arch" type="xml">
+            <search>
+                <field name="name" />
+                <field name="company_id" groups="base.group_multi_company" />
+                <filter name="f104" string="Form 104" domain="[('form', '=', '104')]" />
+                <filter name="f103" string="Form 103" domain="[('form', '=', '103')]" />
+                <filter
+                    name="differences"
+                    string="Differences with the ATS"
+                    domain="[('crosscheck_state', '=', 'differences')]"
+                />
+                <group expand="0" string="Group By">
+                    <filter
+                        name="group_form"
+                        string="Form"
+                        context="{'group_by': 'form'}"
+                    />
+                    <filter
+                        name="group_year"
+                        string="Year"
+                        context="{'group_by': 'year'}"
+                    />
+                </group>
+            </search>
+        </field>
+    </record>
+
+    <record id="action_sri_tax_return" model="ir.actions.act_window">
+        <field name="name">SRI Tax Forms (104 / 103)</field>
+        <field name="res_model">l10n_ec.sri.tax.return</field>
+        <field name="view_mode">tree,form</field>
+    </record>
+</odoo>

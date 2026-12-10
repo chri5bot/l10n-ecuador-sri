@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<autorizacion>
+  <estado>AUTORIZADO</estado>
+  <numeroAutorizacion>1210202601179001234500110010020000000131234567819</numeroAutorizacion>
+  <fechaAutorizacion>2026-10-12T10:15:30-05:00</fechaAutorizacion>
+  <ambiente>PRODUCCION</ambiente>
+  <comprobante><![CDATA[<?xml version="1.0" encoding="UTF-8"?>
+<factura id="comprobante" version="2.0.0">
+  <infoTributaria>
+    <ambiente>1</ambiente>
+    <tipoEmision>1</tipoEmision>
+    <razonSocial>Proveedora de Pruebas S.A.</razonSocial>
+    <nombreComercial>Pruebas Insumos</nombreComercial>
+    <ruc>1790012345001</ruc>
+    <claveAcceso>1210202601179001234500110010020000000131234567819</claveAcceso>
+    <codDoc>01</codDoc>
+    <estab>001</estab>
+    <ptoEmi>002</ptoEmi>
+    <secuencial>000000013</secuencial>
+    <dirMatriz>Calle Falsa 456 y Calle Inventada, Quito</dirMatriz>
+  </infoTributaria>
+  <infoFactura>
+    <fechaEmision>12/10/2026</fechaEmision>
+    <dirEstablecimiento>Calle Inventada 12-34 y Calle Falsa, Quito</dirEstablecimiento>
+    <obligadoContabilidad>SI</obligadoContabilidad>
+    <tipoIdentificacionComprador>04</tipoIdentificacionComprador>
+    <razonSocialComprador>COMPRADOR DE PRUEBA S.A.</razonSocialComprador>
+    <identificacionComprador>1700000019001</identificacionComprador>
+    <totalSinImpuestos>100.00</totalSinImpuestos>
+    <totalDescuento>2.00</totalDescuento>
+    <totalConImpuestos>
+      <totalImpuesto>
+        <codigo>2</codigo>
+        <codigoPorcentaje>4</codigoPorcentaje>
+        <baseImponible>100.00</baseImponible>
+        <valor>15.00</valor>
+      </totalImpuesto>
+    </totalConImpuestos>
+    <propina>0.00</propina>
+    <importeTotal>115.00</importeTotal>
+    <moneda>DOLAR</moneda>
+  </infoFactura>
+  <detalles>
+    <detalle>
+      <codigoPrincipal>ITEM-1</codigoPrincipal>
+      <codigoAuxiliar>AUX-1</codigoAuxiliar>
+      <descripcion>Insumo de oficina 1 &amp; accesorios</descripcion>
+      <cantidad>4.00</cantidad>
+      <precioUnitario>25.50</precioUnitario>
+      <descuento>2.00</descuento>
+      <precioTotalSinImpuesto>100.00</precioTotalSinImpuesto>
+      <impuestos>
+        <impuesto>
+          <codigo>2</codigo>
+          <codigoPorcentaje>4</codigoPorcentaje>
+          <tarifa>15.00</tarifa>
+          <baseImponible>100.00</baseImponible>
+          <valor>15.00</valor>
+        </impuesto>
+      </impuestos>
+    </detalle>
+  </detalles>
+</factura>
+]]></comprobante>
+</autorizacion>

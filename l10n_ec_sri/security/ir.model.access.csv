@@ -1,0 +1,19 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_sri_certificate_manager,l10n_ec.sri.certificate manager,model_l10n_ec_sri_certificate,group_sri_manager,1,1,1,1
+access_sri_document_manager,l10n_ec.sri.document manager,model_l10n_ec_sri_document,group_sri_manager,1,1,1,1
+access_sri_document_invoice,l10n_ec.sri.document invoicing,model_l10n_ec_sri_document,account.group_account_invoice,1,0,0,0
+access_sri_message_manager,l10n_ec.sri.message manager,model_l10n_ec_sri_message,group_sri_manager,1,1,1,1
+access_sri_message_invoice,l10n_ec.sri.message invoicing,model_l10n_ec_sri_message,account.group_account_invoice,1,0,0,0
+access_sri_withhold_line_manager,l10n_ec.sri.withhold.line manager,model_l10n_ec_sri_withhold_line,group_sri_manager,1,1,1,1
+access_sri_withhold_line_invoice,l10n_ec.sri.withhold.line invoicing,model_l10n_ec_sri_withhold_line,account.group_account_invoice,1,0,0,0
+access_sri_withhold_wizard_invoice,l10n_ec.sri.withhold.wizard invoicing,model_l10n_ec_sri_withhold_wizard,account.group_account_invoice,1,1,1,1
+access_sri_withhold_wizard_line_invoice,l10n_ec.sri.withhold.wizard.line invoicing,model_l10n_ec_sri_withhold_wizard_line,account.group_account_invoice,1,1,1,1
+access_sri_reimbursement_invoice,l10n_ec.sri.reimbursement invoicing,model_l10n_ec_sri_reimbursement,account.group_account_invoice,1,1,1,1
+access_sri_reimbursement_tax_invoice,l10n_ec.sri.reimbursement.tax invoicing,model_l10n_ec_sri_reimbursement_tax,account.group_account_invoice,1,1,1,1
+access_sri_void_wizard_manager,l10n_ec.sri.void.wizard manager,model_l10n_ec_sri_void_wizard,group_sri_manager,1,1,1,1
+access_sri_ats_wizard_manager,l10n_ec.sri.ats.wizard accounting manager,model_l10n_ec_sri_ats_wizard,account.group_account_manager,1,1,1,1
+access_sri_tax_return_manager,l10n_ec.sri.tax.return accounting manager,model_l10n_ec_sri_tax_return,account.group_account_manager,1,1,1,1
+access_sri_tax_return_line_manager,l10n_ec.sri.tax.return.line accounting manager,model_l10n_ec_sri_tax_return_line,account.group_account_manager,1,1,0,0
+access_sri_tax_return_code_manager,l10n_ec.sri.tax.return.code accounting manager,model_l10n_ec_sri_tax_return_code,account.group_account_manager,1,0,0,0
+access_sri_tax_return_wizard_manager,l10n_ec.sri.tax.return.wizard accounting manager,model_l10n_ec_sri_tax_return_wizard,account.group_account_manager,1,1,1,1
+access_sri_tax_return_discrepancy_manager,l10n_ec.sri.tax.return.discrepancy accounting manager,model_l10n_ec_sri_tax_return_discrepancy,account.group_account_manager,1,0,0,0

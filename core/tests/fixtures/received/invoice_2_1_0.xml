@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<factura id="comprobante" version="2.1.0">
+  <infoTributaria>
+    <ambiente>1</ambiente>
+    <tipoEmision>1</tipoEmision>
+    <razonSocial>Proveedora de Pruebas S.A.</razonSocial>
+    <nombreComercial>Pruebas Insumos</nombreComercial>
+    <ruc>1790012345001</ruc>
+    <claveAcceso>1210202601179001234500110010020000000141234567814</claveAcceso>
+    <codDoc>01</codDoc>
+    <estab>001</estab>
+    <ptoEmi>002</ptoEmi>
+    <secuencial>000000014</secuencial>
+    <dirMatriz>Calle Falsa 456 y Calle Inventada, Quito</dirMatriz>
+  </infoTributaria>
+  <infoFactura>
+    <fechaEmision>12/10/2026</fechaEmision>
+    <dirEstablecimiento>Calle Inventada 12-34 y Calle Falsa, Quito</dirEstablecimiento>
+    <obligadoContabilidad>SI</obligadoContabilidad>
+    <tipoIdentificacionComprador>04</tipoIdentificacionComprador>
+    <razonSocialComprador>COMPRADOR DE PRUEBA S.A.</razonSocialComprador>
+    <identificacionComprador>1700000019001</identificacionComprador>
+    <totalSinImpuestos>95.00</totalSinImpuestos>
+    <totalDescuento>5.00</totalDescuento>
+    <totalConImpuestos>
+      <totalImpuesto>
+        <codigo>2</codigo>
+        <codigoPorcentaje>4</codigoPorcentaje>
+        <baseImponible>95.00</baseImponible>
+        <valor>14.25</valor>
+      </totalImpuesto>
+    </totalConImpuestos>
+    <propina>0.00</propina>
+    <importeTotal>109.25</importeTotal>
+    <moneda>DOLAR</moneda>
+  </infoFactura>
+  <detalles>
+    <detalle>
+      <codigoPrincipal>ITEM-1</codigoPrincipal>
+      <descripcion>Insumo de oficina 1 &amp; accesorios</descripcion>
+      <cantidad>1.00</cantidad>
+      <precioUnitario>80.00</precioUnitario>
+      <descuento>0.00</descuento>
+      <precioTotalSinImpuesto>80.00</precioTotalSinImpuesto>
+      <impuestos>
+        <impuesto>
+          <codigo>2</codigo>
+          <codigoPorcentaje>4</codigoPorcentaje>
+          <tarifa>15.00</tarifa>
+          <baseImponible>80.00</baseImponible>
+          <valor>12.00</valor>
+        </impuesto>
+      </impuestos>
+    </detalle>
+    <detalle>
+      <codigoPrincipal>ITEM-2</codigoPrincipal>
+      <descripcion>Insumo de oficina 2 &amp; accesorios</descripcion>
+      <cantidad>2.00</cantidad>
+      <precioUnitario>10.00</precioUnitario>
+      <descuento>5.00</descuento>
+      <precioTotalSinImpuesto>15.00</precioTotalSinImpuesto>
+      <impuestos>
+        <impuesto>
+          <codigo>2</codigo>
+          <codigoPorcentaje>4</codigoPorcentaje>
+          <tarifa>15.00</tarifa>
+          <baseImponible>15.00</baseImponible>
+          <valor>2.25</valor>
+        </impuesto>
+      </impuestos>
+    </detalle>
+  </detalles>
+</factura>

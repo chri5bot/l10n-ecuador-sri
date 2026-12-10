@@ -1,0 +1,211 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<odoo>
+    <record id="view_sri_document_tree" model="ir.ui.view">
+        <field name="name">l10n_ec.sri.document.tree</field>
+        <field name="model">l10n_ec.sri.document</field>
+        <field name="arch" type="xml">
+            <tree
+                create="0"
+                decoration-danger="state in ('rejected', 'not_authorized')"
+                decoration-success="state == 'authorized'"
+                decoration-muted="state == 'voided'"
+                decoration-warning="needs_review"
+            >
+                <field name="move_id" />
+                <field name="doc_type" />
+                <field name="access_key" />
+                <field name="environment" optional="show" />
+                <field name="state" widget="badge" />
+                <field name="attempts" optional="hide" />
+                <field name="authorization_date" />
+                <field name="voided_date" optional="hide" />
+                <field name="needs_review" optional="show" />
+                <field name="company_id" groups="base.group_multi_company" />
+            </tree>
+        </field>
+    </record>
+
+    <record id="view_sri_document_form" model="ir.ui.view">
+        <field name="name">l10n_ec.sri.document.form</field>
+        <field name="model">l10n_ec.sri.document</field>
+        <field name="arch" type="xml">
+            <form create="0">
+                <header>
+                    <button
+                        name="action_send"
+                        type="object"
+                        string="Send to SRI"
+                        class="btn-primary"
+                        attrs="{'invisible': [('state', '!=', 'signed')]}"
+                    />
+                    <button
+                        name="action_check"
+                        type="object"
+                        string="Check authorization"
+                        attrs="{'invisible': [('state', 'not in', ('sent', 'pending', 'error_transient'))]}"
+                    />
+                    <button
+                        name="action_retry"
+                        type="object"
+                        string="Retry (same key)"
+                        attrs="{'invisible': [('state', 'not in', ('rejected', 'not_authorized'))]}"
+                    />
+                    <button
+                        name="action_download_xml"
+                        type="object"
+                        string="Download XML"
+                    />
+                    <button
+                        name="action_regenerate_ride"
+                        type="object"
+                        string="Regenerate RIDE"
+                        attrs="{'invisible': [('state', '!=', 'authorized')]}"
+                    />
+                    <button
+                        name="action_open_void_wizard"
+                        type="object"
+                        string="Mark as voided in SRI"
+                        groups="l10n_ec_sri.group_sri_manager"
+                        attrs="{'invisible': [('state', '!=', 'authorized')]}"
+                    />
+                    <field
+                        name="state"
+                        widget="statusbar"
+                        statusbar_visible="signed,sent,authorized"
+                    />
+                </header>
+                <sheet>
+                    <div
+                        class="alert alert-danger"
+                        role="alert"
+                        attrs="{'invisible': [('needs_review', '=', False)]}"
+                    >
+                        This document needs attention. See the SRI messages below.
+                    </div>
+                    <group>
+                        <group>
+                            <field name="move_id" />
+                            <field name="doc_type" />
+                            <field name="environment" />
+                            <field name="access_key" />
+                            <field name="needs_review" />
+                        </group>
+                        <group>
+                            <field name="authorization_number" />
+                            <field name="authorization_date" />
+                            <field name="attempts" />
+                            <field name="since" />
+                            <field name="last_attempt_at" />
+                            <field name="next_attempt_at" />
+                            <field
+                                name="certificate_id"
+                                groups="l10n_ec_sri.group_sri_manager"
+                            />
+                            <field
+                                name="ride_state"
+                                attrs="{'invisible': [('state', '!=', 'authorized')]}"
+                            />
+                            <field
+                                name="ride_attempts"
+                                attrs="{'invisible': [('ride_attempts', '=', 0)]}"
+                            />
+                            <field
+                                name="ride_error"
+                                attrs="{'invisible': [('ride_error', '=', False)]}"
+                            />
+                            <field
+                                name="ride_next_attempt_at"
+                                attrs="{'invisible': [('ride_next_attempt_at', '=', False)]}"
+                            />
+                            <field
+                                name="email_sent"
+                                attrs="{'invisible': [('state', '!=', 'authorized')]}"
+                            />
+                        </group>
+                    </group>
+                    <group
+                        string="Voiding"
+                        attrs="{'invisible': [('state', '!=', 'voided')]}"
+                    >
+                        <field name="voided_date" />
+                        <field name="voided_by" />
+                        <field name="voided_reference" />
+                    </group>
+                    <notebook>
+                        <page string="SRI Messages" name="messages">
+                            <field name="sri_message_ids">
+                                <tree decoration-muted="not current">
+                                    <field name="create_date" />
+                                    <field name="source" />
+                                    <field name="identifier" />
+                                    <field name="message" class="o_list_text" />
+                                    <field name="additional_info" />
+                                    <field name="classification" />
+                                    <field name="recommended_action" />
+                                    <field name="current" invisible="1" />
+                                </tree>
+                            </field>
+                        </page>
+                    </notebook>
+                </sheet>
+            </form>
+        </field>
+    </record>
+
+    <record id="view_sri_document_search" model="ir.ui.view">
+        <field name="name">l10n_ec.sri.document.search</field>
+        <field name="model">l10n_ec.sri.document</field>
+        <field name="arch" type="xml">
+            <search>
+                <field name="access_key" />
+                <field name="move_id" />
+                <field name="authorization_number" />
+                <filter
+                    string="Rejected"
+                    name="rejected"
+                    domain="[('state', 'in', ('rejected', 'not_authorized'))]"
+                />
+                <filter
+                    string="In process"
+                    name="in_process"
+                    domain="[('state', 'in', ('signed', 'sent', 'pending', 'error_transient'))]"
+                />
+                <filter
+                    string="Authorized"
+                    name="authorized"
+                    domain="[('state', '=', 'authorized')]"
+                />
+                <filter
+                    string="Voided"
+                    name="voided"
+                    domain="[('state', '=', 'voided')]"
+                />
+                <filter
+                    string="Needs review"
+                    name="needs_review"
+                    domain="[('needs_review', '=', True)]"
+                />
+                <group expand="0" string="Group By">
+                    <filter
+                        string="Status"
+                        name="group_state"
+                        context="{'group_by': 'state'}"
+                    />
+                    <filter
+                        string="Document type"
+                        name="group_type"
+                        context="{'group_by': 'doc_type'}"
+                    />
+                </group>
+            </search>
+        </field>
+    </record>
+
+    <record id="action_sri_document" model="ir.actions.act_window">
+        <field name="name">SRI Documents</field>
+        <field name="res_model">l10n_ec.sri.document</field>
+        <field name="view_mode">tree,form</field>
+        <field name="search_view_id" ref="view_sri_document_search" />
+        <field name="context">{'search_default_needs_review': 0}</field>
+    </record>
+</odoo>

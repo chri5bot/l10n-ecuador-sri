@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<factura id="comprobante" version="1.1.0">
+  <infoTributaria>
+    <ambiente>1</ambiente>
+    <tipoEmision>1</tipoEmision>
+    <razonSocial>Empresa de Pruebas S.A.</razonSocial>
+    <nombreComercial>Empresa Pruebas</nombreComercial>
+    <ruc>1799000012001</ruc>
+    <claveAcceso>1210202601179900001200110010020000000151234567810</claveAcceso>
+    <codDoc>01</codDoc>
+    <estab>001</estab>
+    <ptoEmi>002</ptoEmi>
+    <secuencial>000000015</secuencial>
+    <dirMatriz>Calle Falsa 123 y Av. Perú, Quito</dirMatriz>
+    <agenteRetencion>1</agenteRetencion>
+    <contribuyenteRimpe>CONTRIBUYENTE RÉGIMEN RIMPE</contribuyenteRimpe>
+  </infoTributaria>
+  <infoFactura>
+    <fechaEmision>12/10/2026</fechaEmision>
+    <dirEstablecimiento>Calle Inventada S/N y Calle Falsa</dirEstablecimiento>
+    <contribuyenteEspecial>5368</contribuyenteEspecial>
+    <obligadoContabilidad>SI</obligadoContabilidad>
+    <tipoIdentificacionComprador>04</tipoIdentificacionComprador>
+    <razonSocialComprador>PRUEBAS SERVICIO DE RENTAS INTERNAS</razonSocialComprador>
+    <identificacionComprador>1700000019001</identificacionComprador>
+    <direccionComprador>Calle Falsa y Calle Inventada</direccionComprador>
+    <totalSinImpuestos>893.21</totalSinImpuestos>
+    <totalDescuento>50.00</totalDescuento>
+    <totalConImpuestos>
+      <totalImpuesto>
+        <codigo>2</codigo>
+        <codigoPorcentaje>4</codigoPorcentaje>
+        <baseImponible>850.00</baseImponible>
+        <valor>127.50</valor>
+      </totalImpuesto>
+      <totalImpuesto>
+        <codigo>2</codigo>
+        <codigoPorcentaje>0</codigoPorcentaje>
+        <baseImponible>43.21</baseImponible>
+        <valor>0.00</valor>
+      </totalImpuesto>
+    </totalConImpuestos>
+    <propina>0.00</propina>
+    <importeTotal>1020.71</importeTotal>
+    <moneda>DOLAR</moneda>
+    <pagos>
+      <pago>
+        <formaPago>01</formaPago>
+        <total>500.00</total>
+      </pago>
+      <pago>
+        <formaPago>20</formaPago>
+        <total>520.71</total>
+        <plazo>30</plazo>
+        <unidadTiempo>dias</unidadTiempo>
+      </pago>
+    </pagos>
+  </infoFactura>
+  <detalles>
+    <detalle>
+      <codigoPrincipal>LAP-14</codigoPrincipal>
+      <codigoAuxiliar>7861234567890</codigoAuxiliar>
+      <descripcion>Laptop 14" Pro &amp; accesorios &lt;promoción&gt;</descripcion>
+      <cantidad>2.00</cantidad>
+      <precioUnitario>450.00</precioUnitario>
+      <descuento>50.00</descuento>
+      <precioTotalSinImpuesto>850.00</precioTotalSinImpuesto>
+      <impuestos>
+        <impuesto>
+          <codigo>2</codigo>
+          <codigoPorcentaje>4</codigoPorcentaje>
+          <tarifa>15.00</tarifa>
+          <baseImponible>850.00</baseImponible>
+          <valor>127.50</valor>
+        </impuesto>
+      </impuestos>
+    </detalle>
+    <detalle>
+      <codigoPrincipal>SRV-200</codigoPrincipal>
+      <descripcion>Servicio de instalación y soporte</descripcion>
+      <cantidad>3.50</cantidad>
+      <precioUnitario>12.345678</precioUnitario>
+      <descuento>0.00</descuento>
+      <precioTotalSinImpuesto>43.21</precioTotalSinImpuesto>
+      <impuestos>
+        <impuesto>
+          <codigo>2</codigo>
+          <codigoPorcentaje>0</codigoPorcentaje>
+          <tarifa>0.00</tarifa>
+          <baseImponible>43.21</baseImponible>
+          <valor>0.00</valor>
+        </impuesto>
+      </impuestos>
+    </detalle>
+  </detalles>
+  <infoAdicional>
+    <campoAdicional nombre="Email">compras@example.com</campoAdicional>
+    <campoAdicional nombre="Dirección">Calle Falsa 1-47 y Calle Inventada</campoAdicional>
+    <campoAdicional nombre="RUC Proveedor">1790012345001</campoAdicional>
+  </infoAdicional>
+</factura>

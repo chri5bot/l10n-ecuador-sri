@@ -1,0 +1,368 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<odoo>
+    <record id="action_report_ride" model="ir.actions.report">
+        <field name="name">RIDE (SRI)</field>
+        <field name="model">account.move</field>
+        <field name="report_type">qweb-pdf</field>
+        <field name="report_name">l10n_ec_sri.report_ride_document</field>
+        <field name="report_file">l10n_ec_sri.report_ride_document</field>
+        <field
+            name="print_report_name"
+        >'RIDE-%s' % (object.name or 'draft').replace('/', '-')</field>
+        <field name="binding_model_id" ref="account.model_account_move" />
+        <field name="binding_type">report</field>
+        <field name="paperformat_id" ref="base.paperformat_euro" />
+    </record>
+
+    <template id="report_ride_document">
+        <t t-call="web.html_container">
+            <t t-foreach="docs" t-as="o">
+                <t t-set="r" t-value="rides[o.id]" />
+                <div
+                    class="article page ride"
+                    t-translation="off"
+                    t-att-data-oe-model="o._name"
+                    t-att-data-oe-id="o.id"
+                    style="font-size: 10px; font-family: Arial, sans-serif;"
+                >
+                    <style>
+                        .ride table { width: 100%; border-collapse: collapse; }
+                        .ride td, .ride th { padding: 2px 4px; vertical-align: top; }
+                        .ride .box { border: 1px solid #000; border-radius: 6px; padding: 6px; }
+                        .ride .grid th { border: 1px solid #000; background: #eee; text-align: center; }
+                        .ride .grid td { border: 1px solid #000; }
+                        .ride .num { text-align: right; }
+                        .ride .small { font-size: 8px; }
+                    </style>
+                    <table>
+                        <tr>
+                            <td style="width: 50%;">
+                                <div class="box">
+                                    <div style="font-size: 14px;">
+                                        <strong t-esc="r['issuer']['legal_name']" />
+                                    </div>
+                                    <div t-if="r['issuer']['trade_name']">
+                                        <strong t-esc="r['issuer']['trade_name']" />
+                                    </div>
+                                    <div>
+                                        <strong>Dirección Matriz:</strong>
+                                        <span t-esc="r['issuer']['main_address']" />
+                                    </div>
+                                    <div t-if="r['issuer']['address']">
+                                        <strong>Dirección Sucursal:</strong>
+                                        <span t-esc="r['issuer']['address']" />
+                                    </div>
+                                    <div t-if="r['issuer']['especial']">
+                                        <strong>Contribuyente Especial Nro.</strong>
+                                        <span t-esc="r['issuer']['especial']" />
+                                    </div>
+                                    <div>
+                                        <strong>OBLIGADO A LLEVAR CONTABILIDAD:</strong>
+                                        <span t-esc="r['issuer']['obligado']" />
+                                    </div>
+                                    <div t-if="r['issuer']['agente']"><strong
+                                    >Agente de Retención</strong> Resolución No. <span
+                                        t-esc="r['issuer']['agente']"
+                                    /></div>
+                                    <div t-if="r['issuer']['rimpe']">
+                                        <strong t-esc="r['issuer']['rimpe']" />
+                                    </div>
+                                    <div t-if="r['issuer']['gran_contribuyente']">
+                                        <strong>Gran Contribuyente</strong>
+                                        <span
+                                            t-esc="r['issuer']['gran_contribuyente']"
+                                        />
+                                    </div>
+                                </div>
+                            </td>
+                            <td style="width: 50%;">
+                                <div class="box">
+                                    <div>
+                                        <strong>R.U.C.:</strong>
+                                        <span t-esc="r['issuer']['ruc']" />
+                                    </div>
+                                    <div style="font-size: 14px;">
+                                        <strong t-esc="r['title']" />
+                                    </div>
+                                    <div>No. <span t-esc="r['number']" /></div>
+                                    <div>
+                                        <strong>NÚMERO DE AUTORIZACIÓN</strong>
+                                    </div>
+                                    <div
+                                        t-if="r['authorization_number']"
+                                        t-esc="r['authorization_number']"
+                                    />
+                                    <div t-else="">SIN AUTORIZAR</div>
+                                    <div t-if="r['authorization_date']">
+                                        <strong>FECHA Y HORA DE AUTORIZACIÓN:</strong>
+                                        <span t-esc="r['authorization_date']" />
+                                    </div>
+                                    <div>
+                                        <strong>AMBIENTE:</strong>
+                                        <span t-esc="r['environment']" />
+                                    </div>
+                                    <div>
+                                        <strong>EMISIÓN:</strong>
+                                        <span t-esc="r['emission']" />
+                                    </div>
+                                    <div>
+                                        <strong>CLAVE DE ACCESO</strong>
+                                    </div>
+                                    <img
+                                        t-att-src="'data:image/png;base64,%s' % r['barcode']"
+                                        style="width: 100%; height: 40px;"
+                                    />
+                                    <div class="small" t-esc="r['access_key']" />
+                                </div>
+                            </td>
+                        </tr>
+                    </table>
+                    <div class="box ride-party" style="margin-top: 6px;">
+                        <table>
+                            <tr>
+                                <td>
+                                    <strong>
+                                        <t
+                                        t-if="r['kind'] == 'liquidacionCompra'"
+                                    >Proveedor: </t>Razón Social / Nombres y Apellidos:
+                                    </strong>
+                                    <span t-esc="r['buyer']['name']" />
+                                </td>
+                                <td><strong t-esc="r['buyer']['id_type']" />: <span
+                                    t-esc="r['buyer']['identification']"
+                                /></td>
+                            </tr>
+                            <tr>
+                                <td>
+                                    <strong>Fecha de Emisión:</strong>
+                                    <span t-esc="r['issue_date']" />
+                                </td>
+                                <td t-if="r['buyer']['address']">
+                                    <strong>Dirección:</strong>
+                                    <span t-esc="r['buyer']['address']" />
+                                </td>
+                            </tr>
+                            <tr t-if="r['modified']">
+                                <td>
+                                    <strong>Comprobante que se modifica:</strong>
+                                    <span t-esc="r['modified']['type']" />
+                                    <span t-esc="r['modified']['number']" />
+                                </td>
+                                <td>
+                                    <strong
+                                    >Fecha de emisión (comprobante a modificar):</strong>
+                                    <span t-esc="r['modified']['date']" />
+                                </td>
+                            </tr>
+                            <tr t-if="r['reason']">
+                                <td colspan="2">
+                                    <strong>Razón de modificación:</strong>
+                                    <span t-esc="r['reason']" />
+                                </td>
+                            </tr>
+                        </table>
+                    </div>
+                    <table
+                        class="grid"
+                        style="margin-top: 6px;"
+                        t-if="r['withholding']"
+                    >
+                        <thead>
+                            <tr>
+                                <th>Comprobante</th>
+                                <th>Número</th>
+                                <th>Fecha de Emisión</th>
+                                <th>Ejercicio Fiscal</th>
+                                <th>Base Imponible para la Retención</th>
+                                <th>Impuesto</th>
+                                <th>Código</th>
+                                <th>% Retención</th>
+                                <th>Valor Retenido</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr t-foreach="r['withholding']['rows']" t-as="row">
+                                <td t-esc="row['document']" />
+                                <td t-esc="row['number']" />
+                                <td t-esc="row['date']" />
+                                <td t-esc="row['period']" />
+                                <td class="num" t-esc="row['base']" />
+                                <td t-esc="row['tax']" />
+                                <td t-esc="row['code']" />
+                                <td class="num" t-esc="row['rate']" />
+                                <td class="num" t-esc="row['amount']" />
+                            </tr>
+                        </tbody>
+                    </table>
+                    <table class="grid" style="margin-top: 6px;" t-if="r['lines']">
+                        <thead>
+                            <tr>
+                                <th>Cod. Principal</th>
+                                <th>Cant.</th>
+                                <th>Descripción</th>
+                                <th>Precio Unitario</th>
+                                <th>Descuento</th>
+                                <th>Precio Total</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr t-foreach="r['lines']" t-as="line">
+                                <td t-esc="line['code']" />
+                                <td class="num" t-esc="line['quantity']" />
+                                <td t-esc="line['description']" />
+                                <td class="num" t-esc="line['unit_price']" />
+                                <td class="num" t-esc="line['discount']" />
+                                <td class="num" t-esc="line['total']" />
+                            </tr>
+                        </tbody>
+                    </table>
+                    <table
+                        class="grid"
+                        style="margin-top: 6px;"
+                        t-if="r['reimbursement']"
+                    >
+                        <thead>
+                            <tr>
+                                <th colspan="7">Documentos reembolsados</th>
+                            </tr>
+                            <tr>
+                                <th>Comprobante</th>
+                                <th>Número</th>
+                                <th>Fecha de Emisión</th>
+                                <th>Proveedor</th>
+                                <th>Autorización</th>
+                                <th>Base Imponible</th>
+                                <th>Impuesto</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr t-foreach="r['reimbursement']['rows']" t-as="row">
+                                <td t-esc="row['document']" />
+                                <td t-esc="row['number']" />
+                                <td t-esc="row['date']" />
+                                <td><t t-esc="row['supplier_id_type']" />: <t
+                                    t-esc="row['supplier_identification']"
+                                /></td>
+                                <td t-esc="row['authorization']" />
+                                <td class="num" t-esc="row['base']" />
+                                <td class="num" t-esc="row['tax']" />
+                            </tr>
+                            <tr>
+                                <td colspan="6">
+                                    <strong
+                                    >TOTAL COMPROBANTES DE REEMBOLSO (base + impuesto)</strong>
+                                </td>
+                                <td class="num">
+                                    <strong t-esc="r['reimbursement']['total']" />
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                    <table class="grid" style="margin-top: 6px;" t-if="r['motives']">
+                        <thead>
+                            <tr>
+                                <th>Razón de la modificación</th>
+                                <th>Valor</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr t-foreach="r['motives']" t-as="motive">
+                                <td t-esc="motive[0]" />
+                                <td class="num" t-esc="motive[1]" />
+                            </tr>
+                        </tbody>
+                    </table>
+                    <table style="margin-top: 6px;">
+                        <tr>
+                            <td style="width: 60%;">
+                                <table class="grid" t-if="r['additional']">
+                                    <thead>
+                                        <tr>
+                                            <th colspan="2">Información Adicional</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+                                        <tr t-foreach="r['additional']" t-as="extra">
+                                            <td t-esc="extra[0]" />
+                                            <td t-esc="extra[1]" />
+                                        </tr>
+                                    </tbody>
+                                </table>
+                                <table
+                                    class="grid"
+                                    style="margin-top: 6px;"
+                                    t-if="r['payments']"
+                                >
+                                    <thead>
+                                        <tr>
+                                            <th>Forma de pago</th>
+                                            <th>Valor</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+                                        <tr t-foreach="r['payments']" t-as="payment">
+                                            <td>
+                                                <span t-esc="payment['name']" />
+                                                <span
+                                                    t-if="payment['term']"
+                                                    t-esc="' (%s)' % payment['term']"
+                                                />
+                                            </td>
+                                            <td class="num" t-esc="payment['total']" />
+                                        </tr>
+                                    </tbody>
+                                </table>
+                            </td>
+                            <td class="ride-totals" style="width: 40%;">
+                                <table class="grid" t-if="r['withholding']">
+                                    <tr>
+                                        <td>
+                                            <strong>TOTAL RETENIDO</strong>
+                                        </td>
+                                        <td class="num">
+                                            <strong t-esc="r['total']" />
+                                        </td>
+                                    </tr>
+                                </table>
+                                <table class="grid" t-else="">
+                                    <tr t-foreach="r['subtotals']" t-as="row">
+                                        <td>
+                                            <strong t-esc="row[0]" />
+                                        </td>
+                                        <td class="num" t-esc="row[1]" />
+                                    </tr>
+                                    <tr t-if="r['discount'] is not None">
+                                        <td>
+                                            <strong>DESCUENTO</strong>
+                                        </td>
+                                        <td class="num" t-esc="r['discount']" />
+                                    </tr>
+                                    <tr t-foreach="r['taxes']" t-as="row">
+                                        <td>
+                                            <strong t-esc="row[0]" />
+                                        </td>
+                                        <td class="num" t-esc="row[1]" />
+                                    </tr>
+                                    <tr t-if="r['tip']">
+                                        <td>
+                                            <strong>PROPINA</strong>
+                                        </td>
+                                        <td class="num" t-esc="r['tip']" />
+                                    </tr>
+                                    <tr>
+                                        <td>
+                                            <strong>VALOR TOTAL</strong>
+                                        </td>
+                                        <td class="num">
+                                            <strong t-esc="r['total']" />
+                                        </td>
+                                    </tr>
+                                </table>
+                            </td>
+                        </tr>
+                    </table>
+                </div>
+            </t>
+        </t>
+    </template>
+</odoo>

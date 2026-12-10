@@ -1,0 +1,186 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<odoo>
+    <record id="view_picking_form_l10n_ec_sri" model="ir.ui.view">
+        <field name="name">stock.picking.form.l10n_ec_sri</field>
+        <field name="model">stock.picking</field>
+        <field name="inherit_id" ref="stock.view_picking_form" />
+        <field name="arch" type="xml">
+            <xpath expr="//header" position="inside">
+                <field name="l10n_ec_sri_dispatch_enabled" invisible="1" />
+                <field name="l10n_ec_sri_dispatch_locked" invisible="1" />
+                <field name="l10n_ec_sri_document_id" invisible="1" />
+                <field name="l10n_ec_sri_state" invisible="1" />
+                <field name="l10n_ec_sri_needs_review" invisible="1" />
+                <button
+                    name="action_l10n_ec_sri_issue_dispatch"
+                    type="object"
+                    string="Issue Dispatch Guide"
+                    class="btn-primary"
+                    groups="stock.group_stock_user"
+                    attrs="{'invisible': ['|', '|', ('state', '!=', 'done'), ('l10n_ec_sri_dispatch_enabled', '=', False), ('l10n_ec_sri_document_id', '!=', False)]}"
+                />
+                <button
+                    name="action_l10n_ec_sri_send"
+                    type="object"
+                    string="Send to SRI"
+                    groups="stock.group_stock_user"
+                    attrs="{'invisible': [('l10n_ec_sri_state', '!=', 'signed')]}"
+                />
+                <button
+                    name="action_l10n_ec_sri_check"
+                    type="object"
+                    string="Check authorization"
+                    groups="stock.group_stock_user"
+                    attrs="{'invisible': [('l10n_ec_sri_state', 'not in', ('sent', 'pending', 'error_transient'))]}"
+                />
+                <button
+                    name="action_l10n_ec_sri_retry"
+                    type="object"
+                    string="Retry (same key)"
+                    class="btn-primary"
+                    groups="stock.group_stock_user"
+                    attrs="{'invisible': [('l10n_ec_sri_state', 'not in', ('rejected', 'not_authorized'))]}"
+                />
+                <button
+                    name="action_l10n_ec_sri_mark_voided"
+                    type="object"
+                    string="Mark as voided in SRI"
+                    groups="l10n_ec_sri.group_sri_manager"
+                    attrs="{'invisible': [('l10n_ec_sri_state', '!=', 'authorized')]}"
+                />
+                <button
+                    name="action_l10n_ec_sri_download_xml"
+                    type="object"
+                    string="Download XML"
+                    attrs="{'invisible': [('l10n_ec_sri_document_id', '=', False)]}"
+                />
+                <button
+                    name="action_l10n_ec_sri_regenerate_ride"
+                    type="object"
+                    string="Regenerate RIDE"
+                    groups="stock.group_stock_user"
+                    attrs="{'invisible': [('l10n_ec_sri_state', '!=', 'authorized')]}"
+                />
+            </xpath>
+            <xpath expr="//sheet" position="before">
+                <div
+                    class="alert alert-info mb-0"
+                    role="alert"
+                    attrs="{'invisible': [('l10n_ec_sri_state', '!=', 'voided')]}"
+                >
+                    <strong>SRI:</strong>
+                    <span
+                    >this dispatch guide was voided in the SRI portal. It keeps its number and access key and cannot be issued again.</span>
+                </div>
+                <div
+                    class="alert alert-danger mb-0"
+                    role="alert"
+                    attrs="{'invisible': [('l10n_ec_sri_needs_review', '=', False)]}"
+                >
+                    <strong>SRI:</strong> the dispatch guide needs attention.
+                    <field name="l10n_ec_sri_message_ids" nolabel="1" readonly="1">
+                    <tree>
+                        <field name="identifier" />
+                        <field name="message" class="o_list_text" />
+                        <field name="additional_info" />
+                        <field name="recommended_action" />
+                    </tree>
+                </field>
+                </div>
+            </xpath>
+            <xpath expr="//notebook" position="inside">
+                <page
+                    string="Dispatch Guide"
+                    name="l10n_ec_sri_dispatch"
+                    attrs="{'invisible': [('l10n_ec_sri_dispatch_enabled', '=', False)]}"
+                >
+                    <group>
+                        <group string="Transport">
+                            <field
+                                name="l10n_ec_sri_carrier_id"
+                                attrs="{'readonly': [('l10n_ec_sri_dispatch_locked', '=', True)]}"
+                            />
+                            <field
+                                name="l10n_ec_sri_plate"
+                                attrs="{'readonly': [('l10n_ec_sri_dispatch_locked', '=', True)]}"
+                            />
+                            <field
+                                name="l10n_ec_sri_transport_start"
+                                attrs="{'readonly': [('l10n_ec_sri_dispatch_locked', '=', True)]}"
+                            />
+                            <field
+                                name="l10n_ec_sri_transport_end"
+                                attrs="{'readonly': [('l10n_ec_sri_dispatch_locked', '=', True)]}"
+                            />
+                        </group>
+                        <group string="Transfer">
+                            <field
+                                name="l10n_ec_sri_transfer_reason"
+                                attrs="{'readonly': [('l10n_ec_sri_dispatch_locked', '=', True)]}"
+                            />
+                            <field
+                                name="l10n_ec_sri_route"
+                                attrs="{'readonly': [('l10n_ec_sri_dispatch_locked', '=', True)]}"
+                            />
+                            <field
+                                name="l10n_ec_sri_support_move_id"
+                                attrs="{'readonly': [('l10n_ec_sri_dispatch_locked', '=', True)]}"
+                            />
+                        </group>
+                    </group>
+                    <group
+                        string="SRI"
+                        attrs="{'invisible': [('l10n_ec_sri_document_id', '=', False)]}"
+                    >
+                        <group>
+                            <field name="l10n_ec_sri_dispatch_number" />
+                            <field name="l10n_ec_sri_dispatch_date" />
+                            <field
+                                name="l10n_ec_sri_state"
+                                widget="badge"
+                                decoration-success="l10n_ec_sri_state == 'authorized'"
+                                decoration-danger="l10n_ec_sri_state in ('rejected', 'not_authorized')"
+                                decoration-muted="l10n_ec_sri_state == 'voided'"
+                                decoration-warning="l10n_ec_sri_state in ('signed', 'sent', 'pending', 'error_transient')"
+                            />
+                            <field name="l10n_ec_sri_access_key" />
+                        </group>
+                        <group>
+                            <field name="l10n_ec_sri_authorization_number" />
+                            <field name="l10n_ec_sri_authorization_date" />
+                            <field
+                                name="l10n_ec_sri_ride_state"
+                                attrs="{'invisible': [('l10n_ec_sri_state', '!=', 'authorized')]}"
+                            />
+                        </group>
+                    </group>
+                </page>
+            </xpath>
+        </field>
+    </record>
+
+    <record id="view_picking_internal_search_l10n_ec_sri" model="ir.ui.view">
+        <field name="name">stock.picking.search.l10n_ec_sri</field>
+        <field name="model">stock.picking</field>
+        <field name="inherit_id" ref="stock.view_picking_internal_search" />
+        <field name="arch" type="xml">
+            <search position="inside">
+                <filter
+                    name="l10n_ec_sri_rejected"
+                    string="SRI Rejected"
+                    domain="[('l10n_ec_sri_state', 'in', ('rejected', 'not_authorized'))]"
+                />
+                <filter
+                    name="l10n_ec_sri_voided"
+                    string="SRI Voided"
+                    domain="[('l10n_ec_sri_state', '=', 'voided')]"
+                />
+                <filter
+                    name="l10n_ec_sri_waiting"
+                    string="SRI Pending"
+                    domain="[('l10n_ec_sri_state', 'in', ('signed', 'sent', 'pending', 'error_transient'))]"
+                />
+            </search>
+        </field>
+    </record>
+</odoo>

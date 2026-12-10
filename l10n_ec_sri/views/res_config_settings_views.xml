@@ -1,0 +1,172 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<odoo>
+    <record id="res_config_settings_view_form" model="ir.ui.view">
+        <field name="name">res.config.settings.view.form.inherit.l10n_ec_sri</field>
+        <field name="model">res.config.settings</field>
+        <field name="inherit_id" ref="account.res_config_settings_view_form" />
+        <field name="arch" type="xml">
+            <xpath expr="//div[@id='invoicing_settings']" position="after">
+                <field name="l10n_ec_sri_country_code" invisible="1" />
+                <h2
+                    attrs="{'invisible': [('l10n_ec_sri_country_code', '!=', 'EC')]}"
+                >Ecuador SRI</h2>
+                <div
+                    class="row mt16 o_settings_container"
+                    id="l10n_ec_sri_settings"
+                    attrs="{'invisible': [('l10n_ec_sri_country_code', '!=', 'EC')]}"
+                >
+                    <div
+                        class="col-12 col-lg-6 o_setting_box"
+                        id="l10n_ec_sri_environment_setting"
+                    >
+                        <div class="o_setting_left_pane" />
+                        <div class="o_setting_right_pane">
+                            <span class="o_form_label">SRI Environment</span>
+                            <div class="text-muted">
+                                Documents sent in the testing environment have no tax validity.
+                            </div>
+                            <div class="content-group mt16">
+                                <field
+                                    name="l10n_ec_sri_environment"
+                                    class="o_light_label"
+                                />
+                            </div>
+                            <div class="content-group" groups="base.group_system">
+                                <field name="l10n_ec_sri_dev_mode" />
+                                <label for="l10n_ec_sri_dev_mode" />
+                            </div>
+                        </div>
+                    </div>
+                    <div
+                        class="col-12 col-lg-6 o_setting_box"
+                        id="l10n_ec_sri_certificate_setting"
+                    >
+                        <div class="o_setting_left_pane" />
+                        <div class="o_setting_right_pane">
+                            <span class="o_form_label">Signing Certificate</span>
+                            <div class="text-muted">
+                                The .p12 certificate that signs your documents. Its password is
+                                stored encrypted with a key kept outside the database.
+                            </div>
+                            <div class="mt8">
+                                <button
+                                    name="%(l10n_ec_sri.action_sri_certificate)d"
+                                    type="action"
+                                    string="Manage certificates"
+                                    class="oe_link"
+                                    icon="fa-arrow-right"
+                                    groups="l10n_ec_sri.group_sri_manager"
+                                />
+                            </div>
+                        </div>
+                    </div>
+                    <div
+                        class="col-12 col-lg-6 o_setting_box"
+                        id="l10n_ec_sri_legends_setting"
+                    >
+                        <div class="o_setting_left_pane" />
+                        <div class="o_setting_right_pane">
+                            <span class="o_form_label">Tax Legends</span>
+                            <div class="text-muted">
+                                Printed on every document when they apply to the company.
+                            </div>
+                            <div class="content-group mt16">
+                                <div class="row mt8">
+                                    <label
+                                        class="col-lg-5 o_light_label"
+                                        for="l10n_ec_sri_agente_retencion"
+                                    />
+                                    <field name="l10n_ec_sri_agente_retencion" />
+                                </div>
+                                <div class="row mt8">
+                                    <label
+                                        class="col-lg-5 o_light_label"
+                                        for="l10n_ec_sri_contribuyente_especial"
+                                    />
+                                    <field name="l10n_ec_sri_contribuyente_especial" />
+                                </div>
+                                <div class="row mt8">
+                                    <label
+                                        class="col-lg-5 o_light_label"
+                                        for="l10n_ec_sri_rimpe"
+                                    />
+                                    <field name="l10n_ec_sri_rimpe" />
+                                </div>
+                                <div class="row mt8">
+                                    <label
+                                        class="col-lg-5 o_light_label"
+                                        for="l10n_ec_sri_gran_contribuyente"
+                                    />
+                                    <field name="l10n_ec_sri_gran_contribuyente" />
+                                </div>
+                                <div class="row mt8">
+                                    <label
+                                        class="col-lg-5 o_light_label"
+                                        for="l10n_ec_sri_obligado_contabilidad"
+                                    />
+                                    <field name="l10n_ec_sri_obligado_contabilidad" />
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div
+                        class="col-12 col-lg-6 o_setting_box"
+                        id="l10n_ec_sri_provider_setting"
+                    >
+                        <div class="o_setting_left_pane" />
+                        <div class="o_setting_right_pane">
+                            <span class="o_form_label">Provider RUC</span>
+                            <div class="text-muted">
+                                Sent as "RUC Proveedor" in the additional information of every document.
+                            </div>
+                            <div class="content-group mt16">
+                                <field
+                                    name="l10n_ec_sri_provider_ruc"
+                                    class="o_light_label"
+                                />
+                            </div>
+                        </div>
+                    </div>
+                    <div
+                        class="col-12 col-lg-6 o_setting_box"
+                        id="l10n_ec_sri_email_setting"
+                    >
+                        <div class="o_setting_left_pane">
+                            <field name="l10n_ec_sri_send_email" />
+                        </div>
+                        <div class="o_setting_right_pane">
+                            <label for="l10n_ec_sri_send_email" />
+                            <div class="text-muted">
+                                Email the RIDE (PDF) and the authorized XML to the customer.
+                            </div>
+                        </div>
+                    </div>
+                    <div
+                        class="col-12 col-lg-6 o_setting_box"
+                        id="l10n_ec_sri_withholding_rates_setting"
+                        groups="l10n_ec_sri.group_sri_manager"
+                    >
+                        <div class="o_setting_left_pane" />
+                        <div class="o_setting_right_pane">
+                            <span class="o_form_label">Withholding Rates</span>
+                            <div class="text-muted">
+                                The SRI rejects an income withholding whose rate differs from its
+                                table. Align the rates of the income withholding taxes that were
+                                never used on a posted entry; the used ones are listed.
+                            </div>
+                            <div class="mt8">
+                                <button
+                                    name="action_l10n_ec_sri_update_withholding_rates"
+                                    type="object"
+                                    string="Update withholding rates from SRI table"
+                                    class="oe_link"
+                                    icon="fa-arrow-right"
+                                />
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </xpath>
+        </field>
+    </record>
+</odoo>

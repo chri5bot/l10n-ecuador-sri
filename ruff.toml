@@ -1,0 +1,6 @@
+# Applies to the Odoo addons at the repository root; core/ has its own pyproject config.
+# Odoo addons import their submodules for side effects (model registration).
+target-version = "py39"
+
+[lint.per-file-ignores]
+"__init__.py" = ["F401"]

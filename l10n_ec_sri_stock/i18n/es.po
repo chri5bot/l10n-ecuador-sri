@@ -1,0 +1,592 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* l10n_ec_sri_stock
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 16.0-20250909\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-10-13 12:10+0000\n"
+"PO-Revision-Date: 2026-10-13 12:10+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: es\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: l10n_ec_sri_stock
+#. odoo-python
+#: code:addons/l10n_ec_sri_stock/models/stock_picking.py:0
+#, python-format
+msgid "%s already has a dispatch guide. Use Retry if the SRI returned it."
+msgstr "%s ya tiene una guía de remisión. Use Reintentar si el SRI la devolvió."
+
+#. module: l10n_ec_sri_stock
+#: model:ir.actions.report,print_report_name:l10n_ec_sri_stock.action_report_ride_dispatch
+msgid "'RIDE-%s' % (object.l10n_ec_sri_dispatch_number or object.name)"
+msgstr "'RIDE-%s' % (object.l10n_ec_sri_dispatch_number or object.name)"
+
+#. module: l10n_ec_sri_stock
+#: model:mail.template,body_html:l10n_ec_sri_stock.mail_template_dispatch_authorized
+msgid ""
+"<div style=\"margin: 0px; padding: 0px;\">\n"
+"    <p>Dear <t t-out=\"object.partner_id.name or ''\">customer</t>,</p>\n"
+"    <p>\n"
+"        Attached are the authorized XML and the printable representation (RIDE) of\n"
+"        dispatch guide <strong t-out=\"object.l10n_ec_sri_dispatch_number or ''\">001-005-000000001</strong>\n"
+"        issued by <t t-out=\"object.company_id.name or ''\">the company</t> for your delivery\n"
+"        <t t-out=\"object.name or ''\">WH/OUT/00001</t>.\n"
+"    </p>\n"
+"    <p>Authorization number: <strong t-out=\"object.l10n_ec_sri_authorization_number or ''\">123</strong></p>\n"
+"    <p>Thank you for your business.</p>\n"
+"</div>\n"
+"        "
+msgstr ""
+"<div style=\"margin: 0px; padding: 0px;\">\n"
+"    <p>Estimado/a <t t-out=\"object.partner_id.name or ''\">cliente</t>,</p>\n"
+"    <p>\n"
+"        Adjuntamos el XML autorizado y la representación impresa (RIDE) de la\n"
+"        guía de remisión <strong t-out=\"object.l10n_ec_sri_dispatch_number or ''\">001-005-000000001</strong>\n"
+"        emitida por <t t-out=\"object.company_id.name or ''\">la compañía</t> para su entrega\n"
+"        <t t-out=\"object.name or ''\">WH/OUT/00001</t>.\n"
+"    </p>\n"
+"    <p>Número de autorización: <strong t-out=\"object.l10n_ec_sri_authorization_number or ''\">123</strong></p>\n"
+"    <p>Gracias por su preferencia.</p>\n"
+"</div>\n"
+"        "
+
+#. module: l10n_ec_sri_stock
+#: model_terms:ir.ui.view,arch_db:l10n_ec_sri_stock.view_picking_form_l10n_ec_sri
+msgid "<strong>SRI:</strong> the dispatch guide needs attention."
+msgstr "<strong>SRI:</strong> la guía de remisión necesita atención."
+
+#. module: l10n_ec_sri_stock
+#: model:ir.model.constraint,message:l10n_ec_sri_stock.constraint_l10n_ec_sri_document_picking_unique
+msgid "A delivery has at most one SRI document."
+msgstr "Una entrega tiene como máximo un documento del SRI."
+
+#. module: l10n_ec_sri_stock
+#: model:ir.model.fields,help:l10n_ec_sri_stock.field_stock_picking__l10n_ec_sri_needs_review
+msgid ""
+"A person must look at this document: the SRI rejected it or the automatic "
+"process cannot continue."
+msgstr "Una persona debe revisar este documento: el SRI lo rechazó o el proceso automático no puede continuar."
+
+#. module: l10n_ec_sri_stock
+#: model:ir.model.fields,field_description:l10n_ec_sri_stock.field_stock_picking__l10n_ec_sri_access_key
+msgid "Access Key"
+msgstr "Clave de acceso"
+
+#. module: l10n_ec_sri_stock
+#: model:ir.model.constraint,message:l10n_ec_sri_stock.constraint_l10n_ec_sri_document_has_source
+msgid "An SRI document needs the record it was issued from."
+msgstr "Un documento del SRI necesita el registro desde el que se emitió."
+
+#. module: l10n_ec_sri_stock
+#: model:ir.model.fields,field_description:l10n_ec_sri_stock.field_stock_picking__l10n_ec_sri_authorization_date
+msgid "Authorization Date"
+msgstr "Fecha de autorización"
+
+#. module: l10n_ec_sri_stock
+#: model:ir.model.fields,field_description:l10n_ec_sri_stock.field_stock_picking__l10n_ec_sri_authorization_number
+msgid "Authorization Number"
+msgstr "Número de autorización"
+
+#. module: l10n_ec_sri_stock
+#: model:ir.model.fields,field_description:l10n_ec_sri_stock.field_stock_picking__l10n_ec_sri_carrier_id
+msgid "Carrier"
+msgstr "Transportista"
+
+#. module: l10n_ec_sri_stock
+#: model_terms:ir.ui.view,arch_db:l10n_ec_sri_stock.view_picking_form_l10n_ec_sri
+msgid "Check authorization"
+msgstr "Consultar autorización"
+
+#. module: l10n_ec_sri_stock
+#. odoo-python
+#: code:addons/l10n_ec_sri_stock/models/mapping.py:0
+#, python-format
+msgid "Choose the carrier (transportista) of the dispatch guide."
+msgstr "Elija el transportista de la guía de remisión."
+
+#. module: l10n_ec_sri_stock
+#. odoo-python
+#: code:addons/l10n_ec_sri_stock/models/stock_picking.py:0
+#, python-format
+msgid ""
+"Company %s has no active SRI certificate. Upload the .p12 signature in "
+"Invoicing > Configuration > SRI Certificates before issuing electronic "
+"documents."
+msgstr "La compañía %s no tiene un certificado SRI activo. Cargue la firma .p12 en Facturación > Configuración > Certificados SRI antes de emitir comprobantes electrónicos."
+
+#. module: l10n_ec_sri_stock
+#: model:ir.model.fields,field_description:l10n_ec_sri_stock.field_stock_picking_type__l10n_ec_sri_emission
+msgid "Dispatch Emission Point"
+msgstr "Punto de emisión de guías"
+
+#. module: l10n_ec_sri_stock
+#: model:ir.model.fields,field_description:l10n_ec_sri_stock.field_stock_picking_type__l10n_ec_sri_entity
+msgid "Dispatch Entity"
+msgstr "Establecimiento de guías"
+
+#. module: l10n_ec_sri_stock
+#: model:ir.model.fields,field_description:l10n_ec_sri_stock.field_stock_picking__l10n_ec_sri_dispatch_enabled
+#: model_terms:ir.ui.view,arch_db:l10n_ec_sri_stock.view_picking_form_l10n_ec_sri
+msgid "Dispatch Guide"
+msgstr "Guía de remisión"
+
+#. module: l10n_ec_sri_stock
+#: model:ir.model.fields,field_description:l10n_ec_sri_stock.field_stock_picking_type__l10n_ec_sri_dispatch_enabled
+#: model_terms:ir.ui.view,arch_db:l10n_ec_sri_stock.view_picking_type_form_l10n_ec_sri
+msgid "Dispatch Guide (SRI)"
+msgstr "Guía de remisión (SRI)"
+
+#. module: l10n_ec_sri_stock
+#: model:ir.model.fields,field_description:l10n_ec_sri_stock.field_stock_picking__l10n_ec_sri_dispatch_date
+msgid "Dispatch Guide Date"
+msgstr "Fecha de la guía de remisión"
+
+#. module: l10n_ec_sri_stock
+#: model:ir.model.fields,field_description:l10n_ec_sri_stock.field_stock_picking__l10n_ec_sri_dispatch_locked
+msgid "Dispatch Guide Locked"
+msgstr "Guía de remisión bloqueada"
+
+#. module: l10n_ec_sri_stock
+#: model:ir.model.fields,field_description:l10n_ec_sri_stock.field_stock_picking__l10n_ec_sri_dispatch_number
+msgid "Dispatch Guide No."
+msgstr "N.º de guía de remisión"
+
+#. module: l10n_ec_sri_stock
+#. odoo-python
+#: code:addons/l10n_ec_sri_stock/models/stock_picking.py:0
+#, python-format
+msgid ""
+"Dispatch guides are not enabled for the operation type %s. Enable them on "
+"the operation type and set their series first."
+msgstr "Las guías de remisión no están habilitadas para el tipo de operación %s. Habilítelas en el tipo de operación y configure su serie primero."
+
+#. module: l10n_ec_sri_stock
+#: model:ir.model.fields,field_description:l10n_ec_sri_stock.field_l10n_ec_sri_document__doc_type
+msgid "Doc Type"
+msgstr "Tipo de documento"
+
+#. module: l10n_ec_sri_stock
+#: model_terms:ir.ui.view,arch_db:l10n_ec_sri_stock.view_picking_form_l10n_ec_sri
+msgid "Download XML"
+msgstr "Descargar XML"
+
+#. module: l10n_ec_sri_stock
+#: model:ir.model.fields,help:l10n_ec_sri_stock.field_stock_picking_type__l10n_ec_sri_emission
+msgid "Emission point (3 digits) of the dispatch guide series."
+msgstr "Punto de emisión (3 dígitos) de la serie de guías de remisión."
+
+#. module: l10n_ec_sri_stock
+#: model:ir.model.fields,help:l10n_ec_sri_stock.field_stock_picking_type__l10n_ec_sri_entity
+msgid "Establishment (3 digits) of the dispatch guide series."
+msgstr "Establecimiento (3 dígitos) de la serie de guías de remisión."
+
+#. module: l10n_ec_sri_stock
+#: model:ir.model.fields.selection,name:l10n_ec_sri_stock.selection__l10n_ec_sri_document__doc_type__06
+msgid "Guía de remisión"
+msgstr "Guía de remisión"
+
+#. module: l10n_ec_sri_stock
+#: model:ir.model.fields,help:l10n_ec_sri_stock.field_stock_picking__l10n_ec_sri_support_move_id
+msgid ""
+"Invoice that supports the transfer. It is proposed from the origin of the "
+"delivery (the sales order the invoice was issued from)."
+msgstr "Factura que sustenta el traslado. Se propone a partir del origen de la entrega (el pedido de venta del que se emitió la factura)."
+
+#. module: l10n_ec_sri_stock
+#: model_terms:ir.ui.view,arch_db:l10n_ec_sri_stock.view_picking_form_l10n_ec_sri
+msgid "Issue Dispatch Guide"
+msgstr "Emitir guía de remisión"
+
+#. module: l10n_ec_sri_stock
+#: model:ir.model.fields,field_description:l10n_ec_sri_stock.field_stock_picking_type__l10n_ec_sri_last_sequential
+msgid "Last Dispatch Guide Number"
+msgstr "Último número de guía de remisión"
+
+#. module: l10n_ec_sri_stock
+#: model:ir.model.fields,help:l10n_ec_sri_stock.field_stock_picking__l10n_ec_sri_transfer_reason
+msgid ""
+"Motivo de traslado printed on the guide (venta, consignación, devolución, "
+"transformación...)."
+msgstr "Motivo de traslado impreso en la guía (venta, consignación, devolución, transformación...)."
+
+#. module: l10n_ec_sri_stock
+#. odoo-python
+#: code:addons/l10n_ec_sri_stock/models/stock_picking.py:0
+#, python-format
+msgid "Only warehouse users and SRI managers can work with dispatch guides."
+msgstr "Solo los usuarios de bodega y los gestores del SRI pueden trabajar con guías de remisión."
+
+#. module: l10n_ec_sri_stock
+#. odoo-python
+#: code:addons/l10n_ec_sri_stock/models/stock_picking_type.py:0
+#, python-format
+msgid ""
+"Operation type %s already issued dispatch guides: its series cannot change, "
+"or the numbering would restart."
+msgstr "El tipo de operación %s ya emitió guías de remisión: su serie no puede cambiar o la numeración reiniciaría."
+
+#. module: l10n_ec_sri_stock
+#. odoo-python
+#: code:addons/l10n_ec_sri_stock/models/stock_picking_type.py:0
+#, python-format
+msgid ""
+"Operation type %s is not a delivery: only delivery operation types issue "
+"dispatch guides."
+msgstr "El tipo de operación %s no es una entrega: solo los tipos de operación de entrega emiten guías de remisión."
+
+#. module: l10n_ec_sri_stock
+#. odoo-python
+#: code:addons/l10n_ec_sri_stock/models/stock_picking_type.py:0
+#, python-format
+msgid ""
+"Operation type %s issues dispatch guides to the SRI: set its entity and "
+"emission point (3 digits each)."
+msgstr "El tipo de operación %s emite guías de remisión al SRI: configure su establecimiento y punto de emisión (3 dígitos cada uno)."
+
+#. module: l10n_ec_sri_stock
+#: model:ir.model.fields,field_description:l10n_ec_sri_stock.field_l10n_ec_sri_document__picking_id
+msgid "Picking"
+msgstr "Transferencia"
+
+#. module: l10n_ec_sri_stock
+#: model:ir.model,name:l10n_ec_sri_stock.model_stock_picking_type
+msgid "Picking Type"
+msgstr "Tipo de operación"
+
+#. module: l10n_ec_sri_stock
+#: model:ir.actions.report,name:l10n_ec_sri_stock.action_report_ride_dispatch
+msgid "RIDE Dispatch Guide (SRI)"
+msgstr "RIDE guía de remisión (SRI)"
+
+#. module: l10n_ec_sri_stock
+#: model:ir.model.fields,field_description:l10n_ec_sri_stock.field_stock_picking__l10n_ec_sri_ride_state
+msgid "RIDE Status"
+msgstr "Estado del RIDE"
+
+#. module: l10n_ec_sri_stock
+#. odoo-python
+#: code:addons/l10n_ec_sri_stock/models/mapping.py:0
+#, python-format
+msgid ""
+"Recipient %s has no identification (RUC, cédula or passport); it is required"
+" in a dispatch guide."
+msgstr "El destinatario %s no tiene identificación (RUC, cédula o pasaporte); es obligatoria en una guía de remisión."
+
+#. module: l10n_ec_sri_stock
+#. odoo-python
+#: code:addons/l10n_ec_sri_stock/models/mapping.py:0
+#, python-format
+msgid "Recipient %s needs an address."
+msgstr "El destinatario %s necesita una dirección."
+
+#. module: l10n_ec_sri_stock
+#: model_terms:ir.ui.view,arch_db:l10n_ec_sri_stock.view_picking_form_l10n_ec_sri
+msgid "Regenerate RIDE"
+msgstr "Regenerar RIDE"
+
+#. module: l10n_ec_sri_stock
+#: model_terms:ir.ui.view,arch_db:l10n_ec_sri_stock.view_picking_form_l10n_ec_sri
+msgid "Retry (same key)"
+msgstr "Reintentar (misma clave)"
+
+#. module: l10n_ec_sri_stock
+#: model:ir.model.fields,field_description:l10n_ec_sri_stock.field_stock_picking__l10n_ec_sri_route
+msgid "Route"
+msgstr "Ruta"
+
+#. module: l10n_ec_sri_stock
+#: model_terms:ir.ui.view,arch_db:l10n_ec_sri_stock.view_picking_form_l10n_ec_sri
+msgid "SRI"
+msgstr "SRI"
+
+#. module: l10n_ec_sri_stock
+#: model:ir.model.fields,field_description:l10n_ec_sri_stock.field_stock_picking__l10n_ec_sri_document_id
+msgid "SRI Document"
+msgstr "Documento SRI"
+
+#. module: l10n_ec_sri_stock
+#: model:ir.model,name:l10n_ec_sri_stock.model_l10n_ec_sri_document
+msgid "SRI Electronic Document"
+msgstr "Comprobante electrónico SRI"
+
+#. module: l10n_ec_sri_stock
+#: model:ir.model.fields,field_description:l10n_ec_sri_stock.field_stock_picking__l10n_ec_sri_message_ids
+msgid "SRI Messages"
+msgstr "Mensajes del SRI"
+
+#. module: l10n_ec_sri_stock
+#: model:ir.model.fields,field_description:l10n_ec_sri_stock.field_stock_picking__l10n_ec_sri_needs_review
+msgid "SRI Needs Review"
+msgstr "SRI requiere revisión"
+
+#. module: l10n_ec_sri_stock
+#: model_terms:ir.ui.view,arch_db:l10n_ec_sri_stock.view_picking_internal_search_l10n_ec_sri
+msgid "SRI Pending"
+msgstr "SRI pendiente"
+
+#. module: l10n_ec_sri_stock
+#: model:ir.model,name:l10n_ec_sri_stock.model_report_l10n_ec_sri_stock_report_ride_dispatch
+msgid "SRI RIDE report of a dispatch guide"
+msgstr "Informe RIDE del SRI de una guía de remisión"
+
+#. module: l10n_ec_sri_stock
+#: model_terms:ir.ui.view,arch_db:l10n_ec_sri_stock.view_picking_internal_search_l10n_ec_sri
+msgid "SRI Rejected"
+msgstr "SRI rechazado"
+
+#. module: l10n_ec_sri_stock
+#: model:ir.model.fields,field_description:l10n_ec_sri_stock.field_stock_picking__l10n_ec_sri_state
+msgid "SRI Status"
+msgstr "Estado SRI"
+
+#. module: l10n_ec_sri_stock
+#: model:mail.template,name:l10n_ec_sri_stock.mail_template_dispatch_authorized
+msgid "SRI: authorized dispatch guide"
+msgstr "SRI: guía de remisión autorizada"
+
+#. module: l10n_ec_sri_stock
+#: model_terms:ir.ui.view,arch_db:l10n_ec_sri_stock.view_picking_form_l10n_ec_sri
+msgid "Send to SRI"
+msgstr "Enviar al SRI"
+
+#. module: l10n_ec_sri_stock
+#: model:ir.model.fields,help:l10n_ec_sri_stock.field_stock_picking_type__l10n_ec_sri_last_sequential
+msgid ""
+"Sequential of the last guía issued from this series: the next one is this "
+"number plus one. Raise it to continue a series already used outside Odoo; it"
+" cannot go below a number already issued here."
+msgstr "Secuencial de la última guía emitida de esta serie: la siguiente es este número más uno. Súbalo para continuar una serie ya usada fuera de Odoo; no puede quedar por debajo de un número ya emitido aquí."
+
+#. module: l10n_ec_sri_stock
+#. odoo-python
+#: code:addons/l10n_ec_sri_stock/models/mapping.py:0
+#, python-format
+msgid ""
+"Set the address of warehouse %s (or of the company): it is the departure "
+"point of the dispatch guide."
+msgstr "Configure la dirección de la bodega %s (o de la compañía): es el punto de partida de la guía de remisión."
+
+#. module: l10n_ec_sri_stock
+#. odoo-python
+#: code:addons/l10n_ec_sri_stock/models/mapping.py:0
+#, python-format
+msgid "Set the transport end date of the dispatch guide."
+msgstr "Indique la fecha de fin del transporte de la guía de remisión."
+
+#. module: l10n_ec_sri_stock
+#. odoo-python
+#: code:addons/l10n_ec_sri_stock/models/mapping.py:0
+#, python-format
+msgid "Set the transport start date of the dispatch guide."
+msgstr "Indique la fecha de inicio del transporte de la guía de remisión."
+
+#. module: l10n_ec_sri_stock
+#. odoo-python
+#: code:addons/l10n_ec_sri_stock/models/mapping.py:0
+#, python-format
+msgid "Set the vehicle plate of the dispatch guide."
+msgstr "Indique la placa del vehículo de la guía de remisión."
+
+#. module: l10n_ec_sri_stock
+#: model:ir.model.fields,field_description:l10n_ec_sri_stock.field_stock_picking__l10n_ec_sri_support_move_id
+msgid "Supporting Invoice"
+msgstr "Factura de sustento"
+
+#. module: l10n_ec_sri_stock
+#: model:ir.model.fields,help:l10n_ec_sri_stock.field_stock_picking__l10n_ec_sri_ride_state
+msgid ""
+"The PDF is rendered after the authorization. A failure never changes the "
+"authorization: it is retried automatically a few times."
+msgstr "El PDF se genera después de la autorización. Un fallo nunca cambia la autorización: se reintenta automáticamente unas cuantas veces."
+
+#. module: l10n_ec_sri_stock
+#. odoo-python
+#: code:addons/l10n_ec_sri_stock/models/stock_picking.py:0
+#, python-format
+msgid "The SRI certificate of %s has expired. Upload a new one."
+msgstr "El certificado SRI de %s ha caducado. Cargue uno nuevo."
+
+#. module: l10n_ec_sri_stock
+#: model:ir.model.fields,help:l10n_ec_sri_stock.field_stock_picking__l10n_ec_sri_dispatch_locked
+msgid "The SRI received the guide: its data can no longer change."
+msgstr "El SRI recibió la guía: sus datos ya no pueden cambiar."
+
+#. module: l10n_ec_sri_stock
+#. odoo-python
+#: code:addons/l10n_ec_sri_stock/models/mapping.py:0
+#, python-format
+msgid ""
+"The carrier %s needs a RUC, cédula, passport or foreign identification to be"
+" named in a dispatch guide."
+msgstr "El transportista %s necesita un RUC, cédula, pasaporte o identificación del exterior para constar en una guía de remisión."
+
+#. module: l10n_ec_sri_stock
+#. odoo-python
+#: code:addons/l10n_ec_sri_stock/models/mapping.py:0
+#, python-format
+msgid "The delivery %s has no delivered quantities."
+msgstr "La entrega %s no tiene cantidades entregadas."
+
+#. module: l10n_ec_sri_stock
+#. odoo-python
+#: code:addons/l10n_ec_sri_stock/models/mapping.py:0
+#, python-format
+msgid "The delivery %s has no recipient (customer)."
+msgstr "La entrega %s no tiene destinatario (cliente)."
+
+#. module: l10n_ec_sri_stock
+#. odoo-python
+#: code:addons/l10n_ec_sri_stock/models/stock_picking.py:0
+#, python-format
+msgid ""
+"The delivery %s must be validated first: the dispatch guide lists the "
+"quantities that left the warehouse."
+msgstr "La entrega %s debe validarse primero: la guía de remisión lista las cantidades que salieron de la bodega."
+
+#. module: l10n_ec_sri_stock
+#. odoo-python
+#: code:addons/l10n_ec_sri_stock/models/stock_picking.py:0
+#, python-format
+msgid ""
+"The dispatch guide %(number)s was already sent to the SRI or authorized by "
+"it: its recipient, carrier and transport data can no longer be changed."
+msgstr "La guía de remisión %(number)s ya fue enviada al SRI o autorizada por este: su destinatario, transportista y datos de transporte ya no pueden cambiar."
+
+#. module: l10n_ec_sri_stock
+#. odoo-python
+#: code:addons/l10n_ec_sri_stock/models/mapping.py:0
+#, python-format
+msgid "The document cannot be sent to the SRI: %s"
+msgstr "El documento no se puede enviar al SRI: %s"
+
+#. module: l10n_ec_sri_stock
+#. odoo-python
+#: code:addons/l10n_ec_sri_stock/models/stock_picking_type.py:0
+#, python-format
+msgid ""
+"The emission point %(entity)s-%(emission)s is already used by %(other)s: "
+"every operation type needs a series of its own."
+msgstr "El punto de emisión %(entity)s-%(emission)s ya lo usa %(other)s: cada tipo de operación necesita su propia serie."
+
+#. module: l10n_ec_sri_stock
+#. odoo-python
+#: code:addons/l10n_ec_sri_stock/models/stock_picking_type.py:0
+#, python-format
+msgid ""
+"The last number cannot be lower than the guide already issued from %(type)s "
+"(%(last)s)."
+msgstr "El último número no puede ser menor que la guía ya emitida desde %(type)s (%(last)s)."
+
+#. module: l10n_ec_sri_stock
+#. odoo-python
+#: code:addons/l10n_ec_sri_stock/models/mapping.py:0
+#, python-format
+msgid "The supporting invoice %s is not posted or has no number yet."
+msgstr "La factura de sustento %s no está publicada o aún no tiene número."
+
+#. module: l10n_ec_sri_stock
+#. odoo-python
+#: code:addons/l10n_ec_sri_stock/models/stock_picking.py:0
+#, python-format
+msgid "This document has no SRI record."
+msgstr "Este documento no tiene registro del SRI."
+
+#. module: l10n_ec_sri_stock
+#: model:ir.model,name:l10n_ec_sri_stock.model_stock_picking
+#: model_terms:ir.ui.view,arch_db:l10n_ec_sri_stock.view_picking_form_l10n_ec_sri
+msgid "Transfer"
+msgstr "Traslado"
+
+#. module: l10n_ec_sri_stock
+#: model:ir.model.fields,field_description:l10n_ec_sri_stock.field_stock_picking__l10n_ec_sri_transfer_reason
+msgid "Transfer Reason"
+msgstr "Motivo de traslado"
+
+#. module: l10n_ec_sri_stock
+#: model_terms:ir.ui.view,arch_db:l10n_ec_sri_stock.view_picking_form_l10n_ec_sri
+msgid "Transport"
+msgstr "Transporte"
+
+#. module: l10n_ec_sri_stock
+#: model:ir.model.fields,field_description:l10n_ec_sri_stock.field_stock_picking__l10n_ec_sri_transport_end
+msgid "Transport End"
+msgstr "Fin del transporte"
+
+#. module: l10n_ec_sri_stock
+#: model:ir.model.fields,field_description:l10n_ec_sri_stock.field_stock_picking__l10n_ec_sri_transport_start
+msgid "Transport Start"
+msgstr "Inicio del transporte"
+
+#. module: l10n_ec_sri_stock
+#: model:ir.model.fields,help:l10n_ec_sri_stock.field_stock_picking__l10n_ec_sri_carrier_id
+msgid "Transportista: a partner with a RUC, cédula or passport."
+msgstr "Transportista: un contacto con RUC, cédula o pasaporte."
+
+#. module: l10n_ec_sri_stock
+#: model:ir.model.fields,help:l10n_ec_sri_stock.field_stock_picking__l10n_ec_sri_dispatch_enabled
+#: model:ir.model.fields,help:l10n_ec_sri_stock.field_stock_picking_type__l10n_ec_sri_dispatch_enabled
+msgid ""
+"Validated deliveries of this operation type can be issued to the SRI as a "
+"guía de remisión, numbered by the emission point set here. Requires an "
+"active certificate."
+msgstr "Las entregas validadas de este tipo de operación se pueden emitir al SRI como guía de remisión, numerada por el punto de emisión indicado aquí. Requiere un certificado activo."
+
+#. module: l10n_ec_sri_stock
+#: model:ir.model.fields,field_description:l10n_ec_sri_stock.field_stock_picking__l10n_ec_sri_plate
+msgid "Vehicle Plate"
+msgstr "Placa del vehículo"
+
+#. module: l10n_ec_sri_stock
+#. odoo-python
+#: code:addons/l10n_ec_sri_stock/models/mapping.py:0
+#, python-format
+msgid "Write the transfer reason (motivo de traslado)."
+msgstr "Escriba el motivo de traslado."
+
+#. module: l10n_ec_sri_stock
+#: model:mail.template,subject:l10n_ec_sri_stock.mail_template_dispatch_authorized
+msgid ""
+"{{ object.company_id.name }}: dispatch guide {{ "
+"object.l10n_ec_sri_dispatch_number }}"
+
+msgstr "{{ object.company_id.name }}: guía de remisión {{ object.l10n_ec_sri_dispatch_number }}"
+
+#. module: l10n_ec_sri_stock
+#. odoo-python
+#: code:addons/l10n_ec_sri_stock/models/stock_picking.py:0
+#, python-format
+msgid "The dispatch guide %s is authorized by the SRI and cannot be cancelled. Void it in the SRI portal and record it with Mark as voided in SRI first."
+msgstr "La guía de remisión %s está autorizada por el SRI y no se puede cancelar. Anúlela primero en el portal del SRI y regístrela con Marcar como anulado en el SRI."
+
+#. module: l10n_ec_sri_stock
+#. odoo-python
+#: code:addons/l10n_ec_sri_stock/models/stock_picking.py:0
+#, python-format
+msgid "The dispatch guide %s was voided in the SRI. It keeps its number and cannot be issued again."
+msgstr "La guía de remisión %s fue anulada en el SRI. Conserva su número y no se puede emitir de nuevo."
+
+#. module: l10n_ec_sri_stock
+#: model_terms:ir.ui.view,arch_db:l10n_ec_sri_stock.view_picking_form_l10n_ec_sri
+msgid "Mark as voided in SRI"
+msgstr "Marcar como anulado en el SRI"
+
+#. module: l10n_ec_sri_stock
+#: model_terms:ir.ui.view,arch_db:l10n_ec_sri_stock.view_picking_internal_search_l10n_ec_sri
+msgid "SRI Voided"
+msgstr "SRI anulado"
+
+#. module: l10n_ec_sri_stock
+#: model_terms:ir.ui.view,arch_db:l10n_ec_sri_stock.view_picking_form_l10n_ec_sri
+msgid ""
+"<strong>SRI:</strong>\n"
+"                    <span>this dispatch guide was voided in the SRI portal. It keeps its number and access key and cannot be issued again.</span>"
+msgstr ""
+"<strong>SRI:</strong>\n"
+"                    <span>esta guía de remisión fue anulada en el portal del SRI. Conserva su número y su clave de acceso y no se puede emitir de nuevo.</span>"

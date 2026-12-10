@@ -1,0 +1,3896 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* l10n_ec_sri
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 16.0-20250909\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-10-15 00:20+0000\n"
+"PO-Revision-Date: 2026-10-15 00:20+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: l10n_ec_sri
+#. odoo-python
+#: code:addons/l10n_ec_sri/wizard/sri_withhold_wizard.py:0
+#, python-format
+msgid "%(bill)s has only %(residual)s open payable, less than the %(total)s withheld."
+msgstr ""
+
+#. module: l10n_ec_sri
+#. odoo-python
+#: code:addons/l10n_ec_sri/models/account_move.py:0
+#, python-format
+msgid "%(bill)s has the withholding %(withholding)s. Cancel the withholding first, then reset or cancel the bill."
+msgstr ""
+
+#. module: l10n_ec_sri
+#. odoo-python
+#: code:addons/l10n_ec_sri/wizard/sri_withhold_wizard.py:0
+#, python-format
+msgid "%(bill)s is in %(currency)s, not in the company currency. SRI documents are issued in USD, so withholdings of foreign currency bills are not supported."
+msgstr ""
+
+#. module: l10n_ec_sri
+#. odoo-python
+#: code:addons/l10n_ec_sri/models/sri_document.py:0
+#, python-format
+msgid "%(label)s was voided in the SRI on %(date)s by %(user)s."
+msgstr ""
+
+#. module: l10n_ec_sri
+#. odoo-python
+#: code:addons/l10n_ec_sri/models/tax_forms.py:0
+#, python-format
+msgid "%(move)s withholds %(rate)s%% of the IVA: no casillero for that percentage."
+msgstr ""
+
+#. module: l10n_ec_sri
+#. odoo-python
+#: code:addons/l10n_ec_sri/wizard/sri_ats_wizard.py:0
+#, python-format
+msgid "%(purchases)s purchases, %(sales)s sales rows, %(voided)s annulled"
+msgstr ""
+
+#. module: l10n_ec_sri
+#. odoo-python
+#: code:addons/l10n_ec_sri/models/account_tax.py:0
+#, python-format
+msgid "%(updated)s withholding tax(es) updated. %(used)s tax(es) are used on posted entries and were not changed: %(names)s. Archive each one and duplicate it with the SRI rate."
+msgstr ""
+
+#. module: l10n_ec_sri
+#. odoo-python
+#: code:addons/l10n_ec_sri/models/mapping.py:0
+#, python-format
+msgid "%(what)s has no valid SRI number (001-001-000000001): %(name)s"
+msgstr ""
+
+#. module: l10n_ec_sri
+#. odoo-python
+#: code:addons/l10n_ec_sri/wizard/sri_withhold_wizard.py:0
+#, python-format
+msgid "%s already applies withholding taxes in its lines, so its payable is already reduced. Remove them to issue the electronic withholding from here."
+msgstr ""
+
+#. module: l10n_ec_sri
+#. odoo-python
+#: code:addons/l10n_ec_sri/wizard/sri_withhold_wizard.py:0
+#, python-format
+msgid "%s already has a withholding. Cancel it first if it was rejected by the SRI."
+msgstr ""
+
+#. module: l10n_ec_sri
+#. odoo-python
+#: code:addons/l10n_ec_sri/models/sri_certificate.py:0
+#, python-format
+msgid "%s certificate(s) re-encrypted."
+msgstr ""
+
+#. module: l10n_ec_sri
+#. odoo-python
+#: code:addons/l10n_ec_sri/models/ats.py:0
+#, python-format
+msgid "%s has no identification."
+msgstr ""
+
+#. module: l10n_ec_sri
+#. odoo-python
+#: code:addons/l10n_ec_sri/wizard/sri_withhold_wizard.py:0
+#, python-format
+msgid "%s has no open payable amount: it is already paid. A withholding settles part of the payable, so issue it before paying the bill."
+msgstr ""
+
+#. module: l10n_ec_sri
+#. odoo-python
+#: code:addons/l10n_ec_sri/wizard/sri_withhold_wizard.py:0
+#, python-format
+msgid "%s has no payable line."
+msgstr ""
+
+#. module: l10n_ec_sri
+#. odoo-python
+#: code:addons/l10n_ec_sri/wizard/sri_withhold_wizard.py:0
+#, python-format
+msgid "%s is a purchase settlement that the SRI has not authorized yet. Issue its withholding once it is authorized."
+msgstr ""
+
+#. module: l10n_ec_sri
+#. odoo-python
+#: code:addons/l10n_ec_sri/wizard/sri_withhold_wizard.py:0
+#, python-format
+msgid "%s is being withheld by another user. Try again in a moment."
+msgstr ""
+
+#. module: l10n_ec_sri
+#. odoo-python
+#: code:addons/l10n_ec_sri/models/account_move.py:0
+#, python-format
+msgid "%s is not an SRI electronic document."
+msgstr ""
+
+#. module: l10n_ec_sri
+#. odoo-python
+#: code:addons/l10n_ec_sri/models/tax_forms.py:0
+#, python-format
+msgid "%s journal items of miscellaneous entries carry tax tags of the form and are not included."
+msgstr ""
+
+#. module: l10n_ec_sri
+#. odoo-python
+#: code:addons/l10n_ec_sri/models/account_move.py:0
+#, python-format
+msgid "%s was issued to the SRI (%s) and cannot be reset or cancelled. Issue a credit note instead."
+msgstr ""
+
+#. module: l10n_ec_sri
+#. odoo-python
+#: code:addons/l10n_ec_sri/models/account_move.py:0
+#, python-format
+msgid "%s was issued to the SRI (%s) and cannot be reset or cancelled. Void it in the SRI portal and record it with Mark as voided in SRI, or issue a credit note instead."
+msgstr ""
+
+#. module: l10n_ec_sri
+#. odoo-python
+#: code:addons/l10n_ec_sri/models/account_move.py:0
+#, python-format
+msgid "%s was not issued to the SRI: there is no RIDE."
+msgstr ""
+
+#. module: l10n_ec_sri
+#. odoo-python
+#: code:addons/l10n_ec_sri/models/sri_document.py:0
+#, python-format
+msgid "%s was voided in the SRI. Voided is a terminal state: the document keeps its access key and cannot be issued again."
+msgstr ""
+
+#. module: l10n_ec_sri
+#. odoo-python
+#: code:addons/l10n_ec_sri/models/sri_document.py:0
+#, python-format
+msgid "%s was voided in the SRI: it keeps its access key and sequential and cannot be posted or issued again."
+msgstr ""
+
+#. module: l10n_ec_sri
+#. odoo-python
+#: code:addons/l10n_ec_sri/models/account_tax.py:0
+#, python-format
+msgid "%s withholding tax(es) updated."
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.actions.report,print_report_name:l10n_ec_sri.action_report_ride
+msgid "'RIDE-%s' % (object.name or 'draft').replace('/', '-')"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.actions.report,print_report_name:l10n_ec_sri.action_report_tax_return
+msgid "'SRI-%s-%s-%s' % (object.form, object.year, object.month)"
+msgstr ""
+
+#. module: l10n_ec_sri
+#. odoo-python
+#: code:addons/l10n_ec_sri/models/ats.py:0
+#, python-format
+msgid "... and %s more."
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields.selection,name:l10n_ec_sri.selection__account_move__l10n_ec_sri_support_code__00
+#: model:ir.model.fields.selection,name:l10n_ec_sri.selection__l10n_ec_sri_withhold_wizard__support_code__00
+msgid "00 - Not applicable"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model_terms:ir.ui.view,arch_db:l10n_ec_sri.view_sri_reimbursement_form
+msgid "000000001"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model_terms:ir.ui.view,arch_db:l10n_ec_sri.view_sri_reimbursement_form
+msgid "001"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields.selection,name:l10n_ec_sri.selection__account_move__l10n_ec_sri_support_code__01
+#: model:ir.model.fields.selection,name:l10n_ec_sri.selection__l10n_ec_sri_withhold_wizard__support_code__01
+msgid "01 - VAT tax credit for purchases of goods and services other than inventory and fixed assets"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields.selection,name:l10n_ec_sri.selection__account_move__l10n_ec_sri_support_code__02
+#: model:ir.model.fields.selection,name:l10n_ec_sri.selection__l10n_ec_sri_withhold_wizard__support_code__02
+msgid "02 - Cost or expense for income tax for purchases of goods and services other than inventory and fixed assets"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields.selection,name:l10n_ec_sri.selection__account_move__l10n_ec_sri_support_code__03
+#: model:ir.model.fields.selection,name:l10n_ec_sri.selection__l10n_ec_sri_withhold_wizard__support_code__03
+msgid "03 - Fixed assets - VAT tax credit"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields.selection,name:l10n_ec_sri.selection__account_move__l10n_ec_sri_support_code__04
+#: model:ir.model.fields.selection,name:l10n_ec_sri.selection__l10n_ec_sri_withhold_wizard__support_code__04
+msgid "04 - Fixed assets - cost or expense for income tax"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields.selection,name:l10n_ec_sri.selection__account_move__l10n_ec_sri_support_code__05
+#: model:ir.model.fields.selection,name:l10n_ec_sri.selection__l10n_ec_sri_withhold_wizard__support_code__05
+msgid "05 - Settlement of travel, lodging and food expenses for income tax (in the name of employees, not the company)"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields.selection,name:l10n_ec_sri.selection__account_move__l10n_ec_sri_support_code__06
+#: model:ir.model.fields.selection,name:l10n_ec_sri.selection__l10n_ec_sri_withhold_wizard__support_code__06
+msgid "06 - Inventory - VAT tax credit"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields.selection,name:l10n_ec_sri.selection__account_move__l10n_ec_sri_support_code__07
+#: model:ir.model.fields.selection,name:l10n_ec_sri.selection__l10n_ec_sri_withhold_wizard__support_code__07
+msgid "07 - Inventory - cost or expense for income tax"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields.selection,name:l10n_ec_sri.selection__account_move__l10n_ec_sri_support_code__08
+#: model:ir.model.fields.selection,name:l10n_ec_sri.selection__l10n_ec_sri_withhold_wizard__support_code__08
+msgid "08 - Amount paid to request an expense reimbursement (intermediary)"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields.selection,name:l10n_ec_sri.selection__account_move__l10n_ec_sri_support_code__09
+#: model:ir.model.fields.selection,name:l10n_ec_sri.selection__l10n_ec_sri_withhold_wizard__support_code__09
+msgid "09 - Reimbursement for insurance claims"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields.selection,name:l10n_ec_sri.selection__account_move__l10n_ec_sri_support_code__10
+#: model:ir.model.fields.selection,name:l10n_ec_sri.selection__l10n_ec_sri_withhold_wizard__support_code__10
+msgid "10 - Distribution of dividends, benefits or profits"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields.selection,name:l10n_ec_sri.selection__account_move__l10n_ec_sri_support_code__11
+#: model:ir.model.fields.selection,name:l10n_ec_sri.selection__l10n_ec_sri_withhold_wizard__support_code__11
+msgid "11 - Debit or collection agreements for financial institutions"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields.selection,name:l10n_ec_sri.selection__account_move__l10n_ec_sri_support_code__12
+#: model:ir.model.fields.selection,name:l10n_ec_sri.selection__l10n_ec_sri_withhold_wizard__support_code__12
+msgid "12 - Presumptive taxes and withholdings"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields.selection,name:l10n_ec_sri.selection__account_move__l10n_ec_sri_support_code__13
+#: model:ir.model.fields.selection,name:l10n_ec_sri.selection__l10n_ec_sri_withhold_wizard__support_code__13
+msgid "13 - Amounts recognised by public sector entities in favour of taxpayers"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields.selection,name:l10n_ec_sri.selection__account_move__l10n_ec_sri_support_code__14
+#: model:ir.model.fields.selection,name:l10n_ec_sri.selection__l10n_ec_sri_withhold_wizard__support_code__14
+msgid "14 - Amounts invoiced by partners to transport operators (not an operator expense)"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields.selection,name:l10n_ec_sri.selection__account_move__l10n_ec_sri_support_code__15
+#: model:ir.model.fields.selection,name:l10n_ec_sri.selection__l10n_ec_sri_withhold_wizard__support_code__15
+msgid "15 - Payments for own and third-party consumption of digital services"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:mail.template,body_html:l10n_ec_sri.mail_template_authorized
+msgid ""
+"<div style=\"margin: 0px; padding: 0px;\">\n"
+"    <p>Dear <t t-out=\"object.partner_id.name or ''\">customer</t>,</p>\n"
+"    <p>\n"
+"        Please find attached the electronic document <strong t-out=\"object.name or ''\">Fact 001-001-000000001</strong>\n"
+"        issued by <t t-out=\"object.company_id.name or ''\">the company</t>,\n"
+"        authorized by the SRI with number <strong t-out=\"object.l10n_ec_sri_authorization_number or ''\">123</strong>.\n"
+"    </p>\n"
+"    <p>You will find the printed representation (RIDE, PDF) and the authorized XML.</p>\n"
+"</div>\n"
+"        "
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model_terms:ir.ui.view,arch_db:l10n_ec_sri.res_config_settings_view_form
+msgid "<span class=\"o_form_label\">Provider RUC</span>"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model_terms:ir.ui.view,arch_db:l10n_ec_sri.res_config_settings_view_form
+msgid "<span class=\"o_form_label\">SRI Environment</span>"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model_terms:ir.ui.view,arch_db:l10n_ec_sri.res_config_settings_view_form
+msgid "<span class=\"o_form_label\">Signing Certificate</span>"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model_terms:ir.ui.view,arch_db:l10n_ec_sri.res_config_settings_view_form
+msgid "<span class=\"o_form_label\">Tax Legends</span>"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model_terms:ir.ui.view,arch_db:l10n_ec_sri.res_config_settings_view_form
+msgid "<span class=\"o_form_label\">Withholding Rates</span>"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model_terms:ir.ui.view,arch_db:l10n_ec_sri.view_sri_ats_wizard_form
+msgid "<span>The ATS is built from the posted vendor bills, invoices, credit and debit notes and withholdings of the month. Documents voided in the SRI portal are not reported. Review the file in the SRI DIMM before uploading it.</span>"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model_terms:ir.ui.view,arch_db:l10n_ec_sri.view_sri_tax_return_wizard_form
+msgid "<span>The form is calculated from the posted invoices, credit notes, vendor bills and withholdings of the month, and checked against the ATS of the same month. It is a working draft to compare with the SRI portal, not a filed declaration.</span>"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model_terms:ir.ui.view,arch_db:l10n_ec_sri.view_sri_void_wizard_form
+msgid "<span>Void the document in the SRI portal first (Anulación de comprobantes electrónicos), then record it here. This does not send anything to the SRI. The document keeps its access key and sequential and can never be issued again. Deadlines and exceptions are set by the SRI: confirm them with your accountant.</span>"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model_terms:ir.ui.view,arch_db:l10n_ec_sri.view_sri_tax_return_form
+msgid ""
+"<strong class=\"me-1\">To verify:</strong>\n"
+"                        <span>these totals use a formula that no SRI document states (it is inferred from the layout of the form). Check them against the SRI portal before filing. The payment casilleros and counters are manual input: type them in.</span>"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model_terms:ir.ui.view,arch_db:l10n_ec_sri.view_sri_ats_wizard_form
+#: model_terms:ir.ui.view,arch_db:l10n_ec_sri.view_sri_tax_return_form
+msgid "<strong>Review:</strong>"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model_terms:ir.ui.view,arch_db:l10n_ec_sri.view_move_form
+msgid ""
+"<strong>SRI:</strong>\n"
+"                    <span>this document was voided in the SRI portal. It keeps its access key and sequential and cannot be issued again.</span>"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model_terms:ir.ui.view,arch_db:l10n_ec_sri.view_move_form
+msgid "<strong>SRI:</strong> the electronic document needs attention."
+msgstr ""
+
+#. module: l10n_ec_sri
+#. odoo-python
+#: code:addons/l10n_ec_sri/models/sri_certificate.py:0
+#, python-format
+msgid "A company can only have one active SRI certificate."
+msgstr ""
+
+#. module: l10n_ec_sri
+#. odoo-python
+#: code:addons/l10n_ec_sri/models/mapping.py:0
+#, python-format
+msgid "A final consumer (consumidor final) cannot be invoiced for more than USD %(limit)s and this document is USD %(total)s. Identify the customer with their RUC, cédula or passport."
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.constraint,message:l10n_ec_sri.constraint_l10n_ec_sri_document_move_unique
+msgid "A move has at most one SRI document."
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields,help:l10n_ec_sri.field_account_bank_statement_line__l10n_ec_sri_needs_review
+#: model:ir.model.fields,help:l10n_ec_sri.field_account_move__l10n_ec_sri_needs_review
+#: model:ir.model.fields,help:l10n_ec_sri.field_account_payment__l10n_ec_sri_needs_review
+#: model:ir.model.fields,help:l10n_ec_sri.field_l10n_ec_sri_document__needs_review
+msgid "A person must look at this document: the SRI rejected it or the automatic process cannot continue."
+msgstr ""
+
+#. module: l10n_ec_sri
+#. odoo-python
+#: code:addons/l10n_ec_sri/models/mapping.py:0
+#, python-format
+msgid "A purchase settlement only takes IVA taxes: line '%s' has another kind of tax (ICE or IRBPNR). Remove it to issue the settlement."
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields,help:l10n_ec_sri.field_l10n_ec_sri_tax_return_line__display_type
+msgid "A section row holds the title of the casilleros that follow."
+msgstr ""
+
+#. module: l10n_ec_sri
+#. odoo-python
+#: code:addons/l10n_ec_sri/models/sri_tax_return.py:0
+#, python-format
+msgid "A section title cannot be edited."
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields,help:l10n_ec_sri.field_l10n_ec_sri_tax_return_line__unverified
+msgid "A total whose formula is inferred from the layout of the form: no SRI document states it. Check it against the SRI portal before filing."
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields,help:l10n_ec_sri.field_l10n_ec_sri_tax_return_line__typed_in
+msgid "A value typed by the accountant. Untick to use the default again."
+msgstr ""
+
+#. module: l10n_ec_sri
+#. odoo-python
+#: code:addons/l10n_ec_sri/models/sri_document.py:0
+#, python-format
+msgid "A voided document needs the date and the user that voided it. Use Mark as voided in SRI."
+msgstr ""
+
+#. module: l10n_ec_sri
+#. odoo-python
+#: code:addons/l10n_ec_sri/models/tax_forms_xlsx.py:0
+#: model_terms:ir.ui.view,arch_db:l10n_ec_sri.view_move_form
+#: model_terms:ir.ui.view,arch_db:l10n_ec_sri.view_sri_tax_return_form
+#, python-format
+msgid "ATS"
+msgstr ""
+
+#. module: l10n_ec_sri
+#. odoo-python
+#: code:addons/l10n_ec_sri/models/tax_forms_xlsx.py:0
+#: model_terms:ir.ui.view,arch_db:l10n_ec_sri.view_sri_tax_return_form
+#, python-format
+msgid "ATS cross-check"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_tax_return_discrepancy__ats_value
+msgid "ATS value"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_account_bank_statement_line__l10n_ec_sri_access_key
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_account_move__l10n_ec_sri_access_key
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_account_payment__l10n_ec_sri_access_key
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_document__access_key
+msgid "Access Key"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_certificate__message_needaction
+msgid "Action Needed"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_certificate__active
+msgid "Active"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_certificate__activity_ids
+msgid "Activities"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_certificate__activity_exception_decoration
+msgid "Activity Exception Decoration"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_certificate__activity_state
+msgid "Activity State"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_certificate__activity_type_icon
+msgid "Activity Type Icon"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_message__additional_info
+msgid "Additional Info"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields.selection,name:l10n_ec_sri.selection__l10n_ec_sri_reimbursement__document_type__21
+msgid "Air waybill (carta de porte aéreo)"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_tax_return__all_line_ids
+msgid "All casilleros"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields,help:l10n_ec_sri.field_res_company__l10n_ec_sri_dev_mode
+#: model:ir.model.fields,help:l10n_ec_sri.field_res_config_settings__l10n_ec_sri_dev_mode
+msgid "Allow redirecting the SRI web services to the URL in the environment variable SRI_FAKE_URL. Only honored in the testing environment."
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields.selection,name:l10n_ec_sri.selection__l10n_ec_sri_message__classification__query_authorization
+msgid "Already registered: query"
+msgstr ""
+
+#. module: l10n_ec_sri
+#. odoo-python
+#: code:addons/l10n_ec_sri/models/sri_document.py:0
+#, python-format
+msgid "An SRI document needs the record it was issued from."
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields.selection,name:l10n_ec_sri.selection__l10n_ec_sri_ats_wizard__month__04
+#: model:ir.model.fields.selection,name:l10n_ec_sri.selection__l10n_ec_sri_tax_return__month__04
+#: model:ir.model.fields.selection,name:l10n_ec_sri.selection__l10n_ec_sri_tax_return_wizard__month__04
+msgid "April"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model_terms:ir.ui.view,arch_db:l10n_ec_sri.view_sri_certificate_form
+msgid "Archived"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_ats_wizard__attachment_id
+msgid "Attachment"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_certificate__message_attachment_count
+msgid "Attachment Count"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_document__attempts
+msgid "Attempts"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields.selection,name:l10n_ec_sri.selection__l10n_ec_sri_ats_wizard__month__08
+#: model:ir.model.fields.selection,name:l10n_ec_sri.selection__l10n_ec_sri_tax_return__month__08
+#: model:ir.model.fields.selection,name:l10n_ec_sri.selection__l10n_ec_sri_tax_return_wizard__month__08
+msgid "August"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields.selection,name:l10n_ec_sri.selection__l10n_ec_sri_message__source__authorization
+msgid "Authorization"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_account_bank_statement_line__l10n_ec_sri_authorization_date
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_account_move__l10n_ec_sri_authorization_date
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_account_payment__l10n_ec_sri_authorization_date
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_document__authorization_date
+msgid "Authorization Date"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_reimbursement__authorization_number
+msgid "Authorization No."
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_account_bank_statement_line__l10n_ec_sri_authorization_number
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_account_move__l10n_ec_sri_authorization_number
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_account_payment__l10n_ec_sri_authorization_number
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_document__authorization_number
+msgid "Authorization Number"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields,help:l10n_ec_sri.field_l10n_ec_sri_reimbursement__authorization_number
+msgid "Authorization number of the supplier's document (10 to 49 digits)."
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields,help:l10n_ec_sri.field_account_bank_statement_line__l10n_ec_sri_support_auth
+#: model:ir.model.fields,help:l10n_ec_sri.field_account_move__l10n_ec_sri_support_auth
+#: model:ir.model.fields,help:l10n_ec_sri.field_account_payment__l10n_ec_sri_support_auth
+#: model:ir.model.fields,help:l10n_ec_sri.field_l10n_ec_sri_withhold_wizard__support_auth
+msgid "Authorization number of the supplier's document (10, 37 or 49 digits)."
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields,help:l10n_ec_sri.field_account_bank_statement_line__l10n_ec_sri_bill_auth
+#: model:ir.model.fields,help:l10n_ec_sri.field_account_move__l10n_ec_sri_bill_auth
+#: model:ir.model.fields,help:l10n_ec_sri.field_account_payment__l10n_ec_sri_bill_auth
+msgid "Authorization number of the supplier's document (10, 37 or 49 digits). The ATS needs it for every purchase."
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields,help:l10n_ec_sri.field_account_bank_statement_line__l10n_ec_sri_attempts
+#: model:ir.model.fields,help:l10n_ec_sri.field_account_move__l10n_ec_sri_attempts
+#: model:ir.model.fields,help:l10n_ec_sri.field_account_payment__l10n_ec_sri_attempts
+#: model:ir.model.fields,help:l10n_ec_sri.field_l10n_ec_sri_document__attempts
+msgid "Authorization queries made since the last send."
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields.selection,name:l10n_ec_sri.selection__l10n_ec_sri_document__state__authorized
+#: model_terms:ir.ui.view,arch_db:l10n_ec_sri.view_sri_document_search
+msgid "Authorized"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_document__authorized_xml
+msgid "Authorized Xml"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_account_bank_statement_line__l10n_ec_sri_auto_number
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_account_move__l10n_ec_sri_auto_number
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_account_payment__l10n_ec_sri_auto_number
+msgid "Automatic SRI Number"
+msgstr ""
+
+#. module: l10n_ec_sri
+#. odoo-python
+#: code:addons/l10n_ec_sri/models/tax_forms_xlsx.py:0
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_reimbursement__taxable_base
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_reimbursement_tax__base
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_tax_return_code__base
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_withhold_line__base
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_withhold_wizard_line__base
+#, python-format
+msgid "Base"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields,help:l10n_ec_sri.field_l10n_ec_sri_message__current
+msgid "Belongs to the latest answer of the SRI."
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_withhold_wizard__line_ids
+msgid "Bill Lines"
+msgstr ""
+
+#. module: l10n_ec_sri
+#. odoo-python
+#: code:addons/l10n_ec_sri/models/tax_forms_xlsx.py:0
+#, python-format
+msgid "By code"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_tax_return__code_ids
+#: model_terms:ir.ui.view,arch_db:l10n_ec_sri.view_sri_tax_return_form
+msgid "By retention code"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields.selection,name:l10n_ec_sri.selection__l10n_ec_sri_ats_wizard__payment_form__15
+msgid "COMPENSACIÓN DE DEUDAS"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model_terms:ir.ui.view,arch_db:l10n_ec_sri.view_sri_tax_return_form
+#: model_terms:ir.ui.view,arch_db:l10n_ec_sri.view_sri_tax_return_wizard_form
+msgid "Calculate"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.actions.act_window,name:l10n_ec_sri.action_sri_tax_return_wizard
+#: model:ir.model,name:l10n_ec_sri.model_l10n_ec_sri_tax_return_wizard
+#: model:ir.ui.menu,name:l10n_ec_sri.menu_sri_tax_return_wizard
+msgid "Calculate an SRI Tax Form"
+msgstr ""
+
+#. module: l10n_ec_sri
+#. odoo-python
+#: code:addons/l10n_ec_sri/models/sri_tax_return.py:0
+#, python-format
+msgid "Calculate the form first."
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model_terms:ir.ui.view,arch_db:l10n_ec_sri.view_sri_void_wizard_form
+#: model_terms:ir.ui.view,arch_db:l10n_ec_sri.view_sri_withhold_wizard_form
+msgid "Cancel"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields.selection,name:l10n_ec_sri.selection__l10n_ec_sri_tax_return__crosscheck_state__error
+msgid "Cannot be checked"
+msgstr ""
+
+#. module: l10n_ec_sri
+#. odoo-python
+#: code:addons/l10n_ec_sri/models/tax_forms_xlsx.py:0
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_tax_return_code__casillero
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_tax_return_line__code
+#, python-format
+msgid "Casillero"
+msgstr ""
+
+#. module: l10n_ec_sri
+#. odoo-python
+#: code:addons/l10n_ec_sri/models/sri_tax_return.py:0
+#, python-format
+msgid "Casillero %(code)s"
+msgstr ""
+
+#. module: l10n_ec_sri
+#. odoo-python
+#: code:addons/l10n_ec_sri/models/sri_tax_return.py:0
+#, python-format
+msgid "Casillero %s is computed from the books: it cannot be edited."
+msgstr ""
+
+#. module: l10n_ec_sri
+#. odoo-python
+#: code:addons/l10n_ec_sri/models/tax_forms_xlsx.py:0
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_tax_return__line_ids
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_tax_return_discrepancy__casilleros
+#: model_terms:ir.ui.view,arch_db:l10n_ec_sri.view_sri_tax_return_form
+#, python-format
+msgid "Casilleros"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_tax_return__shown_line_ids
+msgid "Casilleros with a value"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model_terms:ir.ui.view,arch_db:l10n_ec_sri.view_sri_tax_return_form
+msgid "Casilleros:"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_document__certificate_id
+#: model_terms:ir.ui.view,arch_db:l10n_ec_sri.view_sri_certificate_form
+msgid "Certificate"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_certificate__p12_file
+msgid "Certificate (.p12)"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model_terms:ir.ui.view,arch_db:l10n_ec_sri.view_sri_tax_return_form
+msgid "Check against the ATS"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model_terms:ir.ui.view,arch_db:l10n_ec_sri.view_move_form
+#: model_terms:ir.ui.view,arch_db:l10n_ec_sri.view_sri_document_form
+msgid "Check authorization"
+msgstr ""
+
+#. module: l10n_ec_sri
+#. odoo-python
+#: code:addons/l10n_ec_sri/wizard/sri_withhold_wizard.py:0
+#, python-format
+msgid "Choose a miscellaneous journal with SRI invoicing enabled to issue the withholding."
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_message__classification
+msgid "Classification"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model_terms:ir.ui.view,arch_db:l10n_ec_sri.view_sri_ats_wizard_form
+#: model_terms:ir.ui.view,arch_db:l10n_ec_sri.view_sri_tax_return_wizard_form
+msgid "Close"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields.selection,name:l10n_ec_sri.selection__l10n_ec_sri_document__state__error_transient
+msgid "Communication error"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model,name:l10n_ec_sri.model_res_company
+msgid "Companies"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_ats_wizard__company_id
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_certificate__company_id
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_document__company_id
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_message__company_id
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_reimbursement__company_id
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_reimbursement_tax__company_id
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_tax_return__company_id
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_tax_return_code__company_id
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_tax_return_discrepancy__company_id
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_tax_return_line__company_id
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_tax_return_wizard__company_id
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_withhold_line__company_id
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_withhold_wizard__company_id
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_withhold_wizard_line__company_id
+msgid "Company"
+msgstr ""
+
+#. module: l10n_ec_sri
+#. odoo-python
+#: code:addons/l10n_ec_sri/models/account_move.py:0
+#, python-format
+msgid "Company %s has no active SRI certificate. Upload the .p12 signature in Invoicing > Configuration > SRI Certificates before issuing electronic documents."
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields.selection,name:l10n_ec_sri.selection__l10n_ec_sri_reimbursement__supplier_type__02
+msgid "Company (sociedad)"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields.selection,name:l10n_ec_sri.selection__l10n_ec_sri_document__doc_type__07
+msgid "Comprobante de retención"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields.selection,name:l10n_ec_sri.selection__l10n_ec_sri_tax_return__state__computed
+msgid "Computed"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields,help:l10n_ec_sri.field_l10n_ec_sri_reimbursement_tax__amount
+msgid "Computed from the base and the tax; adjust it to match the supplier's document when it differs by a cent."
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_tax_return__computed_on
+msgid "Computed on"
+msgstr ""
+
+#. module: l10n_ec_sri
+#. odoo-python
+#: code:addons/l10n_ec_sri/models/tax_forms_xlsx.py:0
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_tax_return_discrepancy__kind
+#, python-format
+msgid "Concept"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_tax_return_line__concept
+msgid "Concept No."
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model,name:l10n_ec_sri.model_res_config_settings
+msgid "Config Settings"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields.selection,name:l10n_ec_sri.selection__l10n_ec_sri_tax_return__crosscheck_state__ok
+msgid "Consistent with the ATS"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model,name:l10n_ec_sri.model_res_partner
+msgid "Contact"
+msgstr ""
+
+#. module: l10n_ec_sri
+#. odoo-python
+#: code:addons/l10n_ec_sri/models/sri_message.py:0
+#, python-format
+msgid "Correct the data of the document and send it again. It keeps the same access key and number."
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields,help:l10n_ec_sri.field_l10n_ec_sri_reimbursement__country_code
+msgid "Country code of the payment to the supplier (ficha técnica table 25). 593 is Ecuador."
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_ats_wizard__create_uid
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_certificate__create_uid
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_document__create_uid
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_message__create_uid
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_reimbursement__create_uid
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_reimbursement_tax__create_uid
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_tax_return__create_uid
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_tax_return_code__create_uid
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_tax_return_discrepancy__create_uid
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_tax_return_line__create_uid
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_tax_return_wizard__create_uid
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_void_wizard__create_uid
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_withhold_line__create_uid
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_withhold_wizard__create_uid
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_withhold_wizard_line__create_uid
+msgid "Created by"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_ats_wizard__create_date
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_certificate__create_date
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_document__create_date
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_message__create_date
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_reimbursement__create_date
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_reimbursement_tax__create_date
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_tax_return__create_date
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_tax_return_code__create_date
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_tax_return_discrepancy__create_date
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_tax_return_line__create_date
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_tax_return_wizard__create_date
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_void_wizard__create_date
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_withhold_line__create_date
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_withhold_wizard__create_date
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_withhold_wizard_line__create_date
+msgid "Created on"
+msgstr ""
+
+#. module: l10n_ec_sri
+#. odoo-python
+#: code:addons/l10n_ec_sri/models/mapping.py:0
+#, python-format
+msgid "Credit note"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_tax_return__crosscheck_message
+msgid "Crosscheck Message"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_tax_return__crosscheck_state
+msgid "Crosscheck State"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_tax_return__crosschecked_on
+msgid "Crosschecked On"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_reimbursement__currency_id
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_reimbursement_tax__currency_id
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_withhold_line__currency_id
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_withhold_wizard__currency_id
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_withhold_wizard_line__currency_id
+msgid "Currency"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_message__current
+msgid "Current"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields,help:l10n_ec_sri.field_account_journal__l10n_ec_sri_enabled
+msgid "Customer invoices, credit notes and debit notes posted in this journal are signed and sent to the SRI. In a purchase journal, vendor bills of type Purchase Settlement (liquidación de compra) are signed and sent; other vendor bills are not. A dedicated miscellaneous journal with this option issues the withholdings (retenciones) of vendor bills, which are signed and sent too. Requires an active certificate."
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields.selection,name:l10n_ec_sri.selection__l10n_ec_sri_reimbursement__supplier_id_type__05
+msgid "Cédula"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields.selection,name:l10n_ec_sri.selection__l10n_ec_sri_ats_wizard__payment_form__17
+msgid "DINERO ELECTRÓNICO"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields,help:l10n_ec_sri.field_account_bank_statement_line__l10n_ec_sri_voided_date
+#: model:ir.model.fields,help:l10n_ec_sri.field_account_move__l10n_ec_sri_voided_date
+#: model:ir.model.fields,help:l10n_ec_sri.field_account_payment__l10n_ec_sri_voided_date
+#: model:ir.model.fields,help:l10n_ec_sri.field_l10n_ec_sri_document__voided_date
+msgid "Date the document was voided in the SRI portal (Anulación de comprobantes electrónicos)."
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields,help:l10n_ec_sri.field_l10n_ec_sri_void_wizard__voided_date
+msgid "Date the document was voided in the SRI portal."
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_certificate__days_left
+msgid "Days Left"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields.selection,name:l10n_ec_sri.selection__l10n_ec_sri_ats_wizard__month__12
+#: model:ir.model.fields.selection,name:l10n_ec_sri.selection__l10n_ec_sri_tax_return__month__12
+#: model:ir.model.fields.selection,name:l10n_ec_sri.selection__l10n_ec_sri_tax_return_wizard__month__12
+msgid "December"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields.selection,name:l10n_ec_sri.selection__l10n_ec_sri_tax_return_line__section__data
+msgid "Declaration data and counters"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_ats_wizard__payment_form
+msgid "Default Payment Form"
+msgstr ""
+
+#. module: l10n_ec_sri
+#. odoo-python
+#: code:addons/l10n_ec_sri/models/tax_forms_xlsx.py:0
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_tax_return_line__label
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_withhold_wizard_line__name
+#: model_terms:ir.ui.view,arch_db:l10n_ec_sri.view_sri_tax_return_line_tree
+#, python-format
+msgid "Description"
+msgstr ""
+
+#. module: l10n_ec_sri
+#. odoo-python
+#: code:addons/l10n_ec_sri/models/tax_forms_xlsx.py:0
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_tax_return_discrepancy__detail
+#, python-format
+msgid "Detail"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model_terms:ir.ui.view,arch_db:l10n_ec_sri.view_sri_certificate_form
+msgid "Details"
+msgstr ""
+
+#. module: l10n_ec_sri
+#. odoo-python
+#: code:addons/l10n_ec_sri/models/res_company.py:0
+#, python-format
+msgid "Development mode is only allowed in the testing environment."
+msgstr ""
+
+#. module: l10n_ec_sri
+#. odoo-python
+#: code:addons/l10n_ec_sri/models/tax_forms_xlsx.py:0
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_tax_return_discrepancy__difference
+#, python-format
+msgid "Difference"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields.selection,name:l10n_ec_sri.selection__l10n_ec_sri_tax_return__crosscheck_state__differences
+#: model_terms:ir.ui.view,arch_db:l10n_ec_sri.view_sri_tax_return_search
+msgid "Differences with the ATS"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields.selection,name:l10n_ec_sri.selection__l10n_ec_sri_tax_return_discrepancy__kind__period
+msgid "Different period"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_tax_return__discrepancy_ids
+msgid "Discrepancies"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_ats_wizard__display_name
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_certificate__display_name
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_document__display_name
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_message__display_name
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_reimbursement__display_name
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_reimbursement_tax__display_name
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_tax_return__display_name
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_tax_return_code__display_name
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_tax_return_discrepancy__display_name
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_tax_return_line__display_name
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_tax_return_wizard__display_name
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_void_wizard__display_name
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_withhold_line__display_name
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_withhold_wizard__display_name
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_withhold_wizard_line__display_name
+msgid "Display Name"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_tax_return_line__display_type
+msgid "Display Type"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_document__doc_type
+msgid "Doc Type"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_message__document_id
+#: model_terms:ir.ui.view,arch_db:l10n_ec_sri.view_sri_reimbursement_form
+msgid "Document"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_reimbursement__document_type
+msgid "Document Type"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields.selection,name:l10n_ec_sri.selection__l10n_ec_sri_reimbursement__document_type__12
+msgid "Document issued by a financial institution"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model_terms:ir.ui.view,arch_db:l10n_ec_sri.view_sri_document_search
+msgid "Document type"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields,help:l10n_ec_sri.field_res_company__l10n_ec_sri_environment
+#: model:ir.model.fields,help:l10n_ec_sri.field_res_config_settings__l10n_ec_sri_environment
+#: model_terms:ir.ui.view,arch_db:l10n_ec_sri.res_config_settings_view_form
+msgid "Documents sent in the testing environment have no tax validity."
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model_terms:ir.ui.view,arch_db:l10n_ec_sri.view_sri_ats_wizard_form
+msgid "Download"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model_terms:ir.ui.view,arch_db:l10n_ec_sri.view_move_form
+#: model_terms:ir.ui.view,arch_db:l10n_ec_sri.view_sri_document_form
+msgid "Download XML"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields.selection,name:l10n_ec_sri.selection__l10n_ec_sri_ats_wizard__state__draft
+#: model:ir.model.fields.selection,name:l10n_ec_sri.selection__l10n_ec_sri_document__state__draft
+#: model:ir.model.fields.selection,name:l10n_ec_sri.selection__l10n_ec_sri_tax_return__state__draft
+msgid "Draft"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields.selection,name:l10n_ec_sri.selection__l10n_ec_sri_ats_wizard__payment_form__21
+msgid "ENDOSO DE TÍTULOS"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model_terms:ir.ui.view,arch_db:l10n_ec_sri.res_config_settings_view_form
+msgid "Ecuador SRI"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields,help:l10n_ec_sri.field_account_tax__l10n_ec_sri_ice_code
+msgid "Ecuador: ICE rate code (codigoPorcentaje, SRI Table 18) sent for taxes of the ICE tax group. Required for ICE taxes."
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_account_journal__l10n_ec_sri_enabled
+msgid "Electronic Invoicing (SRI)"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_res_company__l10n_ec_sri_send_email
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_res_config_settings__l10n_ec_sri_send_email
+msgid "Email Authorized Documents"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_document__email_sent
+msgid "Email Sent"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model_terms:ir.ui.view,arch_db:l10n_ec_sri.res_config_settings_view_form
+msgid "Email the RIDE (PDF) and the authorized XML to the customer."
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_reimbursement__emission_point
+msgid "Emission Point"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_certificate__p12_encrypted
+msgid "Encrypted Certificate"
+msgstr ""
+
+#. module: l10n_ec_sri
+#. odoo-python
+#: code:addons/l10n_ec_sri/models/sri_certificate.py:0
+#, python-format
+msgid "Encryption rotated to master key version %s."
+msgstr ""
+
+#. module: l10n_ec_sri
+#. odoo-python
+#: code:addons/l10n_ec_sri/models/sri_certificate.py:0
+#, python-format
+msgid "Encryption rotation"
+msgstr ""
+
+#. module: l10n_ec_sri
+#. odoo-python
+#: code:addons/l10n_ec_sri/models/sri_document.py:0
+#, python-format
+msgid "Enter the date the document was voided in the SRI."
+msgstr ""
+
+#. module: l10n_ec_sri
+#. odoo-python
+#: code:addons/l10n_ec_sri/models/sri_certificate.py:0
+#, python-format
+msgid "Enter the password of the certificate."
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_document__environment
+msgid "Environment"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields.selection,name:l10n_ec_sri.selection__l10n_ec_sri_message__type__error
+msgid "Error"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_reimbursement__establishment
+msgid "Establishment"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields.selection,name:l10n_ec_sri.selection__l10n_ec_sri_certificate__state__expired
+msgid "Expired"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields.selection,name:l10n_ec_sri.selection__l10n_ec_sri_certificate__state__expiring
+msgid "Expiring soon"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.actions.act_window,name:l10n_ec_sri.action_sri_ats_wizard
+#: model:ir.model,name:l10n_ec_sri.model_l10n_ec_sri_ats_wizard
+#: model:ir.ui.menu,name:l10n_ec_sri.menu_sri_ats
+msgid "Export ATS"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model_terms:ir.ui.view,arch_db:l10n_ec_sri.view_sri_tax_return_form
+msgid "Export XLSX"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields.selection,name:l10n_ec_sri.selection__l10n_ec_sri_document__doc_type__01
+msgid "Factura"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields.selection,name:l10n_ec_sri.selection__l10n_ec_sri_document__ride_state__failed
+msgid "Failed"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields.selection,name:l10n_ec_sri.selection__l10n_ec_sri_ats_wizard__month__02
+#: model:ir.model.fields.selection,name:l10n_ec_sri.selection__l10n_ec_sri_tax_return__month__02
+#: model:ir.model.fields.selection,name:l10n_ec_sri.selection__l10n_ec_sri_tax_return_wizard__month__02
+msgid "February"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_ats_wizard__file_name
+msgid "File Name"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_certificate__p12_filename
+msgid "File name"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields.selection,name:l10n_ec_sri.selection__l10n_ec_sri_message__classification__fix_document
+msgid "Fix the document"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_certificate__message_follower_ids
+msgid "Followers"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_certificate__message_partner_ids
+msgid "Followers (Partners)"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields,help:l10n_ec_sri.field_l10n_ec_sri_certificate__activity_type_icon
+msgid "Font awesome icon e.g. fa-tasks"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields.selection,name:l10n_ec_sri.selection__l10n_ec_sri_reimbursement__supplier_id_type__08
+msgid "Foreign ID"
+msgstr ""
+
+#. module: l10n_ec_sri
+#. odoo-python
+#: code:addons/l10n_ec_sri/models/tax_forms_xlsx.py:0
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_tax_return__form
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_tax_return_discrepancy__form
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_tax_return_wizard__form
+#: model_terms:ir.ui.view,arch_db:l10n_ec_sri.view_sri_tax_return_form
+#: model_terms:ir.ui.view,arch_db:l10n_ec_sri.view_sri_tax_return_search
+#, python-format
+msgid "Form"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model_terms:ir.ui.view,arch_db:l10n_ec_sri.view_sri_tax_return_search
+msgid "Form 103"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields.selection,name:l10n_ec_sri.selection__l10n_ec_sri_tax_return__form__103
+#: model:ir.model.fields.selection,name:l10n_ec_sri.selection__l10n_ec_sri_tax_return_wizard__form__103
+msgid "Form 103 - Income tax withholdings"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model_terms:ir.ui.view,arch_db:l10n_ec_sri.view_sri_tax_return_search
+msgid "Form 104"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields.selection,name:l10n_ec_sri.selection__l10n_ec_sri_tax_return__form__104
+#: model:ir.model.fields.selection,name:l10n_ec_sri.selection__l10n_ec_sri_tax_return_wizard__form__104
+msgid "Form 104 - VAT"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_tax_return_discrepancy__form_value
+msgid "Form value"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model_terms:ir.ui.view,arch_db:l10n_ec_sri.view_sri_ats_wizard_form
+msgid "Generate"
+msgstr ""
+
+#. module: l10n_ec_sri
+#. odoo-python
+#: code:addons/l10n_ec_sri/wizard/sri_ats_wizard.py:0
+#, python-format
+msgid "Generate the ATS first."
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields.selection,name:l10n_ec_sri.selection__l10n_ec_sri_ats_wizard__state__done
+#: model:ir.model.fields.selection,name:l10n_ec_sri.selection__l10n_ec_sri_document__ride_state__done
+msgid "Generated"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields.selection,name:l10n_ec_sri.selection__l10n_ec_sri_tax_return_line__kind__gross
+msgid "Gross"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model_terms:ir.ui.view,arch_db:l10n_ec_sri.view_sri_document_search
+#: model_terms:ir.ui.view,arch_db:l10n_ec_sri.view_sri_tax_return_line_search
+#: model_terms:ir.ui.view,arch_db:l10n_ec_sri.view_sri_tax_return_search
+msgid "Group By"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_certificate__has_message
+msgid "Has Message"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_ats_wizard__id
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_certificate__id
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_document__id
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_message__id
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_reimbursement__id
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_reimbursement_tax__id
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_tax_return__id
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_tax_return_code__id
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_tax_return_discrepancy__id
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_tax_return_line__id
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_tax_return_wizard__id
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_void_wizard__id
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_withhold_line__id
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_withhold_wizard__id
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_withhold_wizard_line__id
+msgid "ID"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields.selection,name:l10n_ec_sri.selection__l10n_ec_sri_tax_return_discrepancy__kind__iva_withheld_by_customers
+msgid "IVA withheld by customers"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields.selection,name:l10n_ec_sri.selection__l10n_ec_sri_tax_return_discrepancy__kind__iva_withheld
+msgid "IVA withheld to suppliers"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_certificate__activity_exception_icon
+msgid "Icon"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields,help:l10n_ec_sri.field_l10n_ec_sri_certificate__activity_exception_icon
+msgid "Icon to indicate an exception activity."
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_message__identifier
+msgid "Identifier"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields,help:l10n_ec_sri.field_l10n_ec_sri_certificate__message_needaction
+msgid "If checked, new messages require your attention."
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields,help:l10n_ec_sri.field_l10n_ec_sri_certificate__message_has_error
+#: model:ir.model.fields,help:l10n_ec_sri.field_l10n_ec_sri_certificate__message_has_sms_error
+msgid "If checked, some messages have a delivery error."
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields.selection,name:l10n_ec_sri.selection__l10n_ec_sri_tax_return_line__section__imports
+msgid "Imports and VAT withholdings"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields.selection,name:l10n_ec_sri.selection__l10n_ec_sri_document__state__pending
+#: model_terms:ir.ui.view,arch_db:l10n_ec_sri.view_sri_document_search
+msgid "In process"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_withhold_wizard_line__income_tax_id
+msgid "Income Tax Withholding"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields.selection,name:l10n_ec_sri.selection__l10n_ec_sri_withhold_line__kind__1
+msgid "Income tax (renta)"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields.selection,name:l10n_ec_sri.selection__l10n_ec_sri_tax_return_discrepancy__kind__income_base
+msgid "Income tax: base"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields.selection,name:l10n_ec_sri.selection__l10n_ec_sri_tax_return_discrepancy__kind__income_withheld
+msgid "Income tax: withheld"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields.selection,name:l10n_ec_sri.selection__l10n_ec_sri_reimbursement__supplier_type__01
+msgid "Individual (persona natural)"
+msgstr ""
+
+#. module: l10n_ec_sri
+#. odoo-python
+#: code:addons/l10n_ec_sri/models/sri_message.py:0
+#, python-format
+msgid "Informational: no action is required."
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields.selection,name:l10n_ec_sri.selection__l10n_ec_sri_reimbursement__document_type__01
+msgid "Invoice (factura)"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_certificate__message_is_follower
+msgid "Is Follower"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_reimbursement__issue_date
+msgid "Issue Date"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model_terms:ir.ui.view,arch_db:l10n_ec_sri.view_sri_withhold_wizard_form
+msgid "Issue Withholding"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model,name:l10n_ec_sri.model_l10n_ec_sri_withhold_wizard
+msgid "Issue a Withholding (retención)"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_certificate__issuer
+msgid "Issuer"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model_terms:ir.ui.view,arch_db:l10n_ec_sri.view_sri_tax_return_line_tree
+msgid "Items"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields.selection,name:l10n_ec_sri.selection__l10n_ec_sri_ats_wizard__month__01
+#: model:ir.model.fields.selection,name:l10n_ec_sri.selection__l10n_ec_sri_tax_return__month__01
+#: model:ir.model.fields.selection,name:l10n_ec_sri.selection__l10n_ec_sri_tax_return_wizard__month__01
+msgid "January"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model,name:l10n_ec_sri.model_account_journal
+msgid "Journal"
+msgstr ""
+
+#. module: l10n_ec_sri
+#. odoo-python
+#: code:addons/l10n_ec_sri/models/account_journal.py:0
+#, python-format
+msgid "Journal %(journal)s must be dedicated to withholdings to issue them to the SRI, but it has posted entries that are not withholdings (%(entry)s). Use another journal."
+msgstr ""
+
+#. module: l10n_ec_sri
+#. odoo-python
+#: code:addons/l10n_ec_sri/models/account_move.py:0
+#, python-format
+msgid "Journal %s is dedicated to SRI withholdings: post this entry in another journal."
+msgstr ""
+
+#. module: l10n_ec_sri
+#. odoo-python
+#: code:addons/l10n_ec_sri/models/account_journal.py:0
+#, python-format
+msgid "Journal %s is used by the company for automatic entries (exchange differences, cash basis taxes, opening balance or as its default miscellaneous journal), which a withholding journal rejects. Create a dedicated Retenciones miscellaneous journal for the SRI withholdings instead."
+msgstr ""
+
+#. module: l10n_ec_sri
+#. odoo-python
+#: code:addons/l10n_ec_sri/models/account_journal.py:0
+#, python-format
+msgid "Journal %s issues purchase settlements to the SRI: set its emission entity and emission point (3 digits each)."
+msgstr ""
+
+#. module: l10n_ec_sri
+#. odoo-python
+#: code:addons/l10n_ec_sri/models/account_journal.py:0
+#, python-format
+msgid "Journal %s issues withholdings to the SRI: set its emission entity and emission point (3 digits each)."
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model,name:l10n_ec_sri.model_account_move
+msgid "Journal Entry"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_tax_return_code__move_line_ids
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_tax_return_line__move_line_ids
+msgid "Journal Items"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model_terms:ir.ui.view,arch_db:l10n_ec_sri.view_sri_tax_return_form
+#: model_terms:ir.ui.view,arch_db:l10n_ec_sri.view_sri_tax_return_line_tree
+msgid "Journal items"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields.selection,name:l10n_ec_sri.selection__l10n_ec_sri_ats_wizard__month__07
+#: model:ir.model.fields.selection,name:l10n_ec_sri.selection__l10n_ec_sri_tax_return__month__07
+#: model:ir.model.fields.selection,name:l10n_ec_sri.selection__l10n_ec_sri_tax_return_wizard__month__07
+msgid "July"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields.selection,name:l10n_ec_sri.selection__l10n_ec_sri_ats_wizard__month__06
+#: model:ir.model.fields.selection,name:l10n_ec_sri.selection__l10n_ec_sri_tax_return__month__06
+#: model:ir.model.fields.selection,name:l10n_ec_sri.selection__l10n_ec_sri_tax_return_wizard__month__06
+msgid "June"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_tax_return_line__kind
+#: model_terms:ir.ui.view,arch_db:l10n_ec_sri.view_sri_tax_return_line_search
+msgid "Kind"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_tax_return_discrepancy__kind_label
+msgid "Kind Label"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_res_company__l10n_ec_sri_gran_contribuyente
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_res_config_settings__l10n_ec_sri_gran_contribuyente
+msgid "Large Taxpayer Resolution"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_certificate__last_alert_days
+msgid "Last Alert Days"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_document__last_attempt_at
+msgid "Last Attempt At"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_ats_wizard____last_update
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_certificate____last_update
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_document____last_update
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_message____last_update
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_reimbursement____last_update
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_reimbursement_tax____last_update
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_tax_return____last_update
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_tax_return_code____last_update
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_tax_return_discrepancy____last_update
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_tax_return_line____last_update
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_tax_return_wizard____last_update
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_void_wizard____last_update
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_withhold_line____last_update
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_withhold_wizard____last_update
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_withhold_wizard_line____last_update
+msgid "Last Modified on"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_document__last_result_json
+msgid "Last Result Json"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_ats_wizard__write_uid
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_certificate__write_uid
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_document__write_uid
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_message__write_uid
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_reimbursement__write_uid
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_reimbursement_tax__write_uid
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_tax_return__write_uid
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_tax_return_code__write_uid
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_tax_return_discrepancy__write_uid
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_tax_return_line__write_uid
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_tax_return_wizard__write_uid
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_void_wizard__write_uid
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_withhold_line__write_uid
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_withhold_wizard__write_uid
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_withhold_wizard_line__write_uid
+msgid "Last Updated by"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_ats_wizard__write_date
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_certificate__write_date
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_document__write_date
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_message__write_date
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_reimbursement__write_date
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_reimbursement_tax__write_date
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_tax_return__write_date
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_tax_return_code__write_date
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_tax_return_discrepancy__write_date
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_tax_return_line__write_date
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_tax_return_wizard__write_date
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_void_wizard__write_date
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_withhold_line__write_date
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_withhold_wizard__write_date
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_withhold_wizard_line__write_date
+msgid "Last Updated on"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_document__current_message_ids
+msgid "Latest SRI Messages"
+msgstr ""
+
+#. module: l10n_ec_sri
+#. odoo-python
+#: code:addons/l10n_ec_sri/models/mapping.py:0
+#, python-format
+msgid "Line '%s' has no tax. Use IVA 0%%, 'No objeto' or 'Exento' explicitly: the SRI requires a tax on every line."
+msgstr ""
+
+#. module: l10n_ec_sri
+#. odoo-python
+#: code:addons/l10n_ec_sri/models/mapping.py:0
+#, python-format
+msgid "Line '%s' produced no tax detail."
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_tax_return__lines_json
+msgid "Lines Json"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields.selection,name:l10n_ec_sri.selection__l10n_ec_sri_document__doc_type__03
+msgid "Liquidación de compra"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields,help:l10n_ec_sri.field_l10n_ec_sri_tax_return_line__shown
+msgid "Listed by default: the casillero has a value (or one typed in), or the section row has such a casillero."
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_certificate__message_main_attachment_id
+msgid "Main Attachment"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model_terms:ir.ui.view,arch_db:l10n_ec_sri.res_config_settings_view_form
+msgid "Manage certificates"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:res.groups,comment:l10n_ec_sri.group_sri_manager
+msgid "Manages the SRI signing certificate, the SRI environment and the electronic documents."
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model_terms:ir.ui.view,arch_db:l10n_ec_sri.view_sri_tax_return_line_tree
+msgid "Manual"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_tax_return_line__value
+#: model:ir.model.fields.selection,name:l10n_ec_sri.selection__l10n_ec_sri_tax_return_line__kind__manual
+#: model_terms:ir.ui.view,arch_db:l10n_ec_sri.view_sri_tax_return_line_search
+msgid "Manual input"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields.selection,name:l10n_ec_sri.selection__l10n_ec_sri_ats_wizard__month__03
+#: model:ir.model.fields.selection,name:l10n_ec_sri.selection__l10n_ec_sri_tax_return__month__03
+#: model:ir.model.fields.selection,name:l10n_ec_sri.selection__l10n_ec_sri_tax_return_wizard__month__03
+msgid "March"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model,name:l10n_ec_sri.model_l10n_ec_sri_void_wizard
+msgid "Mark an SRI Document as Voided"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model_terms:ir.ui.view,arch_db:l10n_ec_sri.view_sri_void_wizard_form
+msgid "Mark as voided"
+msgstr ""
+
+#. module: l10n_ec_sri
+#. odoo-python
+#: code:addons/l10n_ec_sri/models/sri_document.py:0
+#: model_terms:ir.ui.view,arch_db:l10n_ec_sri.view_move_form
+#: model_terms:ir.ui.view,arch_db:l10n_ec_sri.view_sri_document_form
+#, python-format
+msgid "Mark as voided in SRI"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_certificate__key_version
+msgid "Master key version"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields,help:l10n_ec_sri.field_l10n_ec_sri_certificate__key_version
+msgid "Master key version of the stored secrets; 'mixed' while the password and the file are still under different versions (run the rotation)."
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields.selection,name:l10n_ec_sri.selection__l10n_ec_sri_ats_wizard__month__05
+#: model:ir.model.fields.selection,name:l10n_ec_sri.selection__l10n_ec_sri_tax_return__month__05
+#: model:ir.model.fields.selection,name:l10n_ec_sri.selection__l10n_ec_sri_tax_return_wizard__month__05
+msgid "May"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_message__message
+msgid "Message"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_certificate__message_has_error
+msgid "Message Delivery error"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields,help:l10n_ec_sri.field_l10n_ec_sri_message__message
+msgid "Message text as returned by the SRI."
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_certificate__message_ids
+msgid "Messages"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields,help:l10n_ec_sri.field_l10n_ec_sri_withhold_wizard__journal_id
+msgid "Miscellaneous journal with SRI invoicing enabled. Its emission entity and point number the withholdings."
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_ats_wizard__month
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_tax_return__month
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_tax_return_wizard__month
+msgid "Month"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_document__move_id
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_reimbursement__move_id
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_reimbursement_tax__move_id
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_withhold_line__move_id
+msgid "Move"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_tax_return_line__move_line_count
+msgid "Move Line Count"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_certificate__my_activity_date_deadline
+msgid "My Activity Deadline"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_certificate__name
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_tax_return__name
+msgid "Name"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_document__needs_review
+msgid "Needs Review"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields.selection,name:l10n_ec_sri.selection__l10n_ec_sri_message__classification__stop
+msgid "Needs human action"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model_terms:ir.ui.view,arch_db:l10n_ec_sri.view_sri_document_search
+msgid "Needs review"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields.selection,name:l10n_ec_sri.selection__l10n_ec_sri_tax_return_line__kind__net
+msgid "Net"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_certificate__activity_date_deadline
+msgid "Next Activity Deadline"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_certificate__activity_summary
+msgid "Next Activity Summary"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_certificate__activity_type_id
+msgid "Next Activity Type"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_document__next_attempt_at
+msgid "Next Attempt At"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_document__ride_next_attempt_at
+msgid "Next RIDE Attempt"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields,help:l10n_ec_sri.field_l10n_ec_sri_reimbursement__sequential
+msgid "Nine digits, e.g. 000000008."
+msgstr ""
+
+#. module: l10n_ec_sri
+#. odoo-python
+#: code:addons/l10n_ec_sri/models/sri_tax_return.py:0
+#, python-format
+msgid "No journal item fed the casillero %s."
+msgstr ""
+
+#. module: l10n_ec_sri
+#. odoo-python
+#: code:addons/l10n_ec_sri/models/sri_tax_return.py:0
+#, python-format
+msgid "No journal item fed the retention code %s."
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields.selection,name:l10n_ec_sri.selection__res_company__l10n_ec_sri_rimpe__none
+msgid "Not RIMPE"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields.selection,name:l10n_ec_sri.selection__l10n_ec_sri_document__state__not_authorized
+msgid "Not authorized"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields.selection,name:l10n_ec_sri.selection__l10n_ec_sri_tax_return__crosscheck_state__none
+msgid "Not checked"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields.selection,name:l10n_ec_sri.selection__l10n_ec_sri_document__doc_type__04
+msgid "Nota de crédito"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields.selection,name:l10n_ec_sri.selection__l10n_ec_sri_document__doc_type__05
+msgid "Nota de débito"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields.selection,name:l10n_ec_sri.selection__l10n_ec_sri_ats_wizard__month__11
+#: model:ir.model.fields.selection,name:l10n_ec_sri.selection__l10n_ec_sri_tax_return__month__11
+#: model:ir.model.fields.selection,name:l10n_ec_sri.selection__l10n_ec_sri_tax_return_wizard__month__11
+msgid "November"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model_terms:ir.ui.view,arch_db:l10n_ec_sri.view_sri_reimbursement_form
+msgid "Number"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields,help:l10n_ec_sri.field_l10n_ec_sri_tax_return_line__concept
+msgid "Number in the SRI XML/JSON guide."
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_certificate__message_needaction_counter
+msgid "Number of Actions"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_certificate__message_has_error_counter
+msgid "Number of errors"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields,help:l10n_ec_sri.field_l10n_ec_sri_certificate__message_needaction_counter
+msgid "Number of messages requiring action"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields,help:l10n_ec_sri.field_l10n_ec_sri_certificate__message_has_error_counter
+msgid "Number of messages with delivery error"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields.selection,name:l10n_ec_sri.selection__l10n_ec_sri_ats_wizard__payment_form__20
+msgid "OTROS CON UTILIZACIÓN DEL SISTEMA FINANCIERO"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields.selection,name:l10n_ec_sri.selection__l10n_ec_sri_ats_wizard__month__10
+#: model:ir.model.fields.selection,name:l10n_ec_sri.selection__l10n_ec_sri_tax_return__month__10
+#: model:ir.model.fields.selection,name:l10n_ec_sri.selection__l10n_ec_sri_tax_return_wizard__month__10
+msgid "October"
+msgstr ""
+
+#. module: l10n_ec_sri
+#. odoo-python
+#: code:addons/l10n_ec_sri/models/sri_document.py:0
+#, python-format
+msgid "Only SRI managers can mark a document as voided in the SRI."
+msgstr ""
+
+#. module: l10n_ec_sri
+#. odoo-python
+#: code:addons/l10n_ec_sri/models/sri_certificate.py:0
+#, python-format
+msgid "Only SRI managers can rotate the encryption."
+msgstr ""
+
+#. module: l10n_ec_sri
+#. odoo-python
+#: code:addons/l10n_ec_sri/models/account_tax.py:0
+#, python-format
+msgid "Only SRI managers can update the withholding rates."
+msgstr ""
+
+#. module: l10n_ec_sri
+#. odoo-python
+#: code:addons/l10n_ec_sri/models/sri_tax_return.py:0
+#, python-format
+msgid "Only accounting managers can edit the forms."
+msgstr ""
+
+#. module: l10n_ec_sri
+#. odoo-python
+#: code:addons/l10n_ec_sri/wizard/sri_ats_wizard.py:0
+#, python-format
+msgid "Only accounting managers can export the ATS."
+msgstr ""
+
+#. module: l10n_ec_sri
+#. odoo-python
+#: code:addons/l10n_ec_sri/models/sri_tax_return.py:0
+#, python-format
+msgid "Only accounting managers can use the SRI tax forms."
+msgstr ""
+
+#. module: l10n_ec_sri
+#. odoo-python
+#: code:addons/l10n_ec_sri/models/sri_document.py:0
+#, python-format
+msgid "Only authorized documents can be marked as voided in the SRI. A document the SRI never authorized is corrected and sent again, or cancelled, without voiding."
+msgstr ""
+
+#. module: l10n_ec_sri
+#. odoo-python
+#: code:addons/l10n_ec_sri/models/sri_document.py:0
+#, python-format
+msgid "Only authorized documents have a RIDE."
+msgstr ""
+
+#. module: l10n_ec_sri
+#. odoo-python
+#: code:addons/l10n_ec_sri/models/sri_document.py:0
+#, python-format
+msgid "Only rejected documents can be retried: wait for the result."
+msgstr ""
+
+#. module: l10n_ec_sri
+#. odoo-python
+#: code:addons/l10n_ec_sri/models/sri_document.py:0
+#, python-format
+msgid "Only signed documents can be sent."
+msgstr ""
+
+#. module: l10n_ec_sri
+#. odoo-python
+#: code:addons/l10n_ec_sri/models/sri_tax_return.py:0
+#, python-format
+msgid "Only the manual casilleros of a form can be edited."
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields,help:l10n_ec_sri.field_l10n_ec_sri_void_wizard__reference
+msgid "Optional: the reason, or any reference the SRI portal gave you."
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields,help:l10n_ec_sri.field_account_tax__l10n_ec_sri_percentage_code
+msgid "Overrides the SRI IVA code derived from the tax group. Use the codigoPorcentaje of Table 17, e.g. 6 = No objeto de IVA, 7 = Exento de IVA, 8 = IVA diferenciado."
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_withhold_wizard__partner_id
+msgid "Partner"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields.selection,name:l10n_ec_sri.selection__l10n_ec_sri_reimbursement__supplier_id_type__06
+msgid "Passport"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_certificate__password
+msgid "Password"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_certificate__password_encrypted
+msgid "Password Encrypted"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields.selection,name:l10n_ec_sri.selection__l10n_ec_sri_tax_return_line__section__payment
+msgid "Payment"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_reimbursement__country_code
+msgid "Payment Country"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields.selection,name:l10n_ec_sri.selection__l10n_ec_sri_reimbursement__document_type__19
+msgid "Payment of fees or contributions"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields.selection,name:l10n_ec_sri.selection__l10n_ec_sri_tax_return_line__section__abroad
+msgid "Payments abroad"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields.selection,name:l10n_ec_sri.selection__l10n_ec_sri_tax_return_line__section__residents
+msgid "Payments in the country"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields.selection,name:l10n_ec_sri.selection__l10n_ec_sri_document__ride_state__pending
+msgid "Pending"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_withhold_line__rate
+msgid "Percentage"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model_terms:ir.ui.view,arch_db:l10n_ec_sri.view_sri_withhold_wizard_form
+msgid ""
+"Pick the income tax and VAT withholding of each line. The VAT\n"
+"                    withholding applies to the VAT amount of the line."
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields,help:l10n_ec_sri.field_l10n_ec_sri_message__summary
+msgid "Plain-English gloss of the SRI message."
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model_terms:ir.ui.view,arch_db:l10n_ec_sri.view_sri_tax_return_form
+msgid "Print PDF"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields,help:l10n_ec_sri.field_res_partner__l10n_ec_sri_related_party
+#: model:ir.model.fields,help:l10n_ec_sri.field_res_users__l10n_ec_sri_related_party
+msgid "Printed as <parteRel> in the withholdings (retenciones) issued to this supplier."
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model_terms:ir.ui.view,arch_db:l10n_ec_sri.res_config_settings_view_form
+msgid "Printed on every document when they apply to the company."
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields.selection,name:l10n_ec_sri.selection__l10n_ec_sri_document__environment__produccion
+#: model:ir.model.fields.selection,name:l10n_ec_sri.selection__res_company__l10n_ec_sri_environment__produccion
+msgid "Production (producción)"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_res_company__l10n_ec_sri_provider_ruc
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_res_config_settings__l10n_ec_sri_provider_ruc
+msgid "Provider RUC"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields.selection,name:l10n_ec_sri.selection__l10n_ec_sri_reimbursement__document_type__20
+msgid "Public service document"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields.selection,name:l10n_ec_sri.selection__l10n_ec_sri_reimbursement__document_type__03
+msgid "Purchase settlement (liquidación de compra)"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields.selection,name:l10n_ec_sri.selection__l10n_ec_sri_tax_return_line__section__purchases
+msgid "Purchases"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields.selection,name:l10n_ec_sri.selection__l10n_ec_sri_tax_return_discrepancy__kind__purchases_zero_base
+msgid "Purchases: 0% base"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields.selection,name:l10n_ec_sri.selection__l10n_ec_sri_tax_return_discrepancy__kind__purchases_iva
+msgid "Purchases: IVA"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields.selection,name:l10n_ec_sri.selection__l10n_ec_sri_tax_return_discrepancy__kind__purchases_exempt
+msgid "Purchases: exempt from IVA"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields.selection,name:l10n_ec_sri.selection__l10n_ec_sri_tax_return_discrepancy__kind__purchases_not_subject
+msgid "Purchases: not subject to IVA"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields.selection,name:l10n_ec_sri.selection__l10n_ec_sri_tax_return_discrepancy__kind__purchases_taxed_base
+msgid "Purchases: taxed base"
+msgstr ""
+
+#. module: l10n_ec_sri
+#. odoo-python
+#: code:addons/l10n_ec_sri/models/sri_document.py:0
+#, python-format
+msgid "RIDE"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.actions.report,name:l10n_ec_sri.action_report_ride
+msgid "RIDE (SRI)"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_document__ride_attempts
+msgid "RIDE Attempts"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_document__ride_error
+msgid "RIDE Error"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_account_bank_statement_line__l10n_ec_sri_ride_state
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_account_move__l10n_ec_sri_ride_state
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_account_payment__l10n_ec_sri_ride_state
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_document__ride_state
+msgid "RIDE Status"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields.selection,name:l10n_ec_sri.selection__res_company__l10n_ec_sri_rimpe__emprendedor
+msgid "RIMPE - Emprendedor"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields.selection,name:l10n_ec_sri.selection__res_company__l10n_ec_sri_rimpe__negocio_popular
+msgid "RIMPE - Negocio Popular"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_res_company__l10n_ec_sri_rimpe
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_res_config_settings__l10n_ec_sri_rimpe
+msgid "RIMPE Regime"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields.selection,name:l10n_ec_sri.selection__l10n_ec_sri_reimbursement__supplier_id_type__04
+msgid "RUC"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_certificate__ruc
+msgid "RUC in certificate"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields,help:l10n_ec_sri.field_res_company__l10n_ec_sri_provider_ruc
+#: model:ir.model.fields,help:l10n_ec_sri.field_res_config_settings__l10n_ec_sri_provider_ruc
+msgid "RUC of the software provider. It is sent as the additional field 'RUC Proveedor' of every document (SRI technical sheet, Annex 26)."
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model_terms:ir.ui.view,arch_db:l10n_ec_sri.view_sri_certificate_form
+msgid "Re-encrypt the stored secrets with the current master key version."
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields.selection,name:l10n_ec_sri.selection__l10n_ec_sri_document__state__sent
+msgid "Received by the SRI"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields.selection,name:l10n_ec_sri.selection__l10n_ec_sri_message__source__reception
+msgid "Reception"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_message__recommended_action
+msgid "Recommended Action"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_void_wizard__reference
+msgid "Reference or Reason"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields,help:l10n_ec_sri.field_account_bank_statement_line__l10n_ec_sri_voided_reference
+#: model:ir.model.fields,help:l10n_ec_sri.field_account_move__l10n_ec_sri_voided_reference
+#: model:ir.model.fields,help:l10n_ec_sri.field_account_payment__l10n_ec_sri_voided_reference
+#: model:ir.model.fields,help:l10n_ec_sri.field_l10n_ec_sri_document__voided_reference
+msgid "Reference or reason recorded when the document was voided."
+msgstr ""
+
+#. module: l10n_ec_sri
+#. odoo-python
+#: code:addons/l10n_ec_sri/models/sri_document.py:0
+#, python-format
+msgid "Reference: %s"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model_terms:ir.ui.view,arch_db:l10n_ec_sri.view_move_form
+#: model_terms:ir.ui.view,arch_db:l10n_ec_sri.view_sri_document_form
+msgid "Regenerate RIDE"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model_terms:ir.ui.view,arch_db:l10n_ec_sri.view_sri_reimbursement_form
+msgid "Reimbursed Document"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_account_bank_statement_line__l10n_ec_reimbursement_ids
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_account_move__l10n_ec_reimbursement_ids
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_account_payment__l10n_ec_reimbursement_ids
+msgid "Reimbursed Documents"
+msgstr ""
+
+#. module: l10n_ec_sri
+#. odoo-python
+#: code:addons/l10n_ec_sri/models/mapping.py:0
+#, python-format
+msgid "Reimbursed document %(number)s: %(error)s"
+msgstr ""
+
+#. module: l10n_ec_sri
+#. odoo-python
+#: code:addons/l10n_ec_sri/models/mapping.py:0
+#, python-format
+msgid "Reimbursed documents can only be declared on an invoice or a purchase settlement, not on a credit or debit note."
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_reimbursement_tax__reimbursement_id
+msgid "Reimbursement"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model_terms:ir.ui.view,arch_db:l10n_ec_sri.view_move_form_l10n_ec_reimbursement
+msgid "Reimbursements"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model_terms:ir.ui.view,arch_db:l10n_ec_sri.view_sri_document_search
+msgid "Rejected"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields.selection,name:l10n_ec_sri.selection__l10n_ec_sri_document__state__rejected
+msgid "Rejected (DEVUELTA)"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_res_partner__l10n_ec_sri_related_party
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_res_users__l10n_ec_sri_related_party
+msgid "Related Party (SRI)"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_res_company__l10n_ec_sri_obligado_contabilidad
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_res_config_settings__l10n_ec_sri_obligado_contabilidad
+msgid "Required to Keep Accounting"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields,help:l10n_ec_sri.field_res_company__l10n_ec_sri_agente_retencion
+#: model:ir.model.fields,help:l10n_ec_sri.field_res_config_settings__l10n_ec_sri_agente_retencion
+msgid "Resolution number (without leading zeros) when the company is a designated withholding agent."
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields,help:l10n_ec_sri.field_res_company__l10n_ec_sri_contribuyente_especial
+#: model:ir.model.fields,help:l10n_ec_sri.field_res_config_settings__l10n_ec_sri_contribuyente_especial
+msgid "Resolution number when the company is a special taxpayer."
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields,help:l10n_ec_sri.field_res_company__l10n_ec_sri_gran_contribuyente
+#: model:ir.model.fields,help:l10n_ec_sri.field_res_config_settings__l10n_ec_sri_gran_contribuyente
+msgid "Resolution number when the company is classified as a large taxpayer (Gran Contribuyente)."
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_certificate__activity_user_id
+msgid "Responsible User"
+msgstr ""
+
+#. module: l10n_ec_sri
+#. odoo-python
+#: code:addons/l10n_ec_sri/models/tax_forms_xlsx.py:0
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_tax_return_code__code
+#, python-format
+msgid "Retention Code"
+msgstr ""
+
+#. module: l10n_ec_sri
+#. odoo-python
+#: code:addons/l10n_ec_sri/models/sri_tax_return.py:0
+#, python-format
+msgid "Retention code %(code)s"
+msgstr ""
+
+#. module: l10n_ec_sri
+#. odoo-python
+#: code:addons/l10n_ec_sri/models/tax_forms.py:0
+#, python-format
+msgid "Retention code %(code)s (%(tax)s) has no casillero in the 103: left out."
+msgstr ""
+
+#. module: l10n_ec_sri
+#. odoo-python
+#: code:addons/l10n_ec_sri/models/tax_forms.py:0
+#, python-format
+msgid "Retention code %(code)s withheld %(amount)s but its casillero %(casillero)s has no valor retenido in the 2026 guide: only the base is counted."
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields.selection,name:l10n_ec_sri.selection__l10n_ec_sri_tax_return_discrepancy__kind__unmapped_code
+msgid "Retention code without casillero"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model_terms:ir.ui.view,arch_db:l10n_ec_sri.view_move_form
+#: model_terms:ir.ui.view,arch_db:l10n_ec_sri.view_sri_document_form
+msgid "Retry (same key)"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_tax_return_code__return_id
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_tax_return_discrepancy__return_id
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_tax_return_line__return_id
+msgid "Return"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.actions.server,name:l10n_ec_sri.action_sri_certificate_rotate
+#: model_terms:ir.ui.view,arch_db:l10n_ec_sri.view_sri_certificate_form
+msgid "Rotate certificate password encryption"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_tax_return_line__display_label
+msgid "Row title"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model,name:l10n_ec_sri.model_l10n_ec_sri_draft_only
+msgid "Rows editable only on a draft invoice"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields.selection,name:l10n_ec_sri.selection__l10n_ec_sri_ats_wizard__payment_form__01
+msgid "SIN UTILIZACION DEL SISTEMA FINANCIERO"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_certificate__message_has_sms_error
+msgid "SMS Delivery error"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model_terms:ir.ui.view,arch_db:l10n_ec_sri.view_move_form
+msgid "SRI"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.actions.act_window,name:l10n_ec_sri.action_sri_certificate
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_res_company__l10n_ec_sri_certificate_ids
+#: model:ir.ui.menu,name:l10n_ec_sri.menu_sri_certificates
+msgid "SRI Certificates"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_withhold_line__code
+msgid "SRI Code"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_res_company__l10n_ec_sri_dev_mode
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_res_config_settings__l10n_ec_sri_dev_mode
+msgid "SRI Development Mode"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_account_bank_statement_line__l10n_ec_sri_document_id
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_account_move__l10n_ec_sri_document_id
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_account_payment__l10n_ec_sri_document_id
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_void_wizard__document_id
+msgid "SRI Document"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.actions.act_window,name:l10n_ec_sri.action_sri_document
+#: model:ir.ui.menu,name:l10n_ec_sri.menu_sri_documents
+msgid "SRI Documents"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model,name:l10n_ec_sri.model_l10n_ec_sri_document
+msgid "SRI Electronic Document"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:res.groups,name:l10n_ec_sri.group_sri_manager
+msgid "SRI Electronic Invoicing Manager"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_res_company__l10n_ec_sri_environment
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_res_config_settings__l10n_ec_sri_environment
+msgid "SRI Environment"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_account_tax__l10n_ec_sri_ice_code
+msgid "SRI ICE Code"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model,name:l10n_ec_sri.model_l10n_ec_sri_message
+msgid "SRI Message"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_account_bank_statement_line__l10n_ec_sri_message_ids
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_account_move__l10n_ec_sri_message_ids
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_account_payment__l10n_ec_sri_message_ids
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_document__sri_message_ids
+#: model_terms:ir.ui.view,arch_db:l10n_ec_sri.view_sri_document_form
+msgid "SRI Messages"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_account_bank_statement_line__l10n_ec_sri_needs_review
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_account_move__l10n_ec_sri_needs_review
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_account_payment__l10n_ec_sri_needs_review
+msgid "SRI Needs Review"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_account_tax__l10n_ec_sri_percentage_code
+msgid "SRI Percentage Code"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_account_bank_statement_line__l10n_ec_sri_attempts
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_account_move__l10n_ec_sri_attempts
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_account_payment__l10n_ec_sri_attempts
+msgid "SRI Queries"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model,name:l10n_ec_sri.model_report_l10n_ec_sri_report_ride_document
+msgid "SRI RIDE report"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model,name:l10n_ec_sri.model_l10n_ec_sri_reimbursement
+msgid "SRI Reimbursed Document"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model,name:l10n_ec_sri.model_l10n_ec_sri_reimbursement_tax
+msgid "SRI Reimbursed Document Tax"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model,name:l10n_ec_sri.model_l10n_ec_sri_certificate
+msgid "SRI Signing Certificate"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_account_bank_statement_line__l10n_ec_sri_state
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_account_move__l10n_ec_sri_state
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_account_payment__l10n_ec_sri_state
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_document__state
+msgid "SRI Status"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.actions.report,name:l10n_ec_sri.action_report_tax_return
+#: model:ir.model,name:l10n_ec_sri.model_l10n_ec_sri_tax_return
+msgid "SRI Tax Form (104 / 103)"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model,name:l10n_ec_sri.model_l10n_ec_sri_tax_return_line
+msgid "SRI Tax Form Casillero"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model,name:l10n_ec_sri.model_l10n_ec_sri_tax_return_code
+msgid "SRI Tax Form Retention Code"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model,name:l10n_ec_sri.model_l10n_ec_sri_tax_return_discrepancy
+msgid "SRI Tax Form vs ATS Discrepancy"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.actions.act_window,name:l10n_ec_sri.action_sri_tax_return
+#: model:ir.ui.menu,name:l10n_ec_sri.menu_sri_tax_returns
+msgid "SRI Tax Forms (104 / 103)"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model,name:l10n_ec_sri.model_l10n_ec_sri_withhold_line
+msgid "SRI Withholding Line"
+msgstr ""
+
+#. module: l10n_ec_sri
+#. odoo-python
+#: code:addons/l10n_ec_sri/models/sri_certificate.py:0
+#, python-format
+msgid "SRI certificate expired"
+msgstr ""
+
+#. module: l10n_ec_sri
+#. odoo-python
+#: code:addons/l10n_ec_sri/models/sri_certificate.py:0
+#, python-format
+msgid "SRI certificate expires in %s days"
+msgstr ""
+
+#. module: l10n_ec_sri
+#. odoo-python
+#: code:addons/l10n_ec_sri/models/account_move.py:0
+#, python-format
+msgid "SRI code"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_res_config_settings__l10n_ec_sri_country_code
+msgid "SRI country code"
+msgstr ""
+
+#. module: l10n_ec_sri
+#. odoo-python
+#: code:addons/l10n_ec_sri/models/mapping.py:0
+#, python-format
+msgid "SRI documents must be issued in USD."
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model_terms:ir.ui.view,arch_db:l10n_ec_sri.view_account_invoice_filter
+msgid "SRI in process"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields,help:l10n_ec_sri.field_l10n_ec_sri_message__identifier
+msgid "SRI message identifier (technical sheet, section 11)."
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model_terms:ir.ui.view,arch_db:l10n_ec_sri.view_account_invoice_filter
+msgid "SRI rejected"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model_terms:ir.ui.view,arch_db:l10n_ec_sri.view_account_invoice_filter
+msgid "SRI voided"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:mail.template,name:l10n_ec_sri.mail_template_authorized
+msgid "SRI: authorized electronic document"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.actions.server,name:l10n_ec_sri.ir_cron_check_certificate_expiry_ir_actions_server
+#: model:ir.cron,cron_name:l10n_ec_sri.ir_cron_check_certificate_expiry
+msgid "SRI: certificate expiry alerts"
+msgstr ""
+
+#. module: l10n_ec_sri
+#. odoo-python
+#: code:addons/l10n_ec_sri/models/sri_document.py:0
+#, python-format
+msgid "SRI: review the electronic document"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.actions.server,name:l10n_ec_sri.ir_cron_process_documents_ir_actions_server
+#: model:ir.cron,cron_name:l10n_ec_sri.ir_cron_process_documents
+msgid "SRI: send and query electronic documents"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields.selection,name:l10n_ec_sri.selection__l10n_ec_sri_tax_return_line__section__sales
+msgid "Sales"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields.selection,name:l10n_ec_sri.selection__l10n_ec_sri_reimbursement__document_type__02
+msgid "Sales note (nota de venta RISE)"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields.selection,name:l10n_ec_sri.selection__l10n_ec_sri_tax_return_discrepancy__kind__sales_zero_base
+msgid "Sales: 0% base"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields.selection,name:l10n_ec_sri.selection__l10n_ec_sri_tax_return_discrepancy__kind__sales_iva
+msgid "Sales: IVA"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields.selection,name:l10n_ec_sri.selection__l10n_ec_sri_tax_return_discrepancy__kind__sales_not_subject
+msgid "Sales: not subject to IVA"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields.selection,name:l10n_ec_sri.selection__l10n_ec_sri_tax_return_discrepancy__kind__sales_taxed_base
+msgid "Sales: taxed base"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_tax_return_line__section
+#: model:ir.model.fields.selection,name:l10n_ec_sri.selection__l10n_ec_sri_tax_return_line__display_type__line_section
+#: model_terms:ir.ui.view,arch_db:l10n_ec_sri.view_sri_tax_return_line_search
+msgid "Section"
+msgstr ""
+
+#. module: l10n_ec_sri
+#. odoo-python
+#: code:addons/l10n_ec_sri/wizard/sri_withhold_wizard.py:0
+#, python-format
+msgid "Select at least one withholding tax (income tax or VAT)."
+msgstr ""
+
+#. module: l10n_ec_sri
+#. odoo-python
+#: code:addons/l10n_ec_sri/models/mapping.py:0
+#, python-format
+msgid "Select the invoice that this document modifies (%s)."
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields,help:l10n_ec_sri.field_res_company__l10n_ec_sri_send_email
+#: model:ir.model.fields,help:l10n_ec_sri.field_res_config_settings__l10n_ec_sri_send_email
+msgid "Send the RIDE and the authorized XML to the customer once the SRI authorizes the document."
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model_terms:ir.ui.view,arch_db:l10n_ec_sri.view_move_form
+#: model_terms:ir.ui.view,arch_db:l10n_ec_sri.view_sri_document_form
+msgid "Send to SRI"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model_terms:ir.ui.view,arch_db:l10n_ec_sri.res_config_settings_view_form
+msgid "Sent as \"RUC Proveedor\" in the additional information of every document."
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields.selection,name:l10n_ec_sri.selection__l10n_ec_sri_ats_wizard__month__09
+#: model:ir.model.fields.selection,name:l10n_ec_sri.selection__l10n_ec_sri_tax_return__month__09
+#: model:ir.model.fields.selection,name:l10n_ec_sri.selection__l10n_ec_sri_tax_return_wizard__month__09
+msgid "September"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_reimbursement__sequence
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_tax_return_line__sequence
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_withhold_line__sequence
+msgid "Sequence"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_reimbursement__sequential
+msgid "Sequential"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_certificate__serial_number
+msgid "Serial Number"
+msgstr ""
+
+#. module: l10n_ec_sri
+#. odoo-python
+#: code:addons/l10n_ec_sri/models/mapping.py:0
+#, python-format
+msgid "Set the address of the company %s."
+msgstr ""
+
+#. module: l10n_ec_sri
+#. odoo-python
+#: code:addons/l10n_ec_sri/models/mapping.py:0
+#, python-format
+msgid "Set the document type and number of the bill %s."
+msgstr ""
+
+#. module: l10n_ec_sri
+#. odoo-python
+#: code:addons/l10n_ec_sri/models/mapping.py:0
+#, python-format
+msgid "Set the identification (RUC, cédula, passport) of %s."
+msgstr ""
+
+#. module: l10n_ec_sri
+#. odoo-python
+#: code:addons/l10n_ec_sri/models/mapping.py:0
+#, python-format
+msgid "Set the identification type of %s."
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_tax_return__show_all_lines
+#: model_terms:ir.ui.view,arch_db:l10n_ec_sri.view_sri_tax_return_form
+msgid "Show all casilleros"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields,help:l10n_ec_sri.field_l10n_ec_sri_tax_return__show_all_lines
+msgid "Show every casillero of the form. By default only the ones with a value are listed."
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model_terms:ir.ui.view,arch_db:l10n_ec_sri.view_sri_tax_return_form
+msgid "Show only the casilleros with a value"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_tax_return_line__shown
+msgid "Shown"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields.selection,name:l10n_ec_sri.selection__l10n_ec_sri_document__state__signed
+msgid "Signed"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_document__signed_xml
+msgid "Signed Xml"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_document__since
+msgid "Since"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields,help:l10n_ec_sri.field_l10n_ec_sri_certificate__last_alert_days
+msgid "Smallest alert threshold (days) already notified: 0 = none yet, -1 = the expiry itself."
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_message__source
+msgid "Source"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_res_company__l10n_ec_sri_contribuyente_especial
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_res_config_settings__l10n_ec_sri_contribuyente_especial
+msgid "Special Taxpayer Number"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_ats_wizard__state
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_tax_return__state
+msgid "State"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model_terms:ir.ui.view,arch_db:l10n_ec_sri.view_sri_document_search
+msgid "Status"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields,help:l10n_ec_sri.field_l10n_ec_sri_certificate__activity_state
+msgid ""
+"Status based on activities\n"
+"Overdue: Due date is already passed\n"
+"Today: Activity date is today\n"
+"Planned: Future activities."
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_certificate__subject
+msgid "Subject"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_ats_wizard__summary
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_message__summary
+msgid "Summary"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model_terms:ir.ui.view,arch_db:l10n_ec_sri.view_sri_reimbursement_form
+msgid "Supplier"
+msgstr ""
+
+#. module: l10n_ec_sri
+#. odoo-python
+#: code:addons/l10n_ec_sri/models/mapping.py:0
+#, python-format
+msgid "Supplier %s has no identification (RUC, cédula or passport); it is required to issue a purchase settlement."
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_account_bank_statement_line__l10n_ec_sri_bill_auth
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_account_move__l10n_ec_sri_bill_auth
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_account_payment__l10n_ec_sri_bill_auth
+msgid "Supplier Authorization No."
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_reimbursement__supplier_identification
+msgid "Supplier ID"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_reimbursement__supplier_id_type
+msgid "Supplier ID Type"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_reimbursement__supplier_type
+msgid "Supplier Type"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model_terms:ir.ui.view,arch_db:l10n_ec_sri.view_move_form_l10n_ec_reimbursement
+msgid "Supplier documents paid on behalf of the customer. The invoice is then sent to the SRI as a reimbursement (codDocReembolso 41)."
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_withhold_wizard__support_code
+msgid "Support Type"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_account_bank_statement_line__l10n_ec_sri_support_code
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_account_move__l10n_ec_sri_support_code
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_account_payment__l10n_ec_sri_support_code
+msgid "Support Type (SRI)"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_account_bank_statement_line__l10n_ec_sri_support_auth
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_account_move__l10n_ec_sri_support_auth
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_account_payment__l10n_ec_sri_support_auth
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_withhold_wizard__support_auth
+msgid "Supporting Authorization No."
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields.selection,name:l10n_ec_sri.selection__l10n_ec_sri_message__source__system
+msgid "System"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields.selection,name:l10n_ec_sri.selection__l10n_ec_sri_ats_wizard__payment_form__19
+msgid "TARJETA DE CRÉDITO"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields.selection,name:l10n_ec_sri.selection__l10n_ec_sri_ats_wizard__payment_form__16
+msgid "TARJETA DE DÉBITO"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields.selection,name:l10n_ec_sri.selection__l10n_ec_sri_ats_wizard__payment_form__18
+msgid "TARJETA PREPAGO"
+msgstr ""
+
+#. module: l10n_ec_sri
+#. odoo-python
+#: code:addons/l10n_ec_sri/models/tax_forms.py:0
+#, python-format
+msgid "Tag %(code)s (Reporte %(form)s) is not a casillero of the form on this period: ignored."
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model,name:l10n_ec_sri.model_account_tax
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_reimbursement__tax_amount
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_reimbursement_tax__tax_id
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_withhold_line__tax_id
+#: model:ir.model.fields.selection,name:l10n_ec_sri.selection__l10n_ec_sri_tax_return_line__kind__tax
+msgid "Tax"
+msgstr ""
+
+#. module: l10n_ec_sri
+#. odoo-python
+#: code:addons/l10n_ec_sri/models/tax_forms.py:0
+#, python-format
+msgid "Tax %(tax)s has no tags of the form 104: mapped to casillero %(casillero)s by its tax group."
+msgstr ""
+
+#. module: l10n_ec_sri
+#. odoo-python
+#: code:addons/l10n_ec_sri/models/mapping.py:0
+#, python-format
+msgid "Tax %(tax)s: %(code)s is not an IVA code of the SRI."
+msgstr ""
+
+#. module: l10n_ec_sri
+#. odoo-python
+#: code:addons/l10n_ec_sri/models/mapping.py:0
+#, python-format
+msgid "Tax %(tax)s: %(error)s"
+msgstr ""
+
+#. module: l10n_ec_sri
+#. odoo-python
+#: code:addons/l10n_ec_sri/models/mapping.py:0
+#, python-format
+msgid "Tax %s has no ATS code: set it in the tax form, it is the withholding code the SRI expects."
+msgstr ""
+
+#. module: l10n_ec_sri
+#. odoo-python
+#: code:addons/l10n_ec_sri/models/mapping.py:0
+#, python-format
+msgid "Tax %s has no SRI equivalent. Use an Ecuadorian IVA/ICE tax or set its tax group type."
+msgstr ""
+
+#. module: l10n_ec_sri
+#. odoo-python
+#: code:addons/l10n_ec_sri/wizard/sri_withhold_wizard.py:0
+#, python-format
+msgid "Tax %s has no account for the withheld amount."
+msgstr ""
+
+#. module: l10n_ec_sri
+#. odoo-python
+#: code:addons/l10n_ec_sri/models/mapping.py:0
+#, python-format
+msgid "Tax %s is an ICE tax: set its SRI ICE code (Table 18) in the tax form, field 'SRI ICE Code'."
+msgstr ""
+
+#. module: l10n_ec_sri
+#. odoo-python
+#: code:addons/l10n_ec_sri/models/mapping.py:0
+#, python-format
+msgid "Tax %s is not a purchase withholding tax."
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_reimbursement_tax__amount
+msgid "Tax Amount"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields.selection,name:l10n_ec_sri.selection__l10n_ec_sri_tax_return_line__section__settlement
+msgid "Tax settlement"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_reimbursement__tax_ids
+msgid "Taxes"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields.selection,name:l10n_ec_sri.selection__l10n_ec_sri_message__classification__retry_later
+msgid "Temporary SRI problem"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields.selection,name:l10n_ec_sri.selection__l10n_ec_sri_document__environment__pruebas
+#: model:ir.model.fields.selection,name:l10n_ec_sri.selection__res_company__l10n_ec_sri_environment__pruebas
+msgid "Testing (pruebas)"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model_terms:ir.ui.view,arch_db:l10n_ec_sri.res_config_settings_view_form
+msgid ""
+"The .p12 certificate that signs your documents. Its password is\n"
+"                                stored encrypted with a key kept outside the database."
+msgstr ""
+
+#. module: l10n_ec_sri
+#. odoo-python
+#: code:addons/l10n_ec_sri/models/ats.py:0
+#, python-format
+msgid "The ATS cannot be generated until these documents are fixed:"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields,help:l10n_ec_sri.field_res_config_settings__l10n_ec_sri_country_code
+msgid ""
+"The ISO country code in two chars. \n"
+"You can use this field for quick search."
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields,help:l10n_ec_sri.field_account_bank_statement_line__l10n_ec_sri_ride_state
+#: model:ir.model.fields,help:l10n_ec_sri.field_account_move__l10n_ec_sri_ride_state
+#: model:ir.model.fields,help:l10n_ec_sri.field_account_payment__l10n_ec_sri_ride_state
+#: model:ir.model.fields,help:l10n_ec_sri.field_l10n_ec_sri_document__ride_state
+msgid "The PDF is rendered after the authorization. A failure never changes the authorization: it is retried automatically a few times."
+msgstr ""
+
+#. module: l10n_ec_sri
+#. odoo-python
+#: code:addons/l10n_ec_sri/models/sri_document.py:0
+#, python-format
+msgid "The RIDE could not be generated: %s"
+msgstr ""
+
+#. module: l10n_ec_sri
+#. odoo-python
+#: code:addons/l10n_ec_sri/models/sri_document.py:0
+#, python-format
+msgid "The RIDE was generated."
+msgstr ""
+
+#. module: l10n_ec_sri
+#. odoo-python
+#: code:addons/l10n_ec_sri/models/ats.py:0
+#, python-format
+msgid "The RUC of %(company)s must have 13 digits and end in 001 (it is %(ruc)s)."
+msgstr ""
+
+#. module: l10n_ec_sri
+#. odoo-python
+#: code:addons/l10n_ec_sri/models/sri_message.py:0
+#, python-format
+msgid "The SRI already has this document. Its authorization is queried automatically; do not send it again."
+msgstr ""
+
+#. module: l10n_ec_sri
+#. odoo-python
+#: code:addons/l10n_ec_sri/models/account_move.py:0
+#, python-format
+msgid "The SRI certificate of %s has expired. Upload a new one."
+msgstr ""
+
+#. module: l10n_ec_sri
+#. odoo-python
+#: code:addons/l10n_ec_sri/models/sri_document.py:0
+#, python-format
+msgid "The SRI could not be reached (%s)."
+msgstr ""
+
+#. module: l10n_ec_sri
+#. odoo-python
+#: code:addons/l10n_ec_sri/models/sri_document.py:0
+#, python-format
+msgid "The SRI did not accept the document."
+msgstr ""
+
+#. module: l10n_ec_sri
+#. odoo-python
+#: code:addons/l10n_ec_sri/models/sri_document.py:0
+#, python-format
+msgid "The SRI document %s cannot be signed again in state %s."
+msgstr ""
+
+#. module: l10n_ec_sri
+#. odoo-python
+#: code:addons/l10n_ec_sri/models/sri_message.py:0
+#, python-format
+msgid "The SRI had a temporary problem. The document will be sent again automatically."
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model_terms:ir.ui.view,arch_db:l10n_ec_sri.res_config_settings_view_form
+msgid ""
+"The SRI rejects an income withholding whose rate differs from its\n"
+"                                table. Align the rates of the income withholding taxes that were\n"
+"                                never used on a posted entry; the used ones are listed."
+msgstr ""
+
+#. module: l10n_ec_sri
+#. odoo-python
+#: code:addons/l10n_ec_sri/models/sri_certificate.py:0
+#, python-format
+msgid "The SRI signing certificate expires in %s days."
+msgstr ""
+
+#. module: l10n_ec_sri
+#. odoo-python
+#: code:addons/l10n_ec_sri/models/sri_certificate.py:0
+#, python-format
+msgid "The SRI signing certificate has expired. Upload a new one now."
+msgstr ""
+
+#. module: l10n_ec_sri
+#. odoo-python
+#: code:addons/l10n_ec_sri/models/mapping.py:0
+#, python-format
+msgid "The SRI total (%(sri)s) differs from the Odoo total (%(odoo)s). Set the company tax rounding method to 'Round per Line'."
+msgstr ""
+
+#. module: l10n_ec_sri
+#. odoo-python
+#: code:addons/l10n_ec_sri/models/sri_document.py:0
+#, python-format
+msgid ""
+"The XML does not pass the SRI schema validation:\n"
+"%s"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.constraint,message:l10n_ec_sri.constraint_l10n_ec_sri_document_access_key_unique
+msgid "The access key must be unique."
+msgstr ""
+
+#. module: l10n_ec_sri
+#. odoo-python
+#: code:addons/l10n_ec_sri/models/sri_document.py:0
+#, python-format
+msgid "The access key would change (date, number or environment). An SRI document keeps its key for life: restore the original data or issue a credit note."
+msgstr ""
+
+#. module: l10n_ec_sri
+#. odoo-python
+#: code:addons/l10n_ec_sri/models/sri_certificate.py:0
+#, python-format
+msgid "The certificate cannot be used: %s"
+msgstr ""
+
+#. module: l10n_ec_sri
+#. odoo-python
+#: code:addons/l10n_ec_sri/models/sri_certificate.py:0
+#, python-format
+msgid "The certificate could not be opened. Check the password and that the file is a valid .p12 (PKCS#12) certificate."
+msgstr ""
+
+#. module: l10n_ec_sri
+#. odoo-python
+#: code:addons/l10n_ec_sri/models/sri_document.py:0
+#, python-format
+msgid "The document cannot be signed: %s"
+msgstr ""
+
+#. module: l10n_ec_sri
+#. odoo-python
+#: code:addons/l10n_ec_sri/models/mapping.py:0
+#, python-format
+msgid "The document has no product lines."
+msgstr ""
+
+#. module: l10n_ec_sri
+#. odoo-python
+#: code:addons/l10n_ec_sri/models/sri_document.py:0
+#, python-format
+msgid "The document has no signed XML."
+msgstr ""
+
+#. module: l10n_ec_sri
+#. odoo-python
+#: code:addons/l10n_ec_sri/models/mapping.py:0
+#, python-format
+msgid "The document is not valid for the SRI: %s"
+msgstr ""
+
+#. module: l10n_ec_sri
+#. odoo-python
+#: code:addons/l10n_ec_sri/models/sri_document.py:0
+#, python-format
+msgid "The document was authorized but the RIDE could not be generated after %(n)s attempts. Use Regenerate RIDE to try again; if it keeps failing, ask your administrator to check the server log."
+msgstr ""
+
+#. module: l10n_ec_sri
+#. odoo-python
+#: code:addons/l10n_ec_sri/models/sri_document.py:0
+#, python-format
+msgid "The document was authorized but the RIDE could not be generated yet (attempt %(n)s). It will be retried automatically; no action is needed unless it keeps failing."
+msgstr ""
+
+#. module: l10n_ec_sri
+#. odoo-python
+#: code:addons/l10n_ec_sri/wizard/sri_ats_wizard.py:0
+#, python-format
+msgid ""
+"The generated ATS does not match the SRI schema:\n"
+"%s"
+msgstr ""
+
+#. module: l10n_ec_sri
+#. odoo-python
+#: code:addons/l10n_ec_sri/models/ats.py:0
+#, python-format
+msgid "The identification type of %s is not valid for the ATS."
+msgstr ""
+
+#. module: l10n_ec_sri
+#. odoo-python
+#: code:addons/l10n_ec_sri/models/account_move.py:0
+#, python-format
+msgid "The journal items of %s do not match its withheld taxes. Cancel it and issue the withholding again from the bill."
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields,help:l10n_ec_sri.field_account_bank_statement_line__l10n_ec_sri_auto_number
+#: model:ir.model.fields,help:l10n_ec_sri.field_account_move__l10n_ec_sri_auto_number
+#: model:ir.model.fields,help:l10n_ec_sri.field_account_payment__l10n_ec_sri_auto_number
+msgid "The number comes from the journal series (entity, emission point and next sequential), so the form never asks for it."
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model_terms:ir.ui.view,arch_db:l10n_ec_sri.view_sri_certificate_form
+msgid ""
+"The password is encrypted with a key that lives outside the database\n"
+"                        and can never be read back. Only one certificate per company is\n"
+"                        active: activating this one archives the others."
+msgstr ""
+
+#. module: l10n_ec_sri
+#. odoo-python
+#: code:addons/l10n_ec_sri/models/res_company.py:0
+#, python-format
+msgid "The provider RUC must have 13 digits."
+msgstr ""
+
+#. module: l10n_ec_sri
+#. odoo-python
+#: code:addons/l10n_ec_sri/models/sri_reimbursement.py:0
+#, python-format
+msgid "The reimbursements of %s can only be changed while it is in draft."
+msgstr ""
+
+#. module: l10n_ec_sri
+#. odoo-python
+#: code:addons/l10n_ec_sri/models/account_move.py:0
+#, python-format
+msgid "The supplier authorization number of %s must have 10, 37 or 49 digits."
+msgstr ""
+
+#. module: l10n_ec_sri
+#. odoo-python
+#: code:addons/l10n_ec_sri/wizard/sri_withhold_wizard.py:0
+#, python-format
+msgid "The supporting authorization number must have 10, 37 or 49 digits."
+msgstr ""
+
+#. module: l10n_ec_sri
+#. odoo-python
+#: code:addons/l10n_ec_sri/models/sri_document.py:0
+#, python-format
+msgid "The voiding date cannot be before the authorization date (%s)."
+msgstr ""
+
+#. module: l10n_ec_sri
+#. odoo-python
+#: code:addons/l10n_ec_sri/models/sri_document.py:0
+#, python-format
+msgid "The voiding date cannot be in the future."
+msgstr ""
+
+#. module: l10n_ec_sri
+#. odoo-python
+#: code:addons/l10n_ec_sri/models/account_move.py:0
+#, python-format
+msgid "The withheld row of %(tax)s in %(move)s has a wrong value (%(problem)s). Cancel the withholding and issue it again from the bill."
+msgstr ""
+
+#. module: l10n_ec_sri
+#. odoo-python
+#: code:addons/l10n_ec_sri/models/sri_withhold_line.py:0
+#, python-format
+msgid "The withheld taxes of %s can only be changed while it is in draft."
+msgstr ""
+
+#. module: l10n_ec_sri
+#. odoo-python
+#: code:addons/l10n_ec_sri/models/account_tax.py:0
+#, python-format
+msgid "The withholding rates already match the SRI table."
+msgstr ""
+
+#. module: l10n_ec_sri
+#. odoo-python
+#: code:addons/l10n_ec_sri/models/sri_tax_return.py:0
+#: code:addons/l10n_ec_sri/wizard/sri_ats_wizard.py:0
+#, python-format
+msgid "The year must have four digits."
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.constraint,message:l10n_ec_sri.constraint_l10n_ec_sri_tax_return_period_unique
+msgid "There is already a return of this form for that company and month."
+msgstr ""
+
+#. module: l10n_ec_sri
+#. odoo-python
+#: code:addons/l10n_ec_sri/models/sri_document.py:0
+#, python-format
+msgid "There is nothing to query for a document in state %s."
+msgstr ""
+
+#. module: l10n_ec_sri
+#. odoo-python
+#: code:addons/l10n_ec_sri/models/sri_message.py:0
+#, python-format
+msgid "This cannot be solved by sending again. Check the RUC, the establishment and the certificate with the SRI, or ask support."
+msgstr ""
+
+#. module: l10n_ec_sri
+#. odoo-python
+#: code:addons/l10n_ec_sri/models/account_move.py:0
+#, python-format
+msgid "This document has no SRI record."
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model_terms:ir.ui.view,arch_db:l10n_ec_sri.view_sri_document_form
+msgid "This document needs attention. See the SRI messages below."
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields.selection,name:l10n_ec_sri.selection__l10n_ec_sri_reimbursement__document_type__11
+msgid "Tickets (pasajes)"
+msgstr ""
+
+#. module: l10n_ec_sri
+#. odoo-python
+#: code:addons/l10n_ec_sri/models/tax_forms_xlsx.py:0
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_tax_return_line__unverified
+#: model_terms:ir.ui.view,arch_db:l10n_ec_sri.view_sri_tax_return_line_search
+#, python-format
+msgid "To verify"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields.selection,name:l10n_ec_sri.selection__l10n_ec_sri_tax_return_line__kind__total
+#: model_terms:ir.ui.view,arch_db:l10n_ec_sri.view_move_form
+#: model_terms:ir.ui.view,arch_db:l10n_ec_sri.view_move_form_l10n_ec_reimbursement
+#: model_terms:ir.ui.view,arch_db:l10n_ec_sri.view_sri_reimbursement_form
+msgid "Total"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields.selection,name:l10n_ec_sri.selection__l10n_ec_sri_tax_return_line__section__total
+msgid "Total and payment"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_message__type
+msgid "Type"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields,help:l10n_ec_sri.field_l10n_ec_sri_certificate__activity_exception_decoration
+msgid "Type of the exception activity on record."
+msgstr ""
+
+#. module: l10n_ec_sri
+#. odoo-python
+#: code:addons/l10n_ec_sri/models/tax_forms_xlsx.py:0
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_tax_return_line__typed_in
+#, python-format
+msgid "Typed in"
+msgstr ""
+
+#. module: l10n_ec_sri
+#. odoo-python
+#: code:addons/l10n_ec_sri/models/mapping.py:0
+#, python-format
+msgid "Unsupported SRI document type %s."
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_tax_return__unverified_codes
+msgid "Unverified Codes"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model_terms:ir.ui.view,arch_db:l10n_ec_sri.res_config_settings_view_form
+msgid "Update withholding rates from SRI table"
+msgstr ""
+
+#. module: l10n_ec_sri
+#. odoo-python
+#: code:addons/l10n_ec_sri/models/sri_certificate.py:0
+#, python-format
+msgid "Upload the certificate file (.p12)."
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields,help:l10n_ec_sri.field_l10n_ec_sri_ats_wizard__payment_form
+msgid "Used for purchases and sales whose payment method is not an SRI payment form."
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_withhold_wizard_line__vat_amount
+msgid "VAT"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields.selection,name:l10n_ec_sri.selection__l10n_ec_sri_withhold_line__kind__2
+msgid "VAT (IVA)"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_withhold_wizard_line__vat_tax_id
+msgid "VAT Withholding"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields.selection,name:l10n_ec_sri.selection__l10n_ec_sri_certificate__state__valid
+msgid "Valid"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_certificate__valid_from
+msgid "Valid From"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_certificate__valid_to
+msgid "Valid To"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_certificate__state
+msgid "Validity"
+msgstr ""
+
+#. module: l10n_ec_sri
+#. odoo-python
+#: code:addons/l10n_ec_sri/models/tax_forms_xlsx.py:0
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_tax_return_line__value_text
+#: model_terms:ir.ui.view,arch_db:l10n_ec_sri.view_sri_tax_return_line_tree
+#, python-format
+msgid "Value"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_withhold_wizard__move_id
+msgid "Vendor Bill"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model_terms:ir.ui.view,arch_db:l10n_ec_sri.view_sri_document_search
+msgid "Voided"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_account_bank_statement_line__l10n_ec_sri_voided_by
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_account_move__l10n_ec_sri_voided_by
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_account_payment__l10n_ec_sri_voided_by
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_document__voided_by
+msgid "Voided By"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_account_bank_statement_line__l10n_ec_sri_voided_date
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_account_move__l10n_ec_sri_voided_date
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_account_payment__l10n_ec_sri_voided_date
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_document__voided_date
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_void_wizard__voided_date
+msgid "Voided On"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields.selection,name:l10n_ec_sri.selection__l10n_ec_sri_document__state__voided
+msgid "Voided in the SRI"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model_terms:ir.ui.view,arch_db:l10n_ec_sri.view_sri_document_form
+msgid "Voiding"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_account_bank_statement_line__l10n_ec_sri_voided_reference
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_account_move__l10n_ec_sri_voided_reference
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_account_payment__l10n_ec_sri_voided_reference
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_document__voided_reference
+msgid "Voiding Reference"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields.selection,name:l10n_ec_sri.selection__l10n_ec_sri_message__classification__warning
+#: model:ir.model.fields.selection,name:l10n_ec_sri.selection__l10n_ec_sri_message__type__advertencia
+msgid "Warning"
+msgstr ""
+
+#. module: l10n_ec_sri
+#. odoo-python
+#: code:addons/l10n_ec_sri/models/tax_forms_xlsx.py:0
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_ats_wizard__warnings
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_tax_return__warnings
+#, python-format
+msgid "Warnings"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_certificate__website_message_ids
+msgid "Website Messages"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields,help:l10n_ec_sri.field_l10n_ec_sri_certificate__website_message_ids
+msgid "Website communication history"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields,help:l10n_ec_sri.field_l10n_ec_sri_document__since
+msgid "When the wait started."
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model_terms:ir.ui.view,arch_db:l10n_ec_sri.view_sri_tax_return_line_search
+msgid "With a value"
+msgstr ""
+
+#. module: l10n_ec_sri
+#. odoo-python
+#: code:addons/l10n_ec_sri/models/tax_forms_xlsx.py:0
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_tax_return_code__withheld
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_withhold_line__amount
+#, python-format
+msgid "Withheld"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_account_bank_statement_line__l10n_ec_withhold_origin_id
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_account_move__l10n_ec_withhold_origin_id
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_account_payment__l10n_ec_withhold_origin_id
+msgid "Withheld Bill"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_withhold_line__kind
+msgid "Withheld Tax"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_account_bank_statement_line__l10n_ec_withhold_line_ids
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_account_move__l10n_ec_withhold_line_ids
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_account_payment__l10n_ec_withhold_line_ids
+msgid "Withheld Taxes"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model_terms:ir.ui.view,arch_db:l10n_ec_sri.view_move_form
+msgid "Withholding"
+msgstr ""
+
+#. module: l10n_ec_sri
+#. odoo-python
+#: code:addons/l10n_ec_sri/models/account_move.py:0
+#: model_terms:ir.ui.view,arch_db:l10n_ec_sri.view_sri_withhold_wizard_form
+#, python-format
+msgid "Withholding (retención)"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_res_company__l10n_ec_sri_agente_retencion
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_res_config_settings__l10n_ec_sri_agente_retencion
+msgid "Withholding Agent Resolution"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_withhold_wizard__date
+msgid "Withholding Date"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_account_bank_statement_line__l10n_ec_withhold_ids
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_account_move__l10n_ec_withhold_ids
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_account_payment__l10n_ec_withhold_ids
+msgid "Withholding Entries"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_withhold_wizard__journal_id
+msgid "Withholding Journal"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model,name:l10n_ec_sri.model_l10n_ec_sri_withhold_wizard_line
+msgid "Withholding Wizard Line"
+msgstr ""
+
+#. module: l10n_ec_sri
+#. odoo-python
+#: code:addons/l10n_ec_sri/models/mapping.py:0
+#, python-format
+msgid "Withholding code %(code)s uses %(rate)s%%, but the SRI expects %(expected)s%%. Update the tax rate before issuing."
+msgstr ""
+
+#. module: l10n_ec_sri
+#. odoo-python
+#: code:addons/l10n_ec_sri/wizard/sri_withhold_wizard.py:0
+#, python-format
+msgid "Withholding of %s"
+msgstr ""
+
+#. module: l10n_ec_sri
+#. odoo-python
+#: code:addons/l10n_ec_sri/models/account_tax.py:0
+#, python-format
+msgid "Withholding rates"
+msgstr ""
+
+#. module: l10n_ec_sri
+#. odoo-python
+#: code:addons/l10n_ec_sri/models/account_move.py:0
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_account_bank_statement_line__l10n_ec_withhold_count
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_account_move__l10n_ec_withhold_count
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_account_payment__l10n_ec_withhold_count
+#: model_terms:ir.ui.view,arch_db:l10n_ec_sri.view_move_form
+#: model_terms:ir.ui.view,arch_db:l10n_ec_sri.view_sri_withhold_tree
+#, python-format
+msgid "Withholdings"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.actions.act_window,name:l10n_ec_sri.action_sri_withhold
+#: model:ir.ui.menu,name:l10n_ec_sri.menu_sri_withholds
+msgid "Withholdings (SRI)"
+msgstr ""
+
+#. module: l10n_ec_sri
+#. odoo-python
+#: code:addons/l10n_ec_sri/wizard/sri_withhold_wizard.py:0
+#, python-format
+msgid "Withholdings are issued from a posted vendor bill."
+msgstr ""
+
+#. module: l10n_ec_sri
+#. odoo-python
+#: code:addons/l10n_ec_sri/wizard/sri_withhold_wizard.py:0
+#, python-format
+msgid "Withholdings are only issued for Ecuadorian companies."
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_withhold_wizard_line__wizard_id
+msgid "Wizard"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields,help:l10n_ec_sri.field_l10n_ec_sri_certificate__password
+msgid "Write-only. It is encrypted with a key kept outside the database."
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields,help:l10n_ec_sri.field_l10n_ec_sri_certificate__p12_file
+msgid "Write-only. The file is encrypted with a key kept outside the database."
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model_terms:ir.ui.view,arch_db:l10n_ec_sri.view_sri_certificate_form
+msgid "Write-only: leave empty to keep the current one"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_ats_wizard__year
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_tax_return__year
+#: model:ir.model.fields,field_description:l10n_ec_sri.field_l10n_ec_sri_tax_return_wizard__year
+#: model_terms:ir.ui.view,arch_db:l10n_ec_sri.view_sri_tax_return_search
+msgid "Year"
+msgstr ""
+
+#. module: l10n_ec_sri
+#. odoo-python
+#: code:addons/l10n_ec_sri/wizard/sri_ats_wizard.py:0
+#, python-format
+msgid "You cannot export the ATS of %s."
+msgstr ""
+
+#. module: l10n_ec_sri
+#. odoo-python
+#: code:addons/l10n_ec_sri/models/sri_tax_return.py:0
+#, python-format
+msgid "You cannot use the SRI tax forms of %s."
+msgstr ""
+
+#. module: l10n_ec_sri
+#. odoo-python
+#: code:addons/l10n_ec_sri/models/account_move.py:0
+#, python-format
+msgid "amount"
+msgstr ""
+
+#. module: l10n_ec_sri
+#. odoo-python
+#: code:addons/l10n_ec_sri/models/account_move.py:0
+#, python-format
+msgid "base"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields,help:l10n_ec_sri.field_account_bank_statement_line__l10n_ec_sri_support_code
+#: model:ir.model.fields,help:l10n_ec_sri.field_account_move__l10n_ec_sri_support_code
+#: model:ir.model.fields,help:l10n_ec_sri.field_account_payment__l10n_ec_sri_support_code
+msgid "codSustento: the tax support of the purchase (ATS table 5)."
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.model.fields,help:l10n_ec_sri.field_l10n_ec_sri_withhold_line__code
+msgid "codigoRetencion (Table 20)."
+msgstr ""
+
+#. module: l10n_ec_sri
+#. odoo-python
+#: code:addons/l10n_ec_sri/models/ats.py:0
+#, python-format
+msgid "empty"
+msgstr ""
+
+#. module: l10n_ec_sri
+#. odoo-python
+#: code:addons/l10n_ec_sri/models/ats.py:0
+#, python-format
+msgid "it does not reference the document it modifies."
+msgstr ""
+
+#. module: l10n_ec_sri
+#. odoo-python
+#: code:addons/l10n_ec_sri/models/ats.py:0
+#, python-format
+msgid "it has no supplier authorization number (ATS tab)."
+msgstr ""
+
+#. module: l10n_ec_sri
+#. odoo-python
+#: code:addons/l10n_ec_sri/models/ats.py:0
+#, python-format
+msgid "its Support Type %s is not allowed for document type %s (ATS table 5): change it in the ATS tab."
+msgstr ""
+
+#. module: l10n_ec_sri
+#. odoo-python
+#: code:addons/l10n_ec_sri/models/ats.py:0
+#, python-format
+msgid "its document type %r is not an ATS purchase."
+msgstr ""
+
+#. module: l10n_ec_sri
+#. odoo-python
+#: code:addons/l10n_ec_sri/models/ats.py:0
+#, python-format
+msgid "not authorized by the SRI yet: left out of the ATS."
+msgstr ""
+
+#. module: l10n_ec_sri
+#. odoo-python
+#: code:addons/l10n_ec_sri/models/account_move.py:0
+#, python-format
+msgid "percentage"
+msgstr ""
+
+#. module: l10n_ec_sri
+#. odoo-python
+#: code:addons/l10n_ec_sri/models/ats.py:0
+#, python-format
+msgid "reimbursement documents of a purchase are not exported: register it in the DIMM."
+msgstr ""
+
+#. module: l10n_ec_sri
+#. odoo-python
+#: code:addons/l10n_ec_sri/models/ats.py:0
+#, python-format
+msgid "the withholding %s has no 001-001-000000001 number."
+msgstr ""
+
+#. module: l10n_ec_sri
+#. odoo-python
+#: code:addons/l10n_ec_sri/models/ats.py:0
+#, python-format
+msgid "voided in the SRI portal: not reported."
+msgstr ""
+
+#. module: l10n_ec_sri
+#. odoo-python
+#: code:addons/l10n_ec_sri/models/ats.py:0
+#, python-format
+msgid "withholding not authorized by the SRI (or voided): not reported."
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:mail.template,subject:l10n_ec_sri.mail_template_authorized
+msgid "{{ object.company_id.name }}: electronic document {{ object.name }}"
+msgstr ""
+
+#. module: l10n_ec_sri
+#: model:ir.actions.act_window,name:l10n_ec.action_account_l10n_ec_sri_payment_tree model:ir.ui.menu,name:l10n_ec.menu_action_account_l10n_ec_sri_payment
+msgid "Payment Methods SRI"
+msgstr ""

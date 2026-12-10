@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<liquidacionCompra id="comprobante" version="1.1.0">
+  <infoTributaria>
+    <ambiente>1</ambiente>
+    <tipoEmision>1</tipoEmision>
+    <razonSocial>Empresa de Pruebas S.A.</razonSocial>
+    <nombreComercial>Empresa Pruebas</nombreComercial>
+    <ruc>1799000012001</ruc>
+    <claveAcceso>1210202603179900001200110010020000000091234567810</claveAcceso>
+    <codDoc>03</codDoc>
+    <estab>001</estab>
+    <ptoEmi>002</ptoEmi>
+    <secuencial>000000009</secuencial>
+    <dirMatriz>Calle Falsa 123 y Av. Perú, Quito</dirMatriz>
+    <agenteRetencion>1</agenteRetencion>
+    <contribuyenteRimpe>CONTRIBUYENTE RÉGIMEN RIMPE</contribuyenteRimpe>
+  </infoTributaria>
+  <infoLiquidacionCompra>
+    <fechaEmision>12/10/2026</fechaEmision>
+    <dirEstablecimiento>Calle Inventada S/N y Calle Falsa</dirEstablecimiento>
+    <contribuyenteEspecial>5368</contribuyenteEspecial>
+    <obligadoContabilidad>SI</obligadoContabilidad>
+    <tipoIdentificacionProveedor>05</tipoIdentificacionProveedor>
+    <razonSocialProveedor>Prueba Muñoz Uno</razonSocialProveedor>
+    <identificacionProveedor>1700000092</identificacionProveedor>
+    <direccionProveedor>Ciudad Ficticia, barrio Central</direccionProveedor>
+    <totalSinImpuestos>243.21</totalSinImpuestos>
+    <totalDescuento>50.00</totalDescuento>
+    <totalConImpuestos>
+      <totalImpuesto>
+        <codigo>2</codigo>
+        <codigoPorcentaje>0</codigoPorcentaje>
+        <baseImponible>200.00</baseImponible>
+        <tarifa>0.00</tarifa>
+        <valor>0.00</valor>
+      </totalImpuesto>
+      <totalImpuesto>
+        <codigo>2</codigo>
+        <codigoPorcentaje>4</codigoPorcentaje>
+        <baseImponible>43.21</baseImponible>
+        <tarifa>15.00</tarifa>
+        <valor>6.48</valor>
+      </totalImpuesto>
+    </totalConImpuestos>
+    <importeTotal>249.69</importeTotal>
+    <moneda>DOLAR</moneda>
+    <pagos>
+      <pago>
+        <formaPago>01</formaPago>
+        <total>249.69</total>
+      </pago>
+    </pagos>
+  </infoLiquidacionCompra>
+  <detalles>
+    <detalle>
+      <codigoPrincipal>MAIZ-QQ</codigoPrincipal>
+      <descripcion>Maíz duro seco, quintales</descripcion>
+      <cantidad>20.00</cantidad>
+      <precioUnitario>12.50</precioUnitario>
+      <descuento>50.00</descuento>
+      <precioTotalSinImpuesto>200.00</precioTotalSinImpuesto>
+      <impuestos>
+        <impuesto>
+          <codigo>2</codigo>
+          <codigoPorcentaje>0</codigoPorcentaje>
+          <tarifa>0.00</tarifa>
+          <baseImponible>200.00</baseImponible>
+          <valor>0.00</valor>
+        </impuesto>
+      </impuestos>
+    </detalle>
+    <detalle>
+      <codigoPrincipal>SRV-FLETE</codigoPrincipal>
+      <codigoAuxiliar>FL-01</codigoAuxiliar>
+      <descripcion>Servicio de flete</descripcion>
+      <cantidad>3.50</cantidad>
+      <precioUnitario>12.345678</precioUnitario>
+      <descuento>0.00</descuento>
+      <precioTotalSinImpuesto>43.21</precioTotalSinImpuesto>
+      <impuestos>
+        <impuesto>
+          <codigo>2</codigo>
+          <codigoPorcentaje>4</codigoPorcentaje>
+          <tarifa>15.00</tarifa>
+          <baseImponible>43.21</baseImponible>
+          <valor>6.48</valor>
+        </impuesto>
+      </impuestos>
+    </detalle>
+  </detalles>
+  <infoAdicional>
+    <campoAdicional nombre="Email">compras@example.com</campoAdicional>
+    <campoAdicional nombre="RUC Proveedor">1790012345001</campoAdicional>
+  </infoAdicional>
+</liquidacionCompra>

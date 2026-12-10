@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<odoo>
+    <menuitem
+        id="menu_sri_documents"
+        name="SRI Documents"
+        parent="account.menu_finance_receivables"
+        action="action_sri_document"
+        groups="account.group_account_invoice"
+        sequence="90"
+    />
+    <menuitem
+        id="menu_sri_withholds"
+        name="Withholdings (SRI)"
+        parent="account.menu_finance_payables"
+        action="action_sri_withhold"
+        groups="account.group_account_invoice"
+        sequence="90"
+    />
+    <menuitem
+        id="menu_sri_ats"
+        name="Export ATS"
+        parent="account.menu_finance_reports"
+        action="action_sri_ats_wizard"
+        groups="account.group_account_manager"
+        sequence="95"
+    />
+    <menuitem
+        id="menu_sri_tax_returns"
+        name="SRI Tax Forms (104 / 103)"
+        parent="account.menu_finance_reports"
+        action="action_sri_tax_return"
+        groups="account.group_account_manager"
+        sequence="96"
+    />
+    <menuitem
+        id="menu_sri_tax_return_wizard"
+        name="Calculate an SRI Tax Form"
+        parent="account.menu_finance_reports"
+        action="action_sri_tax_return_wizard"
+        groups="account.group_account_manager"
+        sequence="97"
+    />
+    <menuitem
+        id="menu_sri_certificates"
+        name="SRI Certificates"
+        parent="account.menu_finance_configuration"
+        action="action_sri_certificate"
+        groups="group_sri_manager"
+        sequence="95"
+    />
+</odoo>

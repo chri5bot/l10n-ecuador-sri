@@ -1,0 +1,23 @@
+{
+    "name": "Ecuador SRI Dispatch Guide",
+    "summary": "Electronic dispatch guide (guía de remisión) for the SRI (Ecuador) from delivery orders",
+    "version": "16.0.1.1.0",
+    "development_status": "Beta",
+    "category": "Accounting/Localizations/EDI",
+    "website": "https://github.com/chri5bot/l10n-ecuador-sri",
+    "author": "Christian Patricio Torres Ávila",
+    "maintainers": ["chri5bot"],
+    "license": "AGPL-3",
+    "depends": ["l10n_ec_sri", "stock"],
+    "external_dependencies": {"python": ["sri_ec"]},
+    "data": [
+        "data/mail_template.xml",
+        "views/sri_document_views.xml",
+        "views/stock_picking_type_views.xml",
+        "views/stock_picking_views.xml",
+        "report/ride_report.xml",
+        "report/ride_templates.xml",
+    ],
+    "installable": True,
+    "application": False,
+}
