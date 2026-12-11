@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<odoo>
+    <record id="hr_contract_view_form_ecuador" model="ir.ui.view">
+        <field name="name">hr.version.view.form.ecuador.payroll</field>
+        <field name="model">hr.version</field>
+        <field name="inherit_id" ref="payroll.hr_contract_view_form" />
+        <field name="arch" type="xml">
+            <xpath expr="//notebook" position="inside">
+                <page string="Ecuador" name="l10n_ec_payroll">
+                    <group>
+                        <group string="Ecuador payroll">
+                            <field name="l10n_ec_region" />
+                            <field name="l10n_ec_hire_date" />
+                            <field name="l10n_ec_iess_sector_code" />
+                            <field name="l10n_ec_exit_date" />
+                            <field name="l10n_ec_settlement_exit_cause" />
+                            <field name="l10n_ec_vacation_days_taken" />
+                            <field name="l10n_ec_iess_exit_cause" />
+                            <field
+                                name="l10n_ec_iess_death_date"
+                                invisible="l10n_ec_iess_exit_cause != 'F'"
+                            />
+                            <field name="l10n_ec_reserve_fund_applies" readonly="1" />
+                        </group>
+                        <group string="Payment options">
+                            <field name="l10n_ec_thirteenth_monthly" />
+                            <field name="l10n_ec_fourteenth_monthly" />
+                            <field name="l10n_ec_reserve_fund_monthly" />
+                        </group>
+                    </group>
+                    <button
+                        name="action_l10n_ec_create_settlement_payslip"
+                        type="object"
+                        string="Create settlement payslip"
+                        class="btn-primary"
+                    />
+                </page>
+            </xpath>
+        </field>
+    </record>
+</odoo>

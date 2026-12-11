@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<odoo>
+    <!--
+      2027, written on 2026-11-26. Only the SBU changes (Decreto Ejecutivo 538, 2026-11-23);
+      the MDT agreement it orders, the 2027 income-tax table and the January 2027 basket were
+      not published yet, so the 2026 values are carried over as provisional. RALRTI art. 104
+      allows it for the basket: "Mientras no sea publicada esta información, se podrá
+      considerar el último valor conocido y, posteriormente, se realizará el respectivo ajuste."
+    -->
+    <function model="l10n_ec.payroll.parameter" name="_seed_2027_parameters" />
+</odoo>

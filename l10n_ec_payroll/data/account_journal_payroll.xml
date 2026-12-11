@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<odoo noupdate="1">
+    <record id="l10n_ec_payroll_journal_nomina" model="account.journal">
+        <field name="name">Payroll</field>
+        <field name="code">PAYEC</field>
+        <field name="type">general</field>
+        <field name="company_id" ref="base.main_company" />
+    </record>
+    <record id="base.main_company" model="res.company">
+        <field name="l10n_ec_payroll_journal_id" ref="l10n_ec_payroll_journal_nomina" />
+    </record>
+</odoo>

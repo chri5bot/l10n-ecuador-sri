@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<odoo>
+    <record id="l10n_ec_profit_sharing_view_list" model="ir.ui.view">
+        <field name="name">l10n_ec.payroll.profit.sharing.list</field>
+        <field name="model">l10n_ec.payroll.profit.sharing</field>
+        <field name="arch" type="xml">
+            <list>
+                <field
+                    name="fiscal_year"
+                    options="{'format': false, 'enable_formatting': false}"
+                />
+                <field name="company_id" groups="base.group_multi_company" />
+                <field name="liquid_profit" />
+                <field name="pool_total" />
+                <field name="total_payable" />
+                <field name="payment_deadline" />
+                <field name="state" />
+            </list>
+        </field>
+    </record>
+
+    <record id="l10n_ec_profit_sharing_view_form" model="ir.ui.view">
+        <field name="name">l10n_ec.payroll.profit.sharing.form</field>
+        <field name="model">l10n_ec.payroll.profit.sharing</field>
+        <field name="arch" type="xml">
+            <form string="Profit sharing">
+                <header>
+                    <button
+                        name="action_compute"
+                        type="object"
+                        string="Compute"
+                        class="btn-primary"
+                        invisible="state == 'done'"
+                    />
+                    <button
+                        name="action_done"
+                        type="object"
+                        string="Create payslips"
+                        class="btn-primary"
+                        invisible="state != 'computed'"
+                    />
+                    <button
+                        name="action_reset_draft"
+                        type="object"
+                        string="Reset to draft"
+                        invisible="state == 'done'"
+                    />
+                    <field
+                        name="state"
+                        widget="statusbar"
+                        statusbar_visible="draft,computed,done"
+                    />
+                </header>
+                <sheet>
+                    <group>
+                        <field
+                            name="company_id"
+                            groups="base.group_multi_company"
+                            readonly="state != 'draft'"
+                        />
+                        <field
+                            name="fiscal_year"
+                            readonly="state != 'draft'"
+                            options="{'format': false, 'enable_formatting': false}"
+                        />
+                        <field name="liquid_profit" readonly="state != 'draft'" />
+                        <field name="payment_deadline" />
+                        <field name="pool_total" />
+                        <field name="total_payable" />
+                        <field name="total_cap_excess" />
+                        <field name="currency_id" invisible="1" />
+                    </group>
+                    <notebook>
+                        <page string="Workers" name="lines">
+                            <field name="line_ids" readonly="1">
+                                <list>
+                                    <field name="employee_id" />
+                                    <field name="days_worked" />
+                                    <field name="family_loads" />
+                                    <field name="share_ten_percent" />
+                                    <field name="share_five_percent" />
+                                    <field name="payable" />
+                                    <field name="cap_excess" />
+                                    <field name="payslip_id" />
+                                </list>
+                            </field>
+                        </page>
+                    </notebook>
+                </sheet>
+            </form>
+        </field>
+    </record>
+
+    <record id="l10n_ec_profit_sharing_action" model="ir.actions.act_window">
+        <field name="name">Profit sharing</field>
+        <field name="res_model">l10n_ec.payroll.profit.sharing</field>
+        <field name="view_mode">list,form</field>
+    </record>
+
+    <menuitem
+        id="l10n_ec_profit_sharing_menu"
+        name="Profit sharing"
+        parent="payroll.payroll_menu_root"
+        action="l10n_ec_profit_sharing_action"
+        sequence="26"
+        groups="payroll.group_payroll_user"
+    />
+</odoo>

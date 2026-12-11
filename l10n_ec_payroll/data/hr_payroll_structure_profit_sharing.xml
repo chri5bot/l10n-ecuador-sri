@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<odoo noupdate="1">
+    <record id="l10n_ec_salary_rule_profit_10" model="hr.salary.rule">
+        <field name="name">Profit sharing (10% pool)</field>
+        <field name="sequence" eval="10" />
+        <field name="code">PROFIT_10</field>
+        <field name="category_id" ref="l10n_ec_salary_category_alw" />
+        <field name="condition_select">none</field>
+        <field name="amount_select">code</field>
+        <field name="amount_python_compute">
+result = payslip._l10n_ec_monthly_line_amount('PROFIT_10')
+        </field>
+    </record>
+    <record id="l10n_ec_salary_rule_profit_5" model="hr.salary.rule">
+        <field name="name">Profit sharing (5% pool)</field>
+        <field name="sequence" eval="20" />
+        <field name="code">PROFIT_5</field>
+        <field name="category_id" ref="l10n_ec_salary_category_alw" />
+        <field name="condition_select">none</field>
+        <field name="amount_select">code</field>
+        <field name="amount_python_compute">
+result = payslip._l10n_ec_monthly_line_amount('PROFIT_5')
+        </field>
+    </record>
+    <record id="l10n_ec_salary_rule_profit_net" model="hr.salary.rule">
+        <field name="name">Net pay</field>
+        <field name="sequence" eval="100" />
+        <field name="code">NET</field>
+        <field name="category_id" ref="l10n_ec_salary_category_net" />
+        <field name="condition_select">none</field>
+        <field name="amount_select">code</field>
+        <field name="amount_python_compute">
+result = payslip._l10n_ec_monthly_line_amount('NET')
+        </field>
+    </record>
+    <record id="l10n_ec_payroll_structure_profit" model="hr.payroll.structure">
+        <field name="code">EC_PROFIT</field>
+        <field name="name">Ecuador - profit sharing (utilidades)</field>
+        <field name="company_id" ref="base.main_company" />
+        <field
+            name="rule_ids"
+            eval="[(6, 0, [
+                ref('l10n_ec_salary_rule_profit_10'),
+                ref('l10n_ec_salary_rule_profit_5'),
+                ref('l10n_ec_salary_rule_profit_net'),
+            ])]"
+        />
+    </record>
+</odoo>

@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<odoo noupdate="1">
+    <record id="l10n_ec_salary_rule_d13_annual" model="hr.salary.rule">
+        <field name="name">Thirteenth salary (annual)</field>
+        <field name="sequence" eval="10" />
+        <field name="code">D13</field>
+        <field name="category_id" ref="l10n_ec_salary_category_alw" />
+        <field name="condition_select">none</field>
+        <field name="amount_select">code</field>
+        <field name="amount_python_compute">
+result = payslip._l10n_ec_monthly_line_amount('D13')
+        </field>
+    </record>
+    <record id="l10n_ec_salary_rule_d13_annual_net" model="hr.salary.rule">
+        <field name="name">Net pay</field>
+        <field name="sequence" eval="100" />
+        <field name="code">NET</field>
+        <field name="category_id" ref="l10n_ec_salary_category_net" />
+        <field name="condition_select">none</field>
+        <field name="amount_select">code</field>
+        <field name="amount_python_compute">
+result = payslip._l10n_ec_monthly_line_amount('NET')
+        </field>
+    </record>
+    <record id="l10n_ec_payroll_structure_d13" model="hr.payroll.structure">
+        <field name="code">EC_D13</field>
+        <field name="name">Ecuador - décimo tercero (annual)</field>
+        <field name="company_id" ref="base.main_company" />
+        <field
+            name="rule_ids"
+            eval="[(6, 0, [
+                ref('l10n_ec_salary_rule_d13_annual'),
+                ref('l10n_ec_salary_rule_d13_annual_net'),
+            ])]"
+        />
+    </record>
+
+    <record id="l10n_ec_salary_rule_d14_annual" model="hr.salary.rule">
+        <field name="name">Fourteenth salary (annual)</field>
+        <field name="sequence" eval="10" />
+        <field name="code">D14</field>
+        <field name="category_id" ref="l10n_ec_salary_category_alw" />
+        <field name="condition_select">none</field>
+        <field name="amount_select">code</field>
+        <field name="amount_python_compute">
+result = payslip._l10n_ec_monthly_line_amount('D14')
+        </field>
+    </record>
+    <record id="l10n_ec_salary_rule_d14_annual_net" model="hr.salary.rule">
+        <field name="name">Net pay</field>
+        <field name="sequence" eval="100" />
+        <field name="code">NET</field>
+        <field name="category_id" ref="l10n_ec_salary_category_net" />
+        <field name="condition_select">none</field>
+        <field name="amount_select">code</field>
+        <field name="amount_python_compute">
+result = payslip._l10n_ec_monthly_line_amount('NET')
+        </field>
+    </record>
+    <record id="l10n_ec_payroll_structure_d14" model="hr.payroll.structure">
+        <field name="code">EC_D14</field>
+        <field name="name">Ecuador - décimo cuarto (annual)</field>
+        <field name="company_id" ref="base.main_company" />
+        <field
+            name="rule_ids"
+            eval="[(6, 0, [
+                ref('l10n_ec_salary_rule_d14_annual'),
+                ref('l10n_ec_salary_rule_d14_annual_net'),
+            ])]"
+        />
+    </record>
+</odoo>

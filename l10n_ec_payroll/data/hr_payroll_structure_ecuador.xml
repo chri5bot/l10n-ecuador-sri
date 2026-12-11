@@ -1,0 +1,307 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<odoo noupdate="1">
+    <record id="l10n_ec_salary_category_alw" model="hr.salary.rule.category">
+        <field name="name">Ecuador earnings</field>
+        <field name="code">EC_ALW</field>
+    </record>
+    <record id="l10n_ec_salary_category_ded" model="hr.salary.rule.category">
+        <field name="name">Ecuador deductions</field>
+        <field name="code">EC_DED</field>
+    </record>
+    <record id="l10n_ec_salary_category_emp" model="hr.salary.rule.category">
+        <field name="name">Ecuador employer</field>
+        <field name="code">EC_EMP</field>
+    </record>
+    <record id="l10n_ec_salary_category_prov" model="hr.salary.rule.category">
+        <field name="name">Ecuador provisions</field>
+        <field name="code">EC_PROV</field>
+    </record>
+    <record id="l10n_ec_salary_category_net" model="hr.salary.rule.category">
+        <field name="name">Ecuador net</field>
+        <field name="code">EC_NET</field>
+    </record>
+
+    <record id="l10n_ec_salary_rule_basic" model="hr.salary.rule">
+        <field name="name">Basic salary</field>
+        <field name="sequence" eval="10" />
+        <field name="code">BASIC</field>
+        <field name="category_id" ref="l10n_ec_salary_category_alw" />
+        <field name="condition_select">none</field>
+        <field name="amount_select">code</field>
+        <field name="amount_python_compute">
+result = payslip._l10n_ec_monthly_line_amount('BASIC')
+        </field>
+    </record>
+    <record id="l10n_ec_input_ot50h" model="hr.rule.input">
+        <field name="code">OT50H</field>
+        <field name="name">Overtime 50% (hours)</field>
+        <field name="input_id" ref="l10n_ec_salary_rule_basic" />
+    </record>
+    <record id="l10n_ec_input_ot100h" model="hr.rule.input">
+        <field name="code">OT100H</field>
+        <field name="name">Overtime 100% (hours)</field>
+        <field name="input_id" ref="l10n_ec_salary_rule_basic" />
+    </record>
+    <record id="l10n_ec_input_other_tax" model="hr.rule.input">
+        <field name="code">OTHER_TAX</field>
+        <field name="name">Other taxable income</field>
+        <field name="input_id" ref="l10n_ec_salary_rule_basic" />
+    </record>
+    <record id="l10n_ec_input_non_tax" model="hr.rule.input">
+        <field name="code">NON_TAX</field>
+        <field name="name">Non-taxable income</field>
+        <field name="input_id" ref="l10n_ec_salary_rule_basic" />
+    </record>
+    <record id="l10n_ec_input_other_ded" model="hr.rule.input">
+        <field name="code">OTHER_DED</field>
+        <field name="name">Other deductions</field>
+        <field name="input_id" ref="l10n_ec_salary_rule_basic" />
+    </record>
+    <record id="l10n_ec_input_unpaid_days" model="hr.rule.input">
+        <field name="code">UNPAID_DAYS</field>
+        <field name="name">Unpaid absence days</field>
+        <field name="input_id" ref="l10n_ec_salary_rule_basic" />
+    </record>
+
+    <record id="l10n_ec_salary_rule_ot50" model="hr.salary.rule">
+        <field name="name">Overtime 50%</field>
+        <field name="sequence" eval="20" />
+        <field name="code">OT50</field>
+        <field name="category_id" ref="l10n_ec_salary_category_alw" />
+        <field name="condition_select">none</field>
+        <field name="amount_select">code</field>
+        <field name="amount_python_compute">
+result = payslip._l10n_ec_monthly_line_amount('OT50')
+        </field>
+    </record>
+    <record id="l10n_ec_salary_rule_ot100" model="hr.salary.rule">
+        <field name="name">Overtime 100%</field>
+        <field name="sequence" eval="30" />
+        <field name="code">OT100</field>
+        <field name="category_id" ref="l10n_ec_salary_category_alw" />
+        <field name="condition_select">none</field>
+        <field name="amount_select">code</field>
+        <field name="amount_python_compute">
+result = payslip._l10n_ec_monthly_line_amount('OT100')
+        </field>
+    </record>
+    <record id="l10n_ec_salary_rule_other_tax" model="hr.salary.rule">
+        <field name="name">Other taxable income</field>
+        <field name="sequence" eval="40" />
+        <field name="code">OTHER_TAX</field>
+        <field name="category_id" ref="l10n_ec_salary_category_alw" />
+        <field name="condition_select">none</field>
+        <field name="amount_select">code</field>
+        <field name="amount_python_compute">
+result = payslip._l10n_ec_monthly_line_amount('OTHER_TAX')
+        </field>
+    </record>
+    <record id="l10n_ec_salary_rule_non_tax" model="hr.salary.rule">
+        <field name="name">Non-taxable income</field>
+        <field name="sequence" eval="50" />
+        <field name="code">NON_TAX</field>
+        <field name="category_id" ref="l10n_ec_salary_category_alw" />
+        <field name="condition_select">none</field>
+        <field name="amount_select">code</field>
+        <field name="amount_python_compute">
+result = payslip._l10n_ec_monthly_line_amount('NON_TAX')
+        </field>
+    </record>
+    <record id="l10n_ec_salary_rule_iess_base" model="hr.salary.rule">
+        <field name="name">IESS taxable base</field>
+        <field name="sequence" eval="55" />
+        <field name="code">IESS_BASE</field>
+        <field name="category_id" ref="l10n_ec_salary_category_alw" />
+        <field name="appears_on_payslip" eval="False" />
+        <field name="condition_select">none</field>
+        <field name="amount_select">code</field>
+        <field name="amount_python_compute">
+result = payslip._l10n_ec_monthly_line_amount('IESS_BASE')
+        </field>
+    </record>
+    <record id="l10n_ec_salary_rule_d13" model="hr.salary.rule">
+        <field name="name">Thirteenth salary</field>
+        <field name="sequence" eval="60" />
+        <field name="code">D13</field>
+        <field name="category_id" ref="l10n_ec_salary_category_alw" />
+        <field name="condition_select">none</field>
+        <field name="amount_select">code</field>
+        <field name="amount_python_compute">
+result = payslip._l10n_ec_monthly_line_amount('D13')
+        </field>
+    </record>
+    <record id="l10n_ec_salary_rule_d13_prov" model="hr.salary.rule">
+        <field name="name">Thirteenth salary provision</field>
+        <field name="sequence" eval="61" />
+        <field name="code">D13_PROV</field>
+        <field name="category_id" ref="l10n_ec_salary_category_prov" />
+        <field name="condition_select">none</field>
+        <field name="amount_select">code</field>
+        <field name="amount_python_compute">
+result = payslip._l10n_ec_monthly_line_amount('D13_PROV')
+        </field>
+    </record>
+    <record id="l10n_ec_salary_rule_d14" model="hr.salary.rule">
+        <field name="name">Fourteenth salary</field>
+        <field name="sequence" eval="70" />
+        <field name="code">D14</field>
+        <field name="category_id" ref="l10n_ec_salary_category_alw" />
+        <field name="condition_select">none</field>
+        <field name="amount_select">code</field>
+        <field name="amount_python_compute">
+result = payslip._l10n_ec_monthly_line_amount('D14')
+        </field>
+    </record>
+    <record id="l10n_ec_salary_rule_d14_prov" model="hr.salary.rule">
+        <field name="name">Fourteenth salary provision</field>
+        <field name="sequence" eval="71" />
+        <field name="code">D14_PROV</field>
+        <field name="category_id" ref="l10n_ec_salary_category_prov" />
+        <field name="condition_select">none</field>
+        <field name="amount_select">code</field>
+        <field name="amount_python_compute">
+result = payslip._l10n_ec_monthly_line_amount('D14_PROV')
+        </field>
+    </record>
+    <record id="l10n_ec_salary_rule_rf" model="hr.salary.rule">
+        <field name="name">Reserve fund</field>
+        <field name="sequence" eval="80" />
+        <field name="code">RF</field>
+        <field name="category_id" ref="l10n_ec_salary_category_alw" />
+        <field name="condition_select">none</field>
+        <field name="amount_select">code</field>
+        <field name="amount_python_compute">
+result = payslip._l10n_ec_monthly_line_amount('RF')
+        </field>
+    </record>
+    <record id="l10n_ec_salary_rule_rf_emp" model="hr.salary.rule">
+        <field name="name">Reserve fund (IESS deposit)</field>
+        <field name="sequence" eval="81" />
+        <field name="code">RF_EMP</field>
+        <field name="category_id" ref="l10n_ec_salary_category_emp" />
+        <field name="condition_select">none</field>
+        <field name="amount_select">code</field>
+        <field name="amount_python_compute">
+result = payslip._l10n_ec_monthly_line_amount('RF_EMP')
+        </field>
+    </record>
+    <record id="l10n_ec_salary_rule_iess_per" model="hr.salary.rule">
+        <field name="name">IESS personal contribution</field>
+        <field name="sequence" eval="100" />
+        <field name="code">IESS_PER</field>
+        <field name="category_id" ref="l10n_ec_salary_category_ded" />
+        <field name="condition_select">none</field>
+        <field name="amount_select">code</field>
+        <field name="amount_python_compute">
+result = payslip._l10n_ec_monthly_line_amount('IESS_PER')
+        </field>
+    </record>
+    <record id="l10n_ec_salary_rule_inc_tax" model="hr.salary.rule">
+        <field name="name">Income tax withheld</field>
+        <field name="sequence" eval="110" />
+        <field name="code">INC_TAX</field>
+        <field name="category_id" ref="l10n_ec_salary_category_ded" />
+        <field name="condition_select">none</field>
+        <field name="amount_select">code</field>
+        <field name="amount_python_compute">
+result = payslip._l10n_ec_monthly_line_amount('INC_TAX')
+        </field>
+    </record>
+    <record id="l10n_ec_salary_rule_other_ded" model="hr.salary.rule">
+        <field name="name">Other deductions</field>
+        <field name="sequence" eval="120" />
+        <field name="code">OTHER_DED</field>
+        <field name="category_id" ref="l10n_ec_salary_category_ded" />
+        <field name="condition_select">none</field>
+        <field name="amount_select">code</field>
+        <field name="amount_python_compute">
+result = payslip._l10n_ec_monthly_line_amount('OTHER_DED')
+        </field>
+    </record>
+    <record id="l10n_ec_salary_rule_iess_er" model="hr.salary.rule">
+        <field name="name">IESS employer contribution</field>
+        <field name="sequence" eval="200" />
+        <field name="code">IESS_ER</field>
+        <field name="category_id" ref="l10n_ec_salary_category_emp" />
+        <field name="condition_select">none</field>
+        <field name="amount_select">code</field>
+        <field name="amount_python_compute">
+result = payslip._l10n_ec_monthly_line_amount('IESS_ER')
+        </field>
+    </record>
+    <record id="l10n_ec_salary_rule_iece" model="hr.salary.rule">
+        <field name="name">IECE</field>
+        <field name="sequence" eval="210" />
+        <field name="code">IECE</field>
+        <field name="category_id" ref="l10n_ec_salary_category_emp" />
+        <field name="condition_select">none</field>
+        <field name="amount_select">code</field>
+        <field name="amount_python_compute">
+result = payslip._l10n_ec_monthly_line_amount('IECE')
+        </field>
+    </record>
+    <record id="l10n_ec_salary_rule_secap" model="hr.salary.rule">
+        <field name="name">SECAP</field>
+        <field name="sequence" eval="220" />
+        <field name="code">SECAP</field>
+        <field name="category_id" ref="l10n_ec_salary_category_emp" />
+        <field name="condition_select">none</field>
+        <field name="amount_select">code</field>
+        <field name="amount_python_compute">
+result = payslip._l10n_ec_monthly_line_amount('SECAP')
+        </field>
+    </record>
+    <record id="l10n_ec_salary_rule_vac_prov" model="hr.salary.rule">
+        <field name="name">Vacation provision</field>
+        <field name="sequence" eval="230" />
+        <field name="code">VAC_PROV</field>
+        <field name="category_id" ref="l10n_ec_salary_category_prov" />
+        <field name="condition_select">none</field>
+        <field name="amount_select">code</field>
+        <field name="amount_python_compute">
+result = payslip._l10n_ec_monthly_line_amount('VAC_PROV')
+        </field>
+    </record>
+    <record id="l10n_ec_salary_rule_net" model="hr.salary.rule">
+        <field name="name">Net pay</field>
+        <field name="sequence" eval="300" />
+        <field name="code">NET</field>
+        <field name="category_id" ref="l10n_ec_salary_category_net" />
+        <field name="condition_select">none</field>
+        <field name="amount_select">code</field>
+        <field name="amount_python_compute">
+result = payslip._l10n_ec_monthly_line_amount('NET')
+        </field>
+    </record>
+
+    <record id="l10n_ec_payroll_structure_monthly" model="hr.payroll.structure">
+        <field name="code">EC_MONTHLY</field>
+        <field name="name">Ecuador - monthly</field>
+        <field name="company_id" ref="base.main_company" />
+        <field
+            name="rule_ids"
+            eval="[(6, 0, [
+                ref('l10n_ec_salary_rule_basic'),
+                ref('l10n_ec_salary_rule_ot50'),
+                ref('l10n_ec_salary_rule_ot100'),
+                ref('l10n_ec_salary_rule_other_tax'),
+                ref('l10n_ec_salary_rule_non_tax'),
+                ref('l10n_ec_salary_rule_iess_base'),
+                ref('l10n_ec_salary_rule_d13'),
+                ref('l10n_ec_salary_rule_d13_prov'),
+                ref('l10n_ec_salary_rule_d14'),
+                ref('l10n_ec_salary_rule_d14_prov'),
+                ref('l10n_ec_salary_rule_rf'),
+                ref('l10n_ec_salary_rule_rf_emp'),
+                ref('l10n_ec_salary_rule_iess_per'),
+                ref('l10n_ec_salary_rule_inc_tax'),
+                ref('l10n_ec_salary_rule_other_ded'),
+                ref('l10n_ec_salary_rule_iess_er'),
+                ref('l10n_ec_salary_rule_iece'),
+                ref('l10n_ec_salary_rule_secap'),
+                ref('l10n_ec_salary_rule_vac_prov'),
+                ref('l10n_ec_salary_rule_net'),
+            ])]"
+        />
+    </record>
+</odoo>

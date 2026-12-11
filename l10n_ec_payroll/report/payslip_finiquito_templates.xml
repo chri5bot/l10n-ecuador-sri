@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<odoo>
+    <template id="report_payslip_finiquito">
+        <t t-call="web.html_container">
+            <t t-foreach="docs" t-as="o">
+                <t t-set="labels" t-value="o._l10n_ec_finiquito_labels()" />
+                <div
+                    class="article page"
+                    style="font-family: Arial, sans-serif; font-size: 11px;"
+                >
+                    <h2 style="text-align: center;" t-out="labels['title']" />
+                    <p
+                        style="text-align: center; font-weight: bold;"
+                        t-out="labels['draft_notice']"
+                    />
+                    <table style="width: 100%; margin: 16px 0;">
+                        <tr>
+                            <td>
+                                <strong t-out="labels['company']" />
+                                <span t-out="o.company_id.name" />
+                            </td>
+                            <td>
+                                <span t-out="o.company_id.vat or ''" />
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>
+                                <strong t-out="labels['employee']" />
+                                <span t-out="o.employee_id.name" />
+                            </td>
+                            <td>
+                                <strong t-out="labels['identification']" />
+                                <span t-out="o._l10n_ec_employee_identification()" />
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>
+                                <strong t-out="labels['hire_date']" />
+                                <span
+                                    t-out="o.contract_id.l10n_ec_hire_date"
+                                    t-options="{'widget': 'date'}"
+                                />
+                            </td>
+                            <td>
+                                <strong t-out="labels['exit_date']" />
+                                <span
+                                    t-out="o.contract_id.l10n_ec_exit_date"
+                                    t-options="{'widget': 'date'}"
+                                />
+                            </td>
+                        </tr>
+                        <tr>
+                            <td colspan="2">
+                                <strong t-out="labels['exit_cause']" />
+                                <span
+                                    t-out="o._l10n_ec_settlement_exit_cause_label()"
+                                />
+                            </td>
+                        </tr>
+                    </table>
+                    <table style="width: 100%; border-collapse: collapse;">
+                        <thead>
+                            <tr style="background: #eee;">
+                                <th
+                                    style="border: 1px solid #ccc; padding: 4px;"
+                                    t-out="labels['concept']"
+                                />
+                                <th
+                                    style="border: 1px solid #ccc; padding: 4px; text-align: right;"
+                                    t-out="labels['amount']"
+                                />
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <t t-foreach="o._l10n_ec_rol_earning_lines()" t-as="line">
+                                <tr>
+                                    <td
+                                        style="border: 1px solid #ccc; padding: 4px;"
+                                        t-out="line.name"
+                                    />
+                                    <td
+                                        style="border: 1px solid #ccc; padding: 4px; text-align: right;"
+                                        t-out="line.total"
+                                        t-options="{'widget': 'monetary', 'display_currency': o.company_id.currency_id}"
+                                    />
+                                </tr>
+                            </t>
+                            <t t-foreach="o._l10n_ec_rol_deduction_lines()" t-as="line">
+                                <tr>
+                                    <td
+                                        style="border: 1px solid #ccc; padding: 4px;"
+                                        t-out="line.name"
+                                    />
+                                    <td
+                                        style="border: 1px solid #ccc; padding: 4px; text-align: right;"
+                                        t-out="line.total"
+                                        t-options="{'widget': 'monetary', 'display_currency': o.company_id.currency_id}"
+                                    />
+                                </tr>
+                            </t>
+                        </tbody>
+                    </table>
+                    <p style="margin-top: 16px; font-size: 13px;">
+                        <strong t-out="labels['total']" />:
+                        <span
+                        t-out="o._l10n_ec_rol_net_amount()"
+                        t-options="{'widget': 'monetary', 'display_currency': o.company_id.currency_id}"
+                    />
+                    </p>
+                    <div style="margin-top: 48px; display: table; width: 100%;">
+                        <div
+                            style="display: table-cell; width: 45%; border-top: 1px solid #000; text-align: center; padding-top: 4px;"
+                            t-out="labels['employer_signature']"
+                        />
+                        <div style="display: table-cell; width: 10%;" />
+                        <div
+                            style="display: table-cell; width: 45%; border-top: 1px solid #000; text-align: center; padding-top: 4px;"
+                            t-out="labels['employee_signature']"
+                        />
+                    </div>
+                </div>
+            </t>
+        </t>
+    </template>
+</odoo>

@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<odoo>
+    <record id="l10n_ec_sri_annual_wizard_view_form" model="ir.ui.view">
+        <field name="name">l10n_ec.payroll.sri.annual.wizard.form</field>
+        <field name="model">l10n_ec.payroll.sri.annual.wizard</field>
+        <field name="arch" type="xml">
+            <form string="SRI annual reports">
+                <group>
+                    <field name="company_id" groups="base.group_multi_company" />
+                    <field
+                        name="year"
+                        options="{'format': false, 'enable_formatting': false}"
+                    />
+                    <field name="delivery_date" />
+                    <field name="withholding_total" />
+                </group>
+                <field name="line_ids">
+                    <list>
+                        <field name="employee_name" />
+                        <field name="identification" />
+                        <field name="suel_sal" />
+                        <field name="personal_iess" />
+                        <field name="thirteenth" />
+                        <field name="income_tax_withheld" />
+                    </list>
+                </field>
+                <footer>
+                    <button
+                        name="action_compute"
+                        type="object"
+                        string="Compute"
+                        class="btn-primary"
+                    />
+                    <button
+                        name="action_download_rdep"
+                        type="object"
+                        string="Download RDEP"
+                    />
+                    <button
+                        name="action_print_form_107"
+                        type="object"
+                        string="Print Form 107"
+                    />
+                    <button string="Cancel" special="cancel" />
+                </footer>
+            </form>
+        </field>
+    </record>
+
+    <record id="l10n_ec_sri_annual_wizard_action" model="ir.actions.act_window">
+        <field name="name">SRI annual reports</field>
+        <field name="res_model">l10n_ec.payroll.sri.annual.wizard</field>
+        <field name="view_mode">form</field>
+        <field name="target">new</field>
+    </record>
+
+    <menuitem
+        id="l10n_ec_sri_annual_wizard_menu"
+        name="SRI annual reports"
+        parent="payroll.payroll_menu_root"
+        action="l10n_ec_sri_annual_wizard_action"
+        sequence="27"
+        groups="payroll.group_payroll_user"
+    />
+</odoo>

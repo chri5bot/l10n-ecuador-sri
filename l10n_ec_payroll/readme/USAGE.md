@@ -1,0 +1,6 @@
+- **Monthly payslip** (structure `EC_MONTHLY`): salary on a 30-day month, overtime at 50 % and 100 %, IESS 9.45 % (employee) and 11.15 % (employer), IECE and SECAP 0.5 %, décimos paid monthly or accrued, reserve funds from month 13, vacation provision, income-tax withholding on the projected annual base (never in January) with the personal-expense rebate.
+- **Annual décimos** (`EC_D13`, `EC_D14`): batch wizard, Sierra/Amazonía and Costa/Galápagos calendars.
+- **Final settlement**: proportional décimos, reserve funds, unused vacation, desahucio bonus and dismissal indemnity, with a draft acta de finiquito.
+- **Profit sharing**: 10 % pool by days worked, 5 % pool by days worked and family loads, paid 15 April.
+- **IESS files**: batch novelty files ENT, SAL, MSU and INS.
+- **SRI annual**: RDEP XML (2023 schema) and Formulario 107 PDF.

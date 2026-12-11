@@ -36,5 +36,5 @@ fi
     coverage report --skip-empty --omit="*/tests/*" -m ${COVERAGE_MIN:+--fail-under=$COVERAGE_MIN} \
       || [ "$status" -ne 0 ] || status=1
   fi
-  exit $status' _ "${runner[@]}" -d "$db" -i "l10n_ec,$module${extra:+,$extra}" \
+  exit $status' _ "${runner[@]}" --addons-path=/mnt/extra-addons,/opt/oca/payroll,/usr/lib/python3/dist-packages/odoo/addons -d "$db" -i "l10n_ec,$module${extra:+,$extra}" \
   --test-enable --test-tags "${TEST_TAGS:-/$module}" --stop-after-init

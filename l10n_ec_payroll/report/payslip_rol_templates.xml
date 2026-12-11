@@ -1,0 +1,198 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<odoo>
+    <template id="report_payslip_rol">
+        <t t-call="web.html_container">
+            <t t-foreach="docs" t-as="o">
+                <t t-set="labels" t-value="o._l10n_ec_rol_labels()" />
+                <div
+                    class="article page"
+                    style="font-family: Arial, sans-serif; font-size: 11px;"
+                >
+                    <style>
+                        .rol table { width: 100%; border-collapse: collapse; margin-bottom: 10px; }
+                        .rol th, .rol td { border: 1px solid #ccc; padding: 4px 6px; }
+                        .rol th { background: #eee; }
+                        .rol .num { text-align: right; white-space: nowrap; }
+                        .rol h2 { text-align: center; margin-bottom: 12px; }
+                        .rol .cols { display: table; width: 100%; }
+                        .rol .col { display: table-cell; width: 50%; vertical-align: top; padding-right: 8px; }
+                        .rol .footer { margin-top: 16px; }
+                        .rol .signature { margin-top: 40px; border-top: 1px solid #000; width: 40%; text-align: center; padding-top: 4px; }
+                    </style>
+                    <div class="rol">
+                        <h2 t-out="labels['title']" />
+                        <table>
+                            <tr>
+                                <td>
+                                    <strong t-out="labels['company']" />
+                                    <span t-out="o.company_id.name" />
+                                </td>
+                                <td>
+                                    <strong t-out="labels['tax_id']" />
+                                    <span t-out="o.company_id.vat or ''" />
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>
+                                    <strong t-out="labels['employee']" />
+                                    <span t-out="o.employee_id.name" />
+                                </td>
+                                <td>
+                                    <strong t-out="labels['identification']" />
+                                    <span
+                                        t-out="o._l10n_ec_employee_identification()"
+                                    />
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>
+                                    <strong t-out="labels['job']" />
+                                    <span t-out="o._l10n_ec_employee_job_name()" />
+                                </td>
+                                <td>
+                                    <strong t-out="labels['period']" />
+                                    <span
+                                    t-out="o.date_from"
+                                    t-options="{'widget': 'date'}"
+                                />
+                                    –
+                                    <span
+                                    t-out="o.date_to"
+                                    t-options="{'widget': 'date'}"
+                                />
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>
+                                    <strong t-out="labels['days_worked']" />
+                                    <span t-out="o._l10n_ec_commercial_days()" />
+                                </td>
+                                <td>
+                                    <strong t-out="labels['iess_base']" />
+                                    <span
+                                        class="num"
+                                        t-out="'%.2f' % o._l10n_ec_iess_base_amount()"
+                                    />
+                                </td>
+                            </tr>
+                        </table>
+                        <div class="cols">
+                            <div class="col">
+                                <table>
+                                    <thead>
+                                        <tr>
+                                            <th
+                                                colspan="2"
+                                                t-out="labels['earnings']"
+                                            />
+                                        </tr>
+                                        <tr>
+                                            <th t-out="labels['concept']" />
+                                            <th class="num" t-out="labels['amount']" />
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+                                        <t
+                                            t-foreach="o._l10n_ec_rol_earning_lines()"
+                                            t-as="line"
+                                        >
+                                            <tr>
+                                                <td t-out="line.name" />
+                                                <td
+                                                    class="num"
+                                                    t-out="'%.2f' % line.total"
+                                                />
+                                            </tr>
+                                        </t>
+                                        <tr>
+                                            <th t-out="labels['total_earnings']" />
+                                            <th
+                                                class="num"
+                                                t-out="'%.2f' % o._l10n_ec_rol_earnings_total()"
+                                            />
+                                        </tr>
+                                    </tbody>
+                                </table>
+                            </div>
+                            <div class="col">
+                                <table>
+                                    <thead>
+                                        <tr>
+                                            <th
+                                                colspan="2"
+                                                t-out="labels['deductions']"
+                                            />
+                                        </tr>
+                                        <tr>
+                                            <th t-out="labels['concept']" />
+                                            <th class="num" t-out="labels['amount']" />
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+                                        <t
+                                            t-foreach="o._l10n_ec_rol_deduction_lines()"
+                                            t-as="line"
+                                        >
+                                            <tr>
+                                                <td t-out="line.name" />
+                                                <td
+                                                    class="num"
+                                                    t-out="'%.2f' % abs(line.total)"
+                                                />
+                                            </tr>
+                                        </t>
+                                        <tr>
+                                            <th t-out="labels['total_deductions']" />
+                                            <th
+                                                class="num"
+                                                t-out="'%.2f' % o._l10n_ec_rol_deductions_total()"
+                                            />
+                                        </tr>
+                                    </tbody>
+                                </table>
+                            </div>
+                        </div>
+                        <table>
+                            <tr>
+                                <th t-out="labels['net_pay']" />
+                                <td class="num">
+                                    <strong
+                                        t-out="'%.2f' % o._l10n_ec_rol_net_amount()"
+                                    />
+                                </td>
+                            </tr>
+                        </table>
+                        <div class="footer">
+                            <p>
+                                <strong t-out="labels['footer_title']" />
+                            </p>
+                            <table>
+                                <thead>
+                                    <tr>
+                                        <th t-out="labels['concept']" />
+                                        <th class="num" t-out="labels['amount']" />
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <t
+                                        t-foreach="o._l10n_ec_rol_footer_lines()"
+                                        t-as="line"
+                                    >
+                                        <tr>
+                                            <td t-out="line.name" />
+                                            <td
+                                                class="num"
+                                                t-out="'%.2f' % line.total"
+                                            />
+                                        </tr>
+                                    </t>
+                                </tbody>
+                            </table>
+                        </div>
+                        <div class="signature" t-out="labels['signature']" />
+                    </div>
+                </div>
+            </t>
+        </t>
+    </template>
+</odoo>

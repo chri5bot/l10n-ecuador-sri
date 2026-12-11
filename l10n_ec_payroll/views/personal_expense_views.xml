@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<odoo>
+    <record id="l10n_ec_payroll_personal_expense_view_list" model="ir.ui.view">
+        <field name="name">l10n_ec.payroll.personal.expense.list</field>
+        <field name="model">l10n_ec.payroll.personal.expense</field>
+        <field name="arch" type="xml">
+            <list>
+                <field name="employee_id" />
+                <field
+                    name="year"
+                    options="{'format': false, 'enable_formatting': false}"
+                />
+                <field name="projected_amount" />
+                <field name="dependents" />
+                <field name="catastrophic" />
+                <field name="company_id" groups="base.group_multi_company" />
+            </list>
+        </field>
+    </record>
+
+    <record id="l10n_ec_payroll_personal_expense_view_form" model="ir.ui.view">
+        <field name="name">l10n_ec.payroll.personal.expense.form</field>
+        <field name="model">l10n_ec.payroll.personal.expense</field>
+        <field name="arch" type="xml">
+            <form>
+                <sheet>
+                    <group>
+                        <field name="employee_id" />
+                        <field
+                            name="year"
+                            options="{'format': false, 'enable_formatting': false}"
+                        />
+                        <field name="projected_amount" />
+                        <field name="housing" />
+                        <field name="tourism" />
+                        <field name="health" />
+                        <field name="education_art_culture" />
+                        <field name="food" />
+                        <field name="clothing" />
+                        <field name="dependents" />
+                        <field name="catastrophic" />
+                        <field name="company_id" groups="base.group_multi_company" />
+                    </group>
+                </sheet>
+            </form>
+        </field>
+    </record>
+
+    <record id="l10n_ec_payroll_personal_expense_action" model="ir.actions.act_window">
+        <field name="name">Personal expense projections</field>
+        <field name="res_model">l10n_ec.payroll.personal.expense</field>
+        <field name="view_mode">list,form</field>
+    </record>
+
+    <menuitem
+        id="l10n_ec_payroll_personal_expense_menu"
+        name="Personal expense projections"
+        parent="payroll.payroll_menu_root"
+        action="l10n_ec_payroll_personal_expense_action"
+        sequence="25"
+        groups="payroll.group_payroll_user"
+    />
+</odoo>

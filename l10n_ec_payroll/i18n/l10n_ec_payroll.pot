@@ -1,0 +1,2453 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* l10n_ec_payroll
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 19.0-20261123\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-27 20:27+0000\n"
+"PO-Revision-Date: 2026-11-27 20:27+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: l10n_ec_payroll
+#. odoo-python
+#: code:addons/l10n_ec_payroll/models/payroll_parameter.py:0
+msgid "%(field)s must be between 0 and 1."
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:ir.actions.report,print_report_name:l10n_ec_payroll.action_report_payslip_finiquito
+msgid "'Finiquito-%s' % (object.number or object.name)"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:ir.actions.report,print_report_name:l10n_ec_payroll.action_report_form_107
+msgid "'Form-107-%s-%s' % (object.employee_name, object.wizard_id.year)"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:ir.actions.report,print_report_name:l10n_ec_payroll.action_report_payslip_rol
+msgid "'Rol-%s' % (object.number or object.name)"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:ir.model.fields,help:l10n_ec_payroll.field_l10n_ec_payroll_parameter__profit_sharing_cap_sbu_multiplier
+msgid ""
+"0 = no cap. Art. 97.1 CT (24 x SBU, excess to IESS) was declared "
+"unconstitutional by Corte Constitucional Sentencia 002-18-SIN-CC (21 March "
+"2018), so the cap is off by default."
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:ir.model.fields,field_description:l10n_ec_payroll.field_l10n_ec_payroll_profit_sharing_line__share_ten_percent
+msgid "10% share"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:ir.model.fields,field_description:l10n_ec_payroll.field_l10n_ec_payroll_profit_sharing_line__share_five_percent
+msgid "5% share"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model_terms:ir.ui.view,arch_db:l10n_ec_payroll.report_form_107
+msgid "<span> — </span>"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model_terms:ir.ui.view,arch_db:l10n_ec_payroll.l10n_ec_payroll_parameter_view_form
+msgid ""
+"<strong>Provisional basic family basket:</strong>\n"
+"                        the January basic family basket is a carry-over from the previous year.\n"
+"                        Payslips use these provisional values until INEC publishes it; then\n"
+"                        update them here and reliquidate the withholdings."
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model_terms:ir.ui.view,arch_db:l10n_ec_payroll.l10n_ec_payroll_parameter_view_form
+msgid ""
+"<strong>Provisional income-tax table:</strong>\n"
+"                        this year's income-tax table is a carry-over from the previous year.\n"
+"                        Payslips use these provisional values until the SRI publishes this\n"
+"                        year's table; then update them here and reliquidate the withholdings."
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model_terms:ir.ui.view,arch_db:l10n_ec_payroll.l10n_ec_payroll_parameter_view_form
+msgid ""
+"<strong>Warning:</strong>\n"
+"                        These values are marked to verify against an official source\n"
+"                        (IESS, SRI, Ministerio del Trabajo, Registro Oficial). Check\n"
+"                        the source URLs before using them in production payroll."
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:hr.salary.rule,name:l10n_ec_payroll.l10n_ec_salary_rule_settlement_advances
+msgid "Advances and loans"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#. odoo-python
+#: code:addons/l10n_ec_payroll/models/hr_payslip.py:0
+#: code:addons/l10n_ec_payroll/models/sri_annual_wizard.py:0
+msgid "Amount"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:ir.model.fields,field_description:l10n_ec_payroll.field_l10n_ec_payroll_profit_sharing_line__payable
+msgid "Amount to pay"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:ir.model.fields,field_description:l10n_ec_payroll.field_hr_payslip__l10n_ec_is_annual_decimo
+msgid "Annual décimo payslip"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#. odoo-python
+#: code:addons/l10n_ec_payroll/models/annual_decimo_wizard.py:0
+msgid "Annual décimo payslips"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#. odoo-python
+#: code:addons/l10n_ec_payroll/models/annual_decimo_wizard.py:0
+msgid "Annual décimo salary structure is not installed."
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:ir.model.fields,help:l10n_ec_payroll.field_l10n_ec_payroll_parameter__settlement_desahucio_rate
+msgid ""
+"Art. 185: 25% of last monthly wage per completed year of service, also when "
+"the worker resigns (art. 184). To verify: unpaid year fractions."
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:ir.model.fields,help:l10n_ec_payroll.field_l10n_ec_payroll_parameter__settlement_dismissal_max_months
+msgid "Art. 188: maximum months of remuneration."
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:ir.model.fields,help:l10n_ec_payroll.field_l10n_ec_payroll_parameter__settlement_dismissal_flat_years
+msgid "Art. 188: up to this many service years, pay flat months."
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:ir.model.fields,help:l10n_ec_payroll.field_l10n_ec_payroll_parameter__settlement_vacation_base_days
+msgid "Art. 69."
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:ir.model.fields,help:l10n_ec_payroll.field_l10n_ec_payroll_parameter__settlement_vacation_seniority_extra_cap
+msgid "Art. 69: additional days by seniority shall not exceed fifteen."
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:ir.model.fields,help:l10n_ec_payroll.field_l10n_ec_payroll_parameter__settlement_vacation_seniority_from_year
+msgid "Art. 69: one extra day per year after the fifth year."
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:ir.model.fields,help:l10n_ec_payroll.field_l10n_ec_payroll_parameter__settlement_vacation_remuneration_divisor
+msgid "Art. 71: one twenty-fourth of annual remuneration."
+msgstr ""
+
+#. module: l10n_ec_payroll
+#. odoo-python
+#: code:addons/l10n_ec_payroll/models/payroll_parameter.py:0
+msgid "At least one income tax bracket is required."
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:ir.model.fields,field_description:l10n_ec_payroll.field_l10n_ec_payroll_tax_bracket__base_tax
+msgid "Base tax (USD)"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:ir.model.fields,field_description:l10n_ec_payroll.field_l10n_ec_payroll_dependent_multiplier__multiplier
+msgid "Basic basket multiplier"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:ir.model.fields,field_description:l10n_ec_payroll.field_l10n_ec_payroll_parameter__personal_expense_basic_basket
+msgid "Basic family basket (USD)"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:hr.salary.rule,name:l10n_ec_payroll.l10n_ec_salary_rule_basic
+msgid "Basic salary"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#. odoo-python
+#: code:addons/l10n_ec_payroll/models/sri_annual_wizard.py:0
+msgid "Box"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#. odoo-python
+#: code:addons/l10n_ec_payroll/models/payroll_tax_bracket.py:0
+msgid "Bracket marginal rate must be between 0 and 1."
+msgstr ""
+
+#. module: l10n_ec_payroll
+#. odoo-python
+#: code:addons/l10n_ec_payroll/models/payroll_tax_bracket.py:0
+msgid "Bracket upper bound must be greater than the lower bound."
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:ir.model.fields,help:l10n_ec_payroll.field_hr_payslip__l10n_ec_payment_year
+msgid "Calendar year when the annual décimo is paid (accrual rules use this)."
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model_terms:ir.ui.view,arch_db:l10n_ec_payroll.l10n_ec_iess_export_wizard_view_form
+#: model_terms:ir.ui.view,arch_db:l10n_ec_payroll.l10n_ec_payroll_parameter_copy_view_form
+#: model_terms:ir.ui.view,arch_db:l10n_ec_payroll.l10n_ec_sri_annual_wizard_view_form
+msgid "Cancel"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#. odoo-python
+#: code:addons/l10n_ec_payroll/models/profit_sharing.py:0
+msgid "Cannot recompute a done profit sharing record."
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:ir.model.fields,field_description:l10n_ec_payroll.field_l10n_ec_payroll_profit_sharing_line__cap_excess
+msgid "Cap excess"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:ir.model.fields,field_description:l10n_ec_payroll.field_l10n_ec_payroll_profit_sharing__total_cap_excess
+msgid "Cap excess (IESS)"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:ir.model.fields,field_description:l10n_ec_payroll.field_l10n_ec_payroll_parameter__settlement_vacation_seniority_extra_cap
+msgid "Cap on seniority vacation extra days"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:ir.model.fields,field_description:l10n_ec_payroll.field_l10n_ec_payroll_personal_expense__catastrophic
+msgid "Catastrophic / rare / orphan disease"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:ir.model.fields,field_description:l10n_ec_payroll.field_l10n_ec_payroll_parameter__personal_expense_catastrophic_multiplier
+msgid "Catastrophic illness basket multiplier"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:ir.model.fields,help:l10n_ec_payroll.field_hr_employee__l10n_ec_iess_exit_cause
+#: model:ir.model.fields,help:l10n_ec_payroll.field_hr_version__l10n_ec_iess_exit_cause
+msgid "Causa de salida for IESS SAL batch files."
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model_terms:ir.ui.view,arch_db:l10n_ec_payroll.l10n_ec_annual_decimo_wizard_view_form
+msgid "Close"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:ir.model.fields,field_description:l10n_ec_payroll.field_l10n_ec_payroll_personal_expense__clothing
+msgid "Clothing"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:ir.model.fields.selection,name:l10n_ec_payroll.selection__hr_version__l10n_ec_region__costa_galapagos
+msgid "Coast and Galápagos"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:ir.model.fields,help:l10n_ec_payroll.field_l10n_ec_payroll_parameter__profit_sharing_payment_day
+msgid "Commonly 15 April of the year after the fiscal year (to_verify)."
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:ir.model.fields,help:l10n_ec_payroll.field_l10n_ec_payroll_parameter__thirteenth_payment_day
+msgid "Commonly 24 December; confirm against official sources."
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:ir.model,name:l10n_ec_payroll.model_res_company
+msgid "Companies"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:ir.model.fields,field_description:l10n_ec_payroll.field_l10n_ec_payroll_annual_decimo_wizard__company_id
+#: model:ir.model.fields,field_description:l10n_ec_payroll.field_l10n_ec_payroll_iess_export_wizard__company_id
+#: model:ir.model.fields,field_description:l10n_ec_payroll.field_l10n_ec_payroll_parameter__company_id
+#: model:ir.model.fields,field_description:l10n_ec_payroll.field_l10n_ec_payroll_parameter_copy__company_id
+#: model:ir.model.fields,field_description:l10n_ec_payroll.field_l10n_ec_payroll_personal_expense__company_id
+#: model:ir.model.fields,field_description:l10n_ec_payroll.field_l10n_ec_payroll_profit_sharing__company_id
+#: model:ir.model.fields,field_description:l10n_ec_payroll.field_l10n_ec_payroll_sri_annual_wizard__company_id
+msgid "Company"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#. odoo-python
+#: code:addons/l10n_ec_payroll/models/hr_payslip.py:0
+msgid "Company:"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model_terms:ir.ui.view,arch_db:l10n_ec_payroll.l10n_ec_profit_sharing_view_form
+#: model_terms:ir.ui.view,arch_db:l10n_ec_payroll.l10n_ec_sri_annual_wizard_view_form
+msgid "Compute"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#. odoo-python
+#: code:addons/l10n_ec_payroll/models/profit_sharing.py:0
+msgid "Compute profit sharing before marking done."
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:ir.model.fields.selection,name:l10n_ec_payroll.selection__l10n_ec_payroll_profit_sharing__state__computed
+msgid "Computed"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#. odoo-python
+#: code:addons/l10n_ec_payroll/models/hr_payslip.py:0
+#: code:addons/l10n_ec_payroll/models/sri_annual_wizard.py:0
+msgid "Concept"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:ir.model,name:l10n_ec_payroll.model_res_config_settings
+msgid "Config Settings"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:ir.model.fields,field_description:l10n_ec_payroll.field_l10n_ec_payroll_profit_sharing_line__contract_id
+msgid "Contract"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:ir.model.fields.selection,name:l10n_ec_payroll.selection__hr_version__l10n_ec_iess_exit_cause__t
+msgid "Contract termination"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:ir.model.fields,help:l10n_ec_payroll.field_l10n_ec_payroll_personal_expense__catastrophic
+msgid "Contributor or a dependent has a catastrophic, rare or orphan disease."
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model_terms:ir.ui.view,arch_db:l10n_ec_payroll.l10n_ec_payroll_parameter_copy_view_form
+msgid ""
+"Copies every value, income tax bracket and dependents multiplier of the\n"
+"                    source record. The copy is marked to verify."
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model_terms:ir.ui.view,arch_db:l10n_ec_payroll.l10n_ec_payroll_parameter_copy_view_form
+msgid "Copy"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:ir.model,name:l10n_ec_payroll.model_l10n_ec_payroll_parameter_copy
+msgid "Copy Ecuador payroll parameters to another company or year"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:ir.actions.act_window,name:l10n_ec_payroll.l10n_ec_payroll_parameter_copy_action
+#: model_terms:ir.ui.view,arch_db:l10n_ec_payroll.l10n_ec_payroll_parameter_copy_view_form
+msgid "Copy legal parameters"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model_terms:ir.ui.view,arch_db:l10n_ec_payroll.l10n_ec_payroll_parameter_view_form
+msgid "Copy to company or year"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model_terms:ir.ui.view,arch_db:l10n_ec_payroll.l10n_ec_profit_sharing_view_form
+msgid "Create payslips"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model_terms:ir.ui.view,arch_db:l10n_ec_payroll.hr_contract_view_form_ecuador
+msgid "Create settlement payslip"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:ir.model.fields,field_description:l10n_ec_payroll.field_l10n_ec_payroll_annual_decimo_wizard__create_uid
+#: model:ir.model.fields,field_description:l10n_ec_payroll.field_l10n_ec_payroll_dependent_multiplier__create_uid
+#: model:ir.model.fields,field_description:l10n_ec_payroll.field_l10n_ec_payroll_iess_export_wizard__create_uid
+#: model:ir.model.fields,field_description:l10n_ec_payroll.field_l10n_ec_payroll_parameter__create_uid
+#: model:ir.model.fields,field_description:l10n_ec_payroll.field_l10n_ec_payroll_parameter_copy__create_uid
+#: model:ir.model.fields,field_description:l10n_ec_payroll.field_l10n_ec_payroll_personal_expense__create_uid
+#: model:ir.model.fields,field_description:l10n_ec_payroll.field_l10n_ec_payroll_profit_sharing__create_uid
+#: model:ir.model.fields,field_description:l10n_ec_payroll.field_l10n_ec_payroll_profit_sharing_line__create_uid
+#: model:ir.model.fields,field_description:l10n_ec_payroll.field_l10n_ec_payroll_sri_annual_line__create_uid
+#: model:ir.model.fields,field_description:l10n_ec_payroll.field_l10n_ec_payroll_sri_annual_wizard__create_uid
+#: model:ir.model.fields,field_description:l10n_ec_payroll.field_l10n_ec_payroll_tax_bracket__create_uid
+msgid "Created by"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:ir.model.fields,field_description:l10n_ec_payroll.field_l10n_ec_payroll_annual_decimo_wizard__create_date
+#: model:ir.model.fields,field_description:l10n_ec_payroll.field_l10n_ec_payroll_dependent_multiplier__create_date
+#: model:ir.model.fields,field_description:l10n_ec_payroll.field_l10n_ec_payroll_iess_export_wizard__create_date
+#: model:ir.model.fields,field_description:l10n_ec_payroll.field_l10n_ec_payroll_parameter__create_date
+#: model:ir.model.fields,field_description:l10n_ec_payroll.field_l10n_ec_payroll_parameter_copy__create_date
+#: model:ir.model.fields,field_description:l10n_ec_payroll.field_l10n_ec_payroll_personal_expense__create_date
+#: model:ir.model.fields,field_description:l10n_ec_payroll.field_l10n_ec_payroll_profit_sharing__create_date
+#: model:ir.model.fields,field_description:l10n_ec_payroll.field_l10n_ec_payroll_profit_sharing_line__create_date
+#: model:ir.model.fields,field_description:l10n_ec_payroll.field_l10n_ec_payroll_sri_annual_line__create_date
+#: model:ir.model.fields,field_description:l10n_ec_payroll.field_l10n_ec_payroll_sri_annual_wizard__create_date
+#: model:ir.model.fields,field_description:l10n_ec_payroll.field_l10n_ec_payroll_tax_bracket__create_date
+msgid "Created on"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:ir.model.fields,field_description:l10n_ec_payroll.field_l10n_ec_payroll_profit_sharing__currency_id
+#: model:ir.model.fields,field_description:l10n_ec_payroll.field_l10n_ec_payroll_profit_sharing_line__currency_id
+msgid "Currency"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#. odoo-python
+#: code:addons/l10n_ec_payroll/models/hr_payslip.py:0
+msgid ""
+"DRAFT — This document must be registered in the MDT SUT system before it has"
+" legal effect."
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:ir.model.fields,help:l10n_ec_payroll.field_hr_employee__l10n_ec_hire_date
+#: model:ir.model.fields,help:l10n_ec_payroll.field_hr_version__l10n_ec_hire_date
+msgid ""
+"Date used for seniority rules when earlier contracts exist with the same "
+"employer."
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:ir.model.fields,help:l10n_ec_payroll.field_l10n_ec_payroll_parameter__settlement_vacation_days_per_period
+msgid "Days in the base vacation block for art. 71 liquidation (to_verify)."
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:ir.model.fields,field_description:l10n_ec_payroll.field_l10n_ec_payroll_profit_sharing_line__days_worked
+msgid "Days worked"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#. odoo-python
+#: code:addons/l10n_ec_payroll/models/hr_payslip.py:0
+msgid "Days worked:"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:ir.model.fields.selection,name:l10n_ec_payroll.selection__hr_version__l10n_ec_iess_exit_cause__f
+#: model:ir.model.fields.selection,name:l10n_ec_payroll.selection__hr_version__l10n_ec_settlement_exit_cause__death
+msgid "Death"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:ir.model.fields,help:l10n_ec_payroll.field_l10n_ec_payroll_tax_bracket__rate
+msgid "Decimal fraction (e.g. 0.05 for 5%)."
+msgstr ""
+
+#. module: l10n_ec_payroll
+#. odoo-python
+#: code:addons/l10n_ec_payroll/models/hr_payslip.py:0
+msgid "Deductions"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#. odoo-python
+#: code:addons/l10n_ec_payroll/models/sri_annual_wizard.py:0
+#: model:ir.model.fields,field_description:l10n_ec_payroll.field_l10n_ec_payroll_sri_annual_wizard__delivery_date
+msgid "Delivery date"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:ir.model.fields,field_description:l10n_ec_payroll.field_l10n_ec_payroll_dependent_multiplier__dependents
+msgid "Dependents (from)"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:ir.model.fields,field_description:l10n_ec_payroll.field_l10n_ec_payroll_parameter__dependent_multiplier_ids
+msgid "Dependents multipliers"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#. odoo-python
+#: code:addons/l10n_ec_payroll/tools/income_tax.py:0
+msgid ""
+"Dependents multipliers are not configured for year %(year)s and company "
+"%(company)s. Configure them under Payroll > Configuration before declaring "
+"personal expenses."
+msgstr ""
+
+#. module: l10n_ec_payroll
+#. odoo-python
+#: code:addons/l10n_ec_payroll/models/personal_expense.py:0
+msgid "Dependents must not be negative."
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:hr.salary.rule,name:l10n_ec_payroll.l10n_ec_salary_rule_settlement_desahucio
+msgid "Desahucio bonus"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:ir.model.fields,field_description:l10n_ec_payroll.field_l10n_ec_payroll_parameter__settlement_desahucio_rate
+msgid "Desahucio bonus rate"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:ir.model.fields.selection,name:l10n_ec_payroll.selection__hr_version__l10n_ec_settlement_exit_cause__employee_desahucio
+msgid "Desahucio by employee"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:ir.model.fields.selection,name:l10n_ec_payroll.selection__hr_version__l10n_ec_settlement_exit_cause__employer_desahucio
+msgid "Desahucio by employer"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:ir.model.fields,help:l10n_ec_payroll.field_hr_employee__l10n_ec_settlement_exit_cause
+#: model:ir.model.fields,help:l10n_ec_payroll.field_hr_version__l10n_ec_settlement_exit_cause
+msgid ""
+"Determines indemnities in the final settlement (liquidación de haberes)."
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:ir.model.fields,field_description:l10n_ec_payroll.field_l10n_ec_payroll_sri_annual_line__disability_exemption
+msgid "Disability Exemption"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#. odoo-python
+#: code:addons/l10n_ec_payroll/models/sri_annual_wizard.py:0
+msgid "Disability exemption"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:ir.model.fields,field_description:l10n_ec_payroll.field_l10n_ec_payroll_parameter__settlement_dismissal_flat_years
+msgid "Dismissal flat indemnity (max years)"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:ir.model.fields,field_description:l10n_ec_payroll.field_l10n_ec_payroll_parameter__settlement_dismissal_flat_months
+msgid "Dismissal flat indemnity (months)"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:hr.salary.rule,name:l10n_ec_payroll.l10n_ec_salary_rule_settlement_dismissal
+msgid "Dismissal indemnity"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:ir.model.fields,field_description:l10n_ec_payroll.field_l10n_ec_payroll_parameter__settlement_dismissal_max_months
+msgid "Dismissal indemnity cap (months)"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:ir.model.fields.selection,name:l10n_ec_payroll.selection__hr_version__l10n_ec_settlement_exit_cause__dismissal_without_cause
+msgid "Dismissal without cause"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:ir.model.fields,field_description:l10n_ec_payroll.field_hr_payslip__display_name
+#: model:ir.model.fields,field_description:l10n_ec_payroll.field_hr_salary_rule__display_name
+#: model:ir.model.fields,field_description:l10n_ec_payroll.field_hr_version__display_name
+#: model:ir.model.fields,field_description:l10n_ec_payroll.field_l10n_ec_payroll_annual_decimo_wizard__display_name
+#: model:ir.model.fields,field_description:l10n_ec_payroll.field_l10n_ec_payroll_dependent_multiplier__display_name
+#: model:ir.model.fields,field_description:l10n_ec_payroll.field_l10n_ec_payroll_iess_export_wizard__display_name
+#: model:ir.model.fields,field_description:l10n_ec_payroll.field_l10n_ec_payroll_parameter__display_name
+#: model:ir.model.fields,field_description:l10n_ec_payroll.field_l10n_ec_payroll_parameter_copy__display_name
+#: model:ir.model.fields,field_description:l10n_ec_payroll.field_l10n_ec_payroll_personal_expense__display_name
+#: model:ir.model.fields,field_description:l10n_ec_payroll.field_l10n_ec_payroll_profit_sharing__display_name
+#: model:ir.model.fields,field_description:l10n_ec_payroll.field_l10n_ec_payroll_profit_sharing_line__display_name
+#: model:ir.model.fields,field_description:l10n_ec_payroll.field_l10n_ec_payroll_sri_annual_line__display_name
+#: model:ir.model.fields,field_description:l10n_ec_payroll.field_l10n_ec_payroll_sri_annual_wizard__display_name
+#: model:ir.model.fields,field_description:l10n_ec_payroll.field_l10n_ec_payroll_tax_bracket__display_name
+#: model:ir.model.fields,field_description:l10n_ec_payroll.field_res_company__display_name
+#: model:ir.model.fields,field_description:l10n_ec_payroll.field_res_config_settings__display_name
+msgid "Display Name"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:ir.model.fields.selection,name:l10n_ec_payroll.selection__l10n_ec_payroll_profit_sharing__state__done
+msgid "Done"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model_terms:ir.ui.view,arch_db:l10n_ec_payroll.l10n_ec_sri_annual_wizard_view_form
+msgid "Download RDEP"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:ir.model.fields.selection,name:l10n_ec_payroll.selection__l10n_ec_payroll_profit_sharing__state__draft
+msgid "Draft"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#. odoo-python
+#: code:addons/l10n_ec_payroll/models/hr_payslip.py:0
+msgid "Draft acta de finiquito"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:ir.actions.report,name:l10n_ec_payroll.action_report_payslip_finiquito
+msgid "Draft settlement act (finiquito)"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:ir.model.fields,field_description:l10n_ec_payroll.field_l10n_ec_payroll_annual_decimo_wizard__decimo_kind
+msgid "Décimo"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model_terms:ir.ui.view,arch_db:l10n_ec_payroll.l10n_ec_payroll_parameter_view_form
+msgid "Décimo cuarto Costa/Galápagos"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model_terms:ir.ui.view,arch_db:l10n_ec_payroll.l10n_ec_payroll_parameter_view_form
+msgid "Décimo cuarto Sierra/Amazonía"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:ir.model.fields,field_description:l10n_ec_payroll.field_hr_payslip__l10n_ec_payment_deadline
+msgid "Décimo payment deadline"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:ir.model.fields,field_description:l10n_ec_payroll.field_hr_payslip__l10n_ec_payment_year
+msgid "Décimo payment year"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model_terms:ir.ui.view,arch_db:l10n_ec_payroll.l10n_ec_payroll_parameter_view_form
+msgid "Décimo tercero (annual payment)"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:ir.model.fields,field_description:l10n_ec_payroll.field_l10n_ec_payroll_parameter__source_url_decimo
+msgid "Décimo tercero/cuarto source URL"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:ir.model.constraint,message:l10n_ec_payroll.constraint_l10n_ec_payroll_profit_sharing_line_employee_profit_sh_7a466e66
+msgid "Each employee appears once per profit sharing record."
+msgstr ""
+
+#. module: l10n_ec_payroll
+#. odoo-python
+#: code:addons/l10n_ec_payroll/models/hr_payslip.py:0
+msgid "Earnings"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model_terms:ir.ui.view,arch_db:l10n_ec_payroll.hr_contract_view_form_ecuador
+msgid "Ecuador"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:hr.salary.rule.category,name:l10n_ec_payroll.l10n_ec_salary_category_ded
+msgid "Ecuador deductions"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:hr.salary.rule.category,name:l10n_ec_payroll.l10n_ec_salary_category_alw
+msgid "Ecuador earnings"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:hr.salary.rule.category,name:l10n_ec_payroll.l10n_ec_salary_category_emp
+msgid "Ecuador employer"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:ir.model,name:l10n_ec_payroll.model_l10n_ec_payroll_tax_bracket
+msgid "Ecuador income tax bracket (annual)"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:ir.ui.menu,name:l10n_ec_payroll.l10n_ec_payroll_parameter_menu
+msgid "Ecuador legal parameters"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:hr.salary.rule.category,name:l10n_ec_payroll.l10n_ec_salary_category_net
+msgid "Ecuador net"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model_terms:ir.ui.view,arch_db:l10n_ec_payroll.hr_contract_view_form_ecuador
+msgid "Ecuador payroll"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:ir.model,name:l10n_ec_payroll.model_l10n_ec_payroll_parameter
+msgid "Ecuador payroll legal parameters by year"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:hr.salary.rule.category,name:l10n_ec_payroll.l10n_ec_salary_category_prov
+msgid "Ecuador provisions"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:ir.model.fields,field_description:l10n_ec_payroll.field_hr_employee__l10n_ec_region
+#: model:ir.model.fields,field_description:l10n_ec_payroll.field_hr_version__l10n_ec_region
+msgid "Ecuador region"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:ir.model.fields,field_description:l10n_ec_payroll.field_l10n_ec_payroll_personal_expense__education_art_culture
+msgid "Education, art and culture"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#. odoo-python
+#: code:addons/l10n_ec_payroll/models/sri_annual_wizard.py:0
+#: model:ir.model.fields,field_description:l10n_ec_payroll.field_l10n_ec_payroll_personal_expense__employee_id
+#: model:ir.model.fields,field_description:l10n_ec_payroll.field_l10n_ec_payroll_profit_sharing_line__employee_id
+#: model:ir.model.fields,field_description:l10n_ec_payroll.field_l10n_ec_payroll_sri_annual_line__employee_id
+msgid "Employee"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:ir.model,name:l10n_ec_payroll.model_hr_version
+msgid "Employee Contract / Version"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:ir.model.fields,field_description:l10n_ec_payroll.field_l10n_ec_payroll_sri_annual_line__employee_name
+msgid "Employee name"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#. odoo-python
+#: code:addons/l10n_ec_payroll/models/hr_payslip.py:0
+msgid "Employee signature"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#. odoo-python
+#: code:addons/l10n_ec_payroll/models/hr_payslip.py:0
+msgid "Employee:"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:ir.model.fields,field_description:l10n_ec_payroll.field_l10n_ec_payroll_sri_annual_wizard__line_ids
+msgid "Employees"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#. odoo-python
+#: code:addons/l10n_ec_payroll/models/sri_annual_wizard.py:0
+msgid "Employer RUC"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#. odoo-python
+#: code:addons/l10n_ec_payroll/models/hr_payslip.py:0
+msgid "Employer contributions and provisions (informational)"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#. odoo-python
+#: code:addons/l10n_ec_payroll/models/sri_annual_wizard.py:0
+msgid "Employer name"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#. odoo-python
+#: code:addons/l10n_ec_payroll/models/hr_payslip.py:0
+msgid "Employer signature"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#. odoo-python
+#: code:addons/l10n_ec_payroll/models/hr_payslip.py:0
+msgid "Employer:"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:ir.model.fields,help:l10n_ec_payroll.field_l10n_ec_payroll_parameter__fourteenth_costa_accrual_end_day
+msgid "End of February (29 in leap years when day is 28)."
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:ir.model.fields.selection,name:l10n_ec_payroll.selection__hr_version__l10n_ec_settlement_exit_cause__fixed_term_or_project_end
+msgid "End of fixed-term contract or project"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:ir.model.fields.selection,name:l10n_ec_payroll.selection__l10n_ec_payroll_iess_export_wizard__file_type__ent
+msgid "Entry notice (ENT)"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#. odoo-python
+#: code:addons/l10n_ec_payroll/models/hr_payslip.py:0
+msgid "Exit cause:"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:ir.model.fields,field_description:l10n_ec_payroll.field_hr_employee__l10n_ec_exit_date
+#: model:ir.model.fields,field_description:l10n_ec_payroll.field_hr_version__l10n_ec_exit_date
+msgid "Exit date"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#. odoo-python
+#: code:addons/l10n_ec_payroll/models/hr_payslip.py:0
+msgid "Exit date:"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:ir.model.fields.selection,name:l10n_ec_payroll.selection__l10n_ec_payroll_iess_export_wizard__file_type__sal
+msgid "Exit notice (SAL)"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:ir.model.fields,field_description:l10n_ec_payroll.field_l10n_ec_payroll_sri_annual_line__expense_clothing
+msgid "Expense Clothing"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:ir.model.fields,field_description:l10n_ec_payroll.field_l10n_ec_payroll_sri_annual_line__expense_education
+msgid "Expense Education"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:ir.model.fields,field_description:l10n_ec_payroll.field_l10n_ec_payroll_sri_annual_line__expense_food
+msgid "Expense Food"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:ir.model.fields,field_description:l10n_ec_payroll.field_l10n_ec_payroll_sri_annual_line__expense_health
+msgid "Expense Health"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:ir.model.fields,field_description:l10n_ec_payroll.field_l10n_ec_payroll_sri_annual_line__expense_housing
+msgid "Expense Housing"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:ir.model.fields,field_description:l10n_ec_payroll.field_l10n_ec_payroll_sri_annual_line__expense_tourism
+msgid "Expense Tourism"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model_terms:ir.ui.view,arch_db:l10n_ec_payroll.l10n_ec_iess_export_wizard_view_form
+msgid "Export"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:ir.model,name:l10n_ec_payroll.model_l10n_ec_payroll_iess_export_wizard
+msgid "Export IESS batch novelty file"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:ir.actions.act_window,name:l10n_ec_payroll.l10n_ec_iess_export_wizard_action
+#: model:ir.ui.menu,name:l10n_ec_payroll.l10n_ec_iess_export_wizard_menu
+#: model_terms:ir.ui.view,arch_db:l10n_ec_payroll.l10n_ec_iess_export_wizard_view_form
+msgid "Export IESS file"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:ir.model.fields,field_description:l10n_ec_payroll.field_l10n_ec_payroll_parameter__settlement_vacation_seniority_from_year
+msgid "Extra vacation day from service year"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:ir.model.fields,field_description:l10n_ec_payroll.field_l10n_ec_payroll_personal_expense__dependents
+msgid "Family dependents"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:ir.model.fields,field_description:l10n_ec_payroll.field_l10n_ec_payroll_profit_sharing_line__family_loads
+msgid "Family loads (cargas)"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:ir.model.fields,field_description:l10n_ec_payroll.field_l10n_ec_payroll_iess_export_wizard__file_type
+msgid "File Type"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#. odoo-python
+#: code:addons/l10n_ec_payroll/models/sri_annual_wizard.py:0
+#: model:ir.model.fields,field_description:l10n_ec_payroll.field_l10n_ec_payroll_profit_sharing__fiscal_year
+msgid "Fiscal year"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#. odoo-python
+#: code:addons/l10n_ec_payroll/models/profit_sharing.py:0
+msgid "Fiscal year is out of range."
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:ir.model.fields,help:l10n_ec_payroll.field_l10n_ec_payroll_parameter__reserve_fund_rate
+msgid "Fondos de reserva (monthly provision rate)."
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:ir.model.fields,field_description:l10n_ec_payroll.field_l10n_ec_payroll_personal_expense__food
+msgid "Food"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:ir.actions.report,name:l10n_ec_payroll.action_report_form_107
+msgid "Form 107"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:ir.model.fields,help:l10n_ec_payroll.field_res_company__l10n_ec_iess_branch_code
+msgid "Four-digit IESS sucursal code for batch uploads."
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:ir.model.fields,field_description:l10n_ec_payroll.field_l10n_ec_payroll_sri_annual_line__fourteenth
+msgid "Fourteenth"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:ir.model.fields,field_description:l10n_ec_payroll.field_l10n_ec_payroll_parameter__fourteenth_costa_accrual_end_day
+msgid "Fourteenth Costa Accrual End Day"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:ir.model.fields,field_description:l10n_ec_payroll.field_l10n_ec_payroll_parameter__fourteenth_costa_accrual_end_month
+msgid "Fourteenth Costa Accrual End Month"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:ir.model.fields,field_description:l10n_ec_payroll.field_l10n_ec_payroll_parameter__fourteenth_costa_accrual_start_day
+msgid "Fourteenth Costa Accrual Start Day"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:ir.model.fields,field_description:l10n_ec_payroll.field_l10n_ec_payroll_parameter__fourteenth_costa_accrual_start_month
+msgid "Fourteenth Costa Accrual Start Month"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:ir.model.fields,field_description:l10n_ec_payroll.field_l10n_ec_payroll_parameter__fourteenth_costa_payment_day
+msgid "Fourteenth Costa Payment Day"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:ir.model.fields,field_description:l10n_ec_payroll.field_l10n_ec_payroll_parameter__fourteenth_costa_payment_month
+msgid "Fourteenth Costa Payment Month"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:ir.model.fields,field_description:l10n_ec_payroll.field_l10n_ec_payroll_parameter__fourteenth_sierra_accrual_end_day
+msgid "Fourteenth Sierra Accrual End Day"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:ir.model.fields,field_description:l10n_ec_payroll.field_l10n_ec_payroll_parameter__fourteenth_sierra_accrual_end_month
+msgid "Fourteenth Sierra Accrual End Month"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:ir.model.fields,field_description:l10n_ec_payroll.field_l10n_ec_payroll_parameter__fourteenth_sierra_accrual_start_day
+msgid "Fourteenth Sierra Accrual Start Day"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:ir.model.fields,field_description:l10n_ec_payroll.field_l10n_ec_payroll_parameter__fourteenth_sierra_accrual_start_month
+msgid "Fourteenth Sierra Accrual Start Month"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:ir.model.fields,field_description:l10n_ec_payroll.field_l10n_ec_payroll_parameter__fourteenth_sierra_payment_day
+msgid "Fourteenth Sierra Payment Day"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:ir.model.fields,field_description:l10n_ec_payroll.field_l10n_ec_payroll_parameter__fourteenth_sierra_payment_month
+msgid "Fourteenth Sierra Payment Month"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#. odoo-python
+#: code:addons/l10n_ec_payroll/models/sri_annual_wizard.py:0
+#: model:hr.salary.rule,name:l10n_ec_payroll.l10n_ec_salary_rule_d14
+msgid "Fourteenth salary"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:hr.salary.rule,name:l10n_ec_payroll.l10n_ec_salary_rule_d14_annual
+msgid "Fourteenth salary (annual)"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:ir.model.fields.selection,name:l10n_ec_payroll.selection__l10n_ec_payroll_annual_decimo_wizard__decimo_kind__fourteenth
+msgid "Fourteenth salary (décimo cuarto)"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:hr.salary.rule,name:l10n_ec_payroll.l10n_ec_salary_rule_d14_prov
+msgid "Fourteenth salary provision"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:ir.model.fields.selection,name:l10n_ec_payroll.selection__res_company__l10n_ec_iess_social_insurance_code__r
+msgid "General social security (Ley 21)"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:ir.model,name:l10n_ec_payroll.model_l10n_ec_payroll_annual_decimo_wizard
+msgid "Generate annual décimo payslips"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:ir.actions.act_window,name:l10n_ec_payroll.l10n_ec_annual_decimo_wizard_action
+#: model:ir.ui.menu,name:l10n_ec_payroll.l10n_ec_annual_decimo_wizard_menu
+#: model_terms:ir.ui.view,arch_db:l10n_ec_payroll.l10n_ec_annual_decimo_wizard_view_form
+msgid "Generate annual décimos"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model_terms:ir.ui.view,arch_db:l10n_ec_payroll.l10n_ec_annual_decimo_wizard_view_form
+msgid "Generate payslips"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:ir.model.fields,field_description:l10n_ec_payroll.field_l10n_ec_payroll_personal_expense__health
+msgid "Health"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:ir.model.fields,field_description:l10n_ec_payroll.field_hr_employee__l10n_ec_hire_date
+#: model:ir.model.fields,field_description:l10n_ec_payroll.field_hr_version__l10n_ec_hire_date
+msgid "Hire date (Ecuador)"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#. odoo-python
+#: code:addons/l10n_ec_payroll/models/hr_payslip.py:0
+msgid "Hire date:"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:ir.model.fields,field_description:l10n_ec_payroll.field_l10n_ec_payroll_personal_expense__housing
+msgid "Housing"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:ir.model.fields,field_description:l10n_ec_payroll.field_hr_payslip__id
+#: model:ir.model.fields,field_description:l10n_ec_payroll.field_hr_salary_rule__id
+#: model:ir.model.fields,field_description:l10n_ec_payroll.field_hr_version__id
+#: model:ir.model.fields,field_description:l10n_ec_payroll.field_l10n_ec_payroll_annual_decimo_wizard__id
+#: model:ir.model.fields,field_description:l10n_ec_payroll.field_l10n_ec_payroll_dependent_multiplier__id
+#: model:ir.model.fields,field_description:l10n_ec_payroll.field_l10n_ec_payroll_iess_export_wizard__id
+#: model:ir.model.fields,field_description:l10n_ec_payroll.field_l10n_ec_payroll_parameter__id
+#: model:ir.model.fields,field_description:l10n_ec_payroll.field_l10n_ec_payroll_parameter_copy__id
+#: model:ir.model.fields,field_description:l10n_ec_payroll.field_l10n_ec_payroll_personal_expense__id
+#: model:ir.model.fields,field_description:l10n_ec_payroll.field_l10n_ec_payroll_profit_sharing__id
+#: model:ir.model.fields,field_description:l10n_ec_payroll.field_l10n_ec_payroll_profit_sharing_line__id
+#: model:ir.model.fields,field_description:l10n_ec_payroll.field_l10n_ec_payroll_sri_annual_line__id
+#: model:ir.model.fields,field_description:l10n_ec_payroll.field_l10n_ec_payroll_sri_annual_wizard__id
+#: model:ir.model.fields,field_description:l10n_ec_payroll.field_l10n_ec_payroll_tax_bracket__id
+#: model:ir.model.fields,field_description:l10n_ec_payroll.field_res_company__id
+#: model:ir.model.fields,field_description:l10n_ec_payroll.field_res_config_settings__id
+msgid "ID"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:hr.salary.rule,name:l10n_ec_payroll.l10n_ec_salary_rule_iece
+msgid "IECE"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:ir.model.fields,field_description:l10n_ec_payroll.field_l10n_ec_payroll_parameter__iece_rate
+msgid "IECE rate"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model_terms:ir.ui.view,arch_db:l10n_ec_payroll.l10n_ec_payroll_parameter_view_form
+msgid "IESS and related rates"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#. odoo-python
+#: code:addons/l10n_ec_payroll/models/hr_payslip.py:0
+msgid "IESS base:"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:ir.model.fields,field_description:l10n_ec_payroll.field_res_company__l10n_ec_iess_branch_code
+msgid "IESS branch code"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:ir.model.fields,help:l10n_ec_payroll.field_hr_employee__l10n_ec_iess_sector_code
+#: model:ir.model.fields,help:l10n_ec_payroll.field_hr_version__l10n_ec_iess_sector_code
+msgid "IESS código sectorial for this contract."
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:ir.model.fields,field_description:l10n_ec_payroll.field_hr_employee__l10n_ec_iess_death_date
+#: model:ir.model.fields,field_description:l10n_ec_payroll.field_hr_version__l10n_ec_iess_death_date
+msgid "IESS death date"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:hr.salary.rule,name:l10n_ec_payroll.l10n_ec_salary_rule_iess_er
+msgid "IESS employer contribution"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:ir.model.fields,field_description:l10n_ec_payroll.field_l10n_ec_payroll_parameter__iess_employer_rate
+msgid "IESS employer rate"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:ir.model.fields,field_description:l10n_ec_payroll.field_res_company__l10n_ec_iess_employer_type_code
+msgid "IESS employer type"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:ir.model.fields,field_description:l10n_ec_payroll.field_hr_employee__l10n_ec_iess_exit_cause
+#: model:ir.model.fields,field_description:l10n_ec_payroll.field_hr_version__l10n_ec_iess_exit_cause
+msgid "IESS exit cause"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:ir.model.fields,field_description:l10n_ec_payroll.field_res_company__l10n_ec_iess_payment_origin
+msgid "IESS payment origin"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:hr.salary.rule,name:l10n_ec_payroll.l10n_ec_salary_rule_iess_per
+#: model:hr.salary.rule,name:l10n_ec_payroll.l10n_ec_salary_rule_settlement_iess
+msgid "IESS personal contribution"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:ir.model.fields,field_description:l10n_ec_payroll.field_l10n_ec_payroll_parameter__iess_personal_rate
+msgid "IESS personal rate"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:ir.model.fields,field_description:l10n_ec_payroll.field_l10n_ec_payroll_parameter__source_url_iess
+msgid "IESS rates source URL"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:ir.model.fields,field_description:l10n_ec_payroll.field_hr_employee__l10n_ec_iess_sector_code
+#: model:ir.model.fields,field_description:l10n_ec_payroll.field_hr_version__l10n_ec_iess_sector_code
+msgid "IESS sector code"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:ir.model.fields,field_description:l10n_ec_payroll.field_res_company__l10n_ec_iess_social_insurance_code
+msgid "IESS social insurance code"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:hr.salary.rule,name:l10n_ec_payroll.l10n_ec_salary_rule_iess_base
+msgid "IESS taxable base"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:ir.model.fields,field_description:l10n_ec_payroll.field_res_company__l10n_ec_iess_work_relation_code
+msgid "IESS work relation"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#. odoo-python
+#: code:addons/l10n_ec_payroll/models/sri_annual_wizard.py:0
+#: model:ir.model.fields,field_description:l10n_ec_payroll.field_l10n_ec_payroll_sri_annual_line__identification
+msgid "Identification"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#. odoo-python
+#: code:addons/l10n_ec_payroll/models/hr_payslip.py:0
+msgid "Identification:"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:ir.model.fields,help:l10n_ec_payroll.field_hr_employee__l10n_ec_fourteenth_monthly
+#: model:ir.model.fields,help:l10n_ec_payroll.field_hr_version__l10n_ec_fourteenth_monthly
+msgid "If unchecked, décimo cuarto is accumulated and paid by region."
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:ir.model.fields,help:l10n_ec_payroll.field_hr_employee__l10n_ec_thirteenth_monthly
+#: model:ir.model.fields,help:l10n_ec_payroll.field_hr_version__l10n_ec_thirteenth_monthly
+msgid "If unchecked, décimo tercero is accumulated and paid annually."
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:ir.model.fields,help:l10n_ec_payroll.field_hr_employee__l10n_ec_reserve_fund_monthly
+#: model:ir.model.fields,help:l10n_ec_payroll.field_hr_version__l10n_ec_reserve_fund_monthly
+msgid "If unchecked, fondos de reserva are deposited with the IESS."
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:ir.model.fields,field_description:l10n_ec_payroll.field_l10n_ec_payroll_sri_annual_line__income_tax_caused
+msgid "Income Tax Caused"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model_terms:ir.ui.view,arch_db:l10n_ec_payroll.l10n_ec_payroll_parameter_view_form
+msgid "Income tax"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#. odoo-python
+#: code:addons/l10n_ec_payroll/models/sri_annual_wizard.py:0
+msgid "Income tax after the personal expense rebate"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#. odoo-python
+#: code:addons/l10n_ec_payroll/models/sri_annual_wizard.py:0
+msgid "Income tax assumed by this employer"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:ir.model.fields,field_description:l10n_ec_payroll.field_l10n_ec_payroll_parameter__bracket_ids
+msgid "Income tax brackets"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#. odoo-python
+#: code:addons/l10n_ec_payroll/models/sri_annual_wizard.py:0
+msgid "Income tax caused"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:ir.model.fields,field_description:l10n_ec_payroll.field_l10n_ec_payroll_parameter__source_url_income_tax
+msgid "Income tax source URL"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:hr.salary.rule,name:l10n_ec_payroll.l10n_ec_salary_rule_inc_tax
+#: model:hr.salary.rule,name:l10n_ec_payroll.l10n_ec_salary_rule_settlement_inc_tax
+#: model:ir.model.fields,field_description:l10n_ec_payroll.field_l10n_ec_payroll_sri_annual_line__income_tax_withheld
+#: model:ir.model.fields,field_description:l10n_ec_payroll.field_l10n_ec_payroll_sri_annual_wizard__withholding_total
+msgid "Income tax withheld"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#. odoo-python
+#: code:addons/l10n_ec_payroll/models/sri_annual_wizard.py:0
+msgid "Income tax withheld by this employer"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#. odoo-python
+#: code:addons/l10n_ec_payroll/models/sri_annual_wizard.py:0
+msgid "Income tax withholding certificate (Form 107)"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#. odoo-python
+#: code:addons/l10n_ec_payroll/models/payroll_parameter.py:0
+msgid ""
+"Income-tax withholding starts in February 2027 (none on January pay, RALRTI "
+"art. 104), so these provisional values first affect February; when the SRI "
+"and INEC publish the official figures, update this record and reliquidate "
+"the withholdings."
+msgstr ""
+
+#. module: l10n_ec_payroll
+#. odoo-python
+#: code:addons/l10n_ec_payroll/models/hr_payslip.py:0
+msgid "Job:"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:ir.model.fields,field_description:l10n_ec_payroll.field_l10n_ec_payroll_annual_decimo_wizard__write_uid
+#: model:ir.model.fields,field_description:l10n_ec_payroll.field_l10n_ec_payroll_dependent_multiplier__write_uid
+#: model:ir.model.fields,field_description:l10n_ec_payroll.field_l10n_ec_payroll_iess_export_wizard__write_uid
+#: model:ir.model.fields,field_description:l10n_ec_payroll.field_l10n_ec_payroll_parameter__write_uid
+#: model:ir.model.fields,field_description:l10n_ec_payroll.field_l10n_ec_payroll_parameter_copy__write_uid
+#: model:ir.model.fields,field_description:l10n_ec_payroll.field_l10n_ec_payroll_personal_expense__write_uid
+#: model:ir.model.fields,field_description:l10n_ec_payroll.field_l10n_ec_payroll_profit_sharing__write_uid
+#: model:ir.model.fields,field_description:l10n_ec_payroll.field_l10n_ec_payroll_profit_sharing_line__write_uid
+#: model:ir.model.fields,field_description:l10n_ec_payroll.field_l10n_ec_payroll_sri_annual_line__write_uid
+#: model:ir.model.fields,field_description:l10n_ec_payroll.field_l10n_ec_payroll_sri_annual_wizard__write_uid
+#: model:ir.model.fields,field_description:l10n_ec_payroll.field_l10n_ec_payroll_tax_bracket__write_uid
+msgid "Last Updated by"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:ir.model.fields,field_description:l10n_ec_payroll.field_l10n_ec_payroll_annual_decimo_wizard__write_date
+#: model:ir.model.fields,field_description:l10n_ec_payroll.field_l10n_ec_payroll_dependent_multiplier__write_date
+#: model:ir.model.fields,field_description:l10n_ec_payroll.field_l10n_ec_payroll_iess_export_wizard__write_date
+#: model:ir.model.fields,field_description:l10n_ec_payroll.field_l10n_ec_payroll_parameter__write_date
+#: model:ir.model.fields,field_description:l10n_ec_payroll.field_l10n_ec_payroll_parameter_copy__write_date
+#: model:ir.model.fields,field_description:l10n_ec_payroll.field_l10n_ec_payroll_personal_expense__write_date
+#: model:ir.model.fields,field_description:l10n_ec_payroll.field_l10n_ec_payroll_profit_sharing__write_date
+#: model:ir.model.fields,field_description:l10n_ec_payroll.field_l10n_ec_payroll_profit_sharing_line__write_date
+#: model:ir.model.fields,field_description:l10n_ec_payroll.field_l10n_ec_payroll_sri_annual_line__write_date
+#: model:ir.model.fields,field_description:l10n_ec_payroll.field_l10n_ec_payroll_sri_annual_wizard__write_date
+#: model:ir.model.fields,field_description:l10n_ec_payroll.field_l10n_ec_payroll_tax_bracket__write_date
+msgid "Last Updated on"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:ir.model.fields,help:l10n_ec_payroll.field_hr_employee__l10n_ec_exit_date
+#: model:ir.model.fields,help:l10n_ec_payroll.field_hr_version__l10n_ec_exit_date
+msgid "Last day of employment for settlement and IESS SAL files."
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:ir.model.fields,help:l10n_ec_payroll.field_l10n_ec_payroll_tax_bracket__upper
+msgid "Leave empty on the last bracket (no upper limit)."
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:ir.actions.act_window,name:l10n_ec_payroll.l10n_ec_payroll_parameter_action
+msgid "Legal parameters"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:ir.model.fields,help:l10n_ec_payroll.field_l10n_ec_payroll_parameter__source_url_decimo
+msgid "Legal reference (e.g. Código del Trabajo arts. 111 and 113)."
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:ir.model.fields,field_description:l10n_ec_payroll.field_l10n_ec_payroll_profit_sharing__liquid_profit
+msgid "Liquid profit (USD)"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#. odoo-python
+#: code:addons/l10n_ec_payroll/models/profit_sharing.py:0
+msgid "Liquid profit must not be negative."
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:ir.model.fields,field_description:l10n_ec_payroll.field_l10n_ec_payroll_tax_bracket__lower
+msgid "Lower bound (USD/year)"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:ir.model.fields,field_description:l10n_ec_payroll.field_l10n_ec_payroll_tax_bracket__rate
+msgid "Marginal rate"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:ir.model.fields,field_description:l10n_ec_payroll.field_l10n_ec_payroll_parameter__personal_expense_max_0_dependents
+msgid "Max personal expenses (0 dependents, USD/year)"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:ir.model.fields.selection,name:l10n_ec_payroll.selection__res_company__l10n_ec_iess_social_insurance_code__m
+msgid "Mixed insurance"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:ir.model.fields,help:l10n_ec_payroll.field_l10n_ec_payroll_parameter__personal_expense_catastrophic_multiplier
+msgid ""
+"Multiplier for canasta básica when catastrophic/rare/orphan disease applies."
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:ir.model.fields.selection,name:l10n_ec_payroll.selection__hr_version__l10n_ec_iess_exit_cause__b
+#: model:ir.model.fields.selection,name:l10n_ec_payroll.selection__hr_version__l10n_ec_settlement_exit_cause__mutual_agreement
+msgid "Mutual agreement"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#. odoo-python
+#: code:addons/l10n_ec_payroll/models/hr_payslip.py:0
+msgid "Net amount to receive"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:hr.salary.rule,name:l10n_ec_payroll.l10n_ec_salary_rule_d13_annual_net
+#: model:hr.salary.rule,name:l10n_ec_payroll.l10n_ec_salary_rule_d14_annual_net
+#: model:hr.salary.rule,name:l10n_ec_payroll.l10n_ec_salary_rule_net
+#: model:hr.salary.rule,name:l10n_ec_payroll.l10n_ec_salary_rule_profit_net
+#: model:hr.salary.rule,name:l10n_ec_payroll.l10n_ec_salary_rule_settlement_net
+msgid "Net pay"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:ir.model.fields.selection,name:l10n_ec_payroll.selection__l10n_ec_payroll_iess_export_wizard__file_type__msu
+msgid "New salary (MSU)"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#. odoo-python
+#: code:addons/l10n_ec_payroll/models/payroll_parameter.py:0
+msgid ""
+"No Ecuador payroll parameters are configured for year %(year)s and company "
+"%(company)s."
+msgstr ""
+
+#. module: l10n_ec_payroll
+#. odoo-python
+#: code:addons/l10n_ec_payroll/models/sri_annual_wizard.py:0
+msgid "No done payslips for this company and year."
+msgstr ""
+
+#. module: l10n_ec_payroll
+#. odoo-python
+#: code:addons/l10n_ec_payroll/models/annual_decimo_wizard.py:0
+msgid "No eligible employees found for %(kind)s in %(year)s."
+msgstr ""
+
+#. module: l10n_ec_payroll
+#. odoo-python
+#: code:addons/l10n_ec_payroll/models/iess_export_wizard.py:0
+msgid "No rows to export for this period and file type."
+msgstr ""
+
+#. module: l10n_ec_payroll
+#. odoo-python
+#: code:addons/l10n_ec_payroll/models/profit_sharing.py:0
+msgid "No workers with days in fiscal year %(year)s."
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:hr.salary.rule,name:l10n_ec_payroll.l10n_ec_salary_rule_non_tax
+msgid "Non-taxable income"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:ir.model.fields,help:l10n_ec_payroll.field_l10n_ec_payroll_dependent_multiplier__dependents
+msgid "Number of family dependents; use 5 for five or more."
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:ir.model.fields,help:l10n_ec_payroll.field_res_company__l10n_ec_iess_employer_type_code
+msgid "One-digit código de tipo de empleador (IESS batch annex)."
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:ir.model.constraint,message:l10n_ec_payroll.constraint_l10n_ec_payroll_personal_expense_employee_year_unique
+msgid "Only one personal expense projection per employee and year."
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:ir.model.constraint,message:l10n_ec_payroll.constraint_l10n_ec_payroll_profit_sharing_year_company_unique
+msgid "Only one profit sharing record per company and fiscal year."
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:ir.model.fields.selection,name:l10n_ec_payroll.selection__hr_version__l10n_ec_settlement_exit_cause__other
+msgid "Other"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:ir.model.fields,field_description:l10n_ec_payroll.field_l10n_ec_payroll_sri_annual_line__other_employer_iess
+msgid "Other Employer Iess"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:ir.model.fields,field_description:l10n_ec_payroll.field_l10n_ec_payroll_sri_annual_line__other_employer_taxable
+msgid "Other Employer Taxable"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:ir.model.fields,field_description:l10n_ec_payroll.field_l10n_ec_payroll_sri_annual_line__other_employer_withheld
+msgid "Other Employer Withheld"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:ir.model.fields,field_description:l10n_ec_payroll.field_l10n_ec_payroll_sri_annual_line__other_exempt
+msgid "Other Exempt"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:ir.model.fields,field_description:l10n_ec_payroll.field_l10n_ec_payroll_sri_annual_line__other_taxable
+msgid "Other Taxable"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:hr.salary.rule,name:l10n_ec_payroll.l10n_ec_salary_rule_other_ded
+msgid "Other deductions"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#. odoo-python
+#: code:addons/l10n_ec_payroll/models/sri_annual_wizard.py:0
+msgid "Other employment income not taxed"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:hr.salary.rule,name:l10n_ec_payroll.l10n_ec_salary_rule_other_tax
+msgid "Other taxable income"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#. odoo-python
+#: code:addons/l10n_ec_payroll/models/sri_annual_wizard.py:0
+msgid "Other taxed income outside social security"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:hr.salary.rule,name:l10n_ec_payroll.l10n_ec_salary_rule_ot100
+msgid "Overtime 100%"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:hr.salary.rule,name:l10n_ec_payroll.l10n_ec_salary_rule_ot50
+msgid "Overtime 50%"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:ir.model.fields.selection,name:l10n_ec_payroll.selection__res_company__l10n_ec_iess_payment_origin__p
+msgid "Own funds"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:ir.model.fields,field_description:l10n_ec_payroll.field_l10n_ec_payroll_dependent_multiplier__parameter_id
+#: model:ir.model.fields,field_description:l10n_ec_payroll.field_l10n_ec_payroll_tax_bracket__parameter_id
+msgid "Parameter"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:ir.model.fields,field_description:l10n_ec_payroll.field_hr_employee__l10n_ec_fourteenth_monthly
+#: model:ir.model.fields,field_description:l10n_ec_payroll.field_hr_version__l10n_ec_fourteenth_monthly
+msgid "Pay décimo cuarto monthly"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:ir.model.fields,field_description:l10n_ec_payroll.field_hr_employee__l10n_ec_thirteenth_monthly
+#: model:ir.model.fields,field_description:l10n_ec_payroll.field_hr_version__l10n_ec_thirteenth_monthly
+msgid "Pay décimo tercero monthly"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:ir.model.fields,field_description:l10n_ec_payroll.field_hr_employee__l10n_ec_reserve_fund_monthly
+#: model:ir.model.fields,field_description:l10n_ec_payroll.field_hr_version__l10n_ec_reserve_fund_monthly
+msgid "Pay reserve fund monthly"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:ir.model.fields,field_description:l10n_ec_payroll.field_l10n_ec_payroll_profit_sharing__payment_deadline
+msgid "Payment deadline"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model_terms:ir.ui.view,arch_db:l10n_ec_payroll.hr_contract_view_form_ecuador
+msgid "Payment options"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:ir.model.fields,field_description:l10n_ec_payroll.field_l10n_ec_payroll_annual_decimo_wizard__payment_year
+msgid "Payment year"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:ir.model.fields,help:l10n_ec_payroll.field_l10n_ec_payroll_parameter__profit_sharing_payment_month
+msgid "Payment year is fiscal_year + 1 (commonly April; art. 105 CT)."
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:account.journal,name:l10n_ec_payroll.l10n_ec_payroll_journal_nomina
+msgid "Payroll"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model_terms:ir.ui.view,arch_db:l10n_ec_payroll.hr_salary_rule_view_form_l10n_ec
+msgid "Payroll accounts"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:ir.model.fields,field_description:l10n_ec_payroll.field_hr_payslip_line__l10n_ec_credit_account_id
+#: model:ir.model.fields,field_description:l10n_ec_payroll.field_hr_salary_rule__l10n_ec_credit_account_id
+msgid "Payroll credit account"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:ir.model.fields,field_description:l10n_ec_payroll.field_hr_payslip_line__l10n_ec_debit_account_id
+#: model:ir.model.fields,field_description:l10n_ec_payroll.field_hr_salary_rule__l10n_ec_debit_account_id
+msgid "Payroll debit account"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#. odoo-python
+#: code:addons/l10n_ec_payroll/models/hr_payslip.py:0
+msgid ""
+"Payroll entry for %(payslip)s is out of balance by %(amount).2f; set a "
+"payroll rounding account on the company."
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:ir.model.fields,field_description:l10n_ec_payroll.field_hr_payslip__journal_id
+#: model:ir.model.fields,field_description:l10n_ec_payroll.field_res_company__l10n_ec_payroll_journal_id
+#: model:ir.model.fields,field_description:l10n_ec_payroll.field_res_config_settings__l10n_ec_payroll_journal_id
+msgid "Payroll journal"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:ir.model.fields,field_description:l10n_ec_payroll.field_hr_payslip__l10n_ec_move_id
+msgid "Payroll journal entry"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#. odoo-python
+#: code:addons/l10n_ec_payroll/models/payroll_parameter_copy.py:0
+msgid "Payroll parameters for %(year)s and %(company)s already exist."
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:ir.model.constraint,message:l10n_ec_payroll.constraint_l10n_ec_payroll_parameter_year_company_unique
+msgid "Payroll parameters must be unique per year and company."
+msgstr ""
+
+#. module: l10n_ec_payroll
+#. odoo-python
+#: code:addons/l10n_ec_payroll/models/hr_payslip.py:0
+msgid "Payroll rounding"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:ir.model.fields,field_description:l10n_ec_payroll.field_res_company__l10n_ec_payroll_rounding_account_id
+#: model:ir.model.fields,field_description:l10n_ec_payroll.field_res_config_settings__l10n_ec_payroll_rounding_account_id
+msgid "Payroll rounding account"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#. odoo-python
+#: code:addons/l10n_ec_payroll/models/hr_payslip.py:0
+msgid "Payroll slip"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:ir.actions.report,name:l10n_ec_payroll.action_report_payslip_rol
+msgid "Payroll slip (rol de pagos)"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:ir.model,name:l10n_ec_payroll.model_hr_payslip
+#: model:ir.model.fields,field_description:l10n_ec_payroll.field_l10n_ec_payroll_annual_decimo_wizard__payslip_ids
+#: model:ir.model.fields,field_description:l10n_ec_payroll.field_l10n_ec_payroll_profit_sharing_line__payslip_id
+msgid "Payslip"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:hr.salary.rule,name:l10n_ec_payroll.l10n_ec_salary_rule_settlement_pending
+msgid "Pending salary"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:ir.model.fields,field_description:l10n_ec_payroll.field_l10n_ec_payroll_iess_export_wizard__period_month
+msgid "Period month"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#. odoo-python
+#: code:addons/l10n_ec_payroll/models/hr_payslip.py:0
+msgid "Period:"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:ir.model.fields.selection,name:l10n_ec_payroll.selection__hr_version__l10n_ec_iess_exit_cause__i
+msgid "Permanent disability"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:ir.model.fields,field_description:l10n_ec_payroll.field_l10n_ec_payroll_sri_annual_line__personal_expense_rebate
+msgid "Personal Expense Rebate"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:ir.model.fields,field_description:l10n_ec_payroll.field_l10n_ec_payroll_sri_annual_line__personal_iess
+msgid "Personal IESS"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:ir.model,name:l10n_ec_payroll.model_l10n_ec_payroll_dependent_multiplier
+msgid "Personal expense limit multiplier by number of dependents"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model_terms:ir.ui.view,arch_db:l10n_ec_payroll.l10n_ec_payroll_parameter_view_form
+msgid "Personal expense limits"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:ir.model.fields,field_description:l10n_ec_payroll.field_l10n_ec_payroll_parameter__source_url_personal_expense
+msgid "Personal expense limits source URL"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:ir.actions.act_window,name:l10n_ec_payroll.l10n_ec_payroll_personal_expense_action
+#: model:ir.ui.menu,name:l10n_ec_payroll.l10n_ec_payroll_personal_expense_menu
+msgid "Personal expense projections"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#. odoo-python
+#: code:addons/l10n_ec_payroll/models/sri_annual_wizard.py:0
+msgid "Personal expense rebate"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:ir.model.fields,field_description:l10n_ec_payroll.field_l10n_ec_payroll_parameter__personal_expense_rebate_rate
+msgid "Personal expense rebate rate"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#. odoo-python
+#: code:addons/l10n_ec_payroll/models/sri_annual_wizard.py:0
+msgid "Personal expenses, clothing"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#. odoo-python
+#: code:addons/l10n_ec_payroll/models/sri_annual_wizard.py:0
+msgid "Personal expenses, education, art and culture"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#. odoo-python
+#: code:addons/l10n_ec_payroll/models/sri_annual_wizard.py:0
+msgid "Personal expenses, food"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#. odoo-python
+#: code:addons/l10n_ec_payroll/models/sri_annual_wizard.py:0
+msgid "Personal expenses, health"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#. odoo-python
+#: code:addons/l10n_ec_payroll/models/sri_annual_wizard.py:0
+msgid "Personal expenses, housing"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#. odoo-python
+#: code:addons/l10n_ec_payroll/models/sri_annual_wizard.py:0
+msgid "Personal expenses, tourism"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#. odoo-python
+#: code:addons/l10n_ec_payroll/models/sri_annual_wizard.py:0
+msgid "Personal social security with other employers"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#. odoo-python
+#: code:addons/l10n_ec_payroll/models/sri_annual_wizard.py:0
+msgid "Personal social security with this employer"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:ir.model.fields.selection,name:l10n_ec_payroll.selection__hr_version__l10n_ec_iess_exit_cause__d
+msgid "Position removal"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:ir.model.fields.selection,name:l10n_ec_payroll.selection__hr_version__l10n_ec_iess_exit_cause__s
+msgid "Position suppression"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model_terms:ir.ui.view,arch_db:l10n_ec_payroll.l10n_ec_sri_annual_wizard_view_form
+msgid "Print Form 107"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:ir.model.fields,field_description:l10n_ec_payroll.field_l10n_ec_payroll_profit_sharing_line__profit_sharing_id
+#: model:ir.model.fields,field_description:l10n_ec_payroll.field_l10n_ec_payroll_sri_annual_line__profit_sharing
+msgid "Profit Sharing"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:ir.model.fields,field_description:l10n_ec_payroll.field_l10n_ec_payroll_parameter__profit_sharing_payment_day
+msgid "Profit Sharing Payment Day"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:ir.model.fields,field_description:l10n_ec_payroll.field_l10n_ec_payroll_parameter__profit_sharing_payment_month
+msgid "Profit Sharing Payment Month"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#. odoo-python
+#: code:addons/l10n_ec_payroll/models/sri_annual_wizard.py:0
+#: model:ir.actions.act_window,name:l10n_ec_payroll.l10n_ec_profit_sharing_action
+#: model:ir.ui.menu,name:l10n_ec_payroll.l10n_ec_profit_sharing_menu
+#: model_terms:ir.ui.view,arch_db:l10n_ec_payroll.l10n_ec_profit_sharing_view_form
+msgid "Profit sharing"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:hr.salary.rule,name:l10n_ec_payroll.l10n_ec_salary_rule_profit_10
+msgid "Profit sharing (10% pool)"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:hr.salary.rule,name:l10n_ec_payroll.l10n_ec_salary_rule_profit_5
+msgid "Profit sharing (5% pool)"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model_terms:ir.ui.view,arch_db:l10n_ec_payroll.l10n_ec_payroll_parameter_view_form
+msgid "Profit sharing (utilidades)"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:ir.model.fields,field_description:l10n_ec_payroll.field_l10n_ec_payroll_parameter__profit_sharing_cap_sbu_multiplier
+msgid "Profit sharing cap (× SBU)"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:ir.model.fields,field_description:l10n_ec_payroll.field_hr_payslip__l10n_ec_profit_sharing_line_id
+msgid "Profit sharing line"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:ir.model,name:l10n_ec_payroll.model_l10n_ec_payroll_profit_sharing_line
+msgid "Profit sharing line per worker"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#. odoo-python
+#: code:addons/l10n_ec_payroll/models/profit_sharing.py:0
+msgid "Profit sharing salary structure is not installed."
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:ir.model.fields,field_description:l10n_ec_payroll.field_l10n_ec_payroll_parameter__source_url_profit_sharing
+msgid "Profit sharing source URL"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:ir.model.fields,field_description:l10n_ec_payroll.field_l10n_ec_payroll_profit_sharing__pool_total
+msgid "Profit-sharing pool"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#. odoo-python
+#: code:addons/l10n_ec_payroll/models/personal_expense.py:0
+msgid "Projected amount must not be negative."
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:ir.model.fields,field_description:l10n_ec_payroll.field_l10n_ec_payroll_personal_expense__projected_amount
+msgid "Projected annual expenses (USD)"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:ir.model,name:l10n_ec_payroll.model_l10n_ec_payroll_personal_expense
+msgid "Projected personal expenses (Formulario de gastos personales)"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:hr.salary.rule,name:l10n_ec_payroll.l10n_ec_salary_rule_settlement_d14
+msgid "Proportional fourteenth salary"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:hr.salary.rule,name:l10n_ec_payroll.l10n_ec_salary_rule_settlement_rf
+msgid "Proportional reserve fund"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:hr.salary.rule,name:l10n_ec_payroll.l10n_ec_salary_rule_settlement_d13
+msgid "Proportional thirteenth salary"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:ir.model.fields,field_description:l10n_ec_payroll.field_l10n_ec_payroll_parameter__basic_basket_provisional
+msgid "Provisional basic family basket"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:ir.model.fields,field_description:l10n_ec_payroll.field_l10n_ec_payroll_parameter__income_tax_provisional
+msgid "Provisional income-tax table"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:ir.model.fields,help:l10n_ec_payroll.field_l10n_ec_payroll_personal_expense__food
+msgid "RDEP deducAliement / Form 107 box 367."
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:ir.model.fields,help:l10n_ec_payroll.field_l10n_ec_payroll_personal_expense__education_art_culture
+msgid "RDEP deducEducartcult / Form 107 box 365."
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:ir.model.fields,help:l10n_ec_payroll.field_l10n_ec_payroll_personal_expense__health
+msgid "RDEP deducSalud / Form 107 box 363."
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:ir.model.fields,help:l10n_ec_payroll.field_l10n_ec_payroll_personal_expense__clothing
+msgid "RDEP deducVestim / Form 107 box 369."
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:ir.model.fields,help:l10n_ec_payroll.field_l10n_ec_payroll_personal_expense__housing
+msgid "RDEP deducVivienda / Form 107 box 361."
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:ir.model.fields,help:l10n_ec_payroll.field_l10n_ec_payroll_personal_expense__tourism
+msgid "RDEP deduccionTurismo / Form 107 box 362."
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:ir.model.fields,field_description:l10n_ec_payroll.field_l10n_ec_payroll_sri_annual_wizard__rdep_file
+msgid "RDEP file"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:ir.model.fields,field_description:l10n_ec_payroll.field_l10n_ec_payroll_sri_annual_wizard__rdep_filename
+msgid "Rdep Filename"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#. odoo-python
+#: code:addons/l10n_ec_payroll/models/hr_payslip.py:0
+msgid "Received in agreement"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:ir.model.fields,field_description:l10n_ec_payroll.field_l10n_ec_payroll_parameter__profit_sharing_redistribute_five_when_no_loads
+msgid "Redistribute 5% by days when no cargas"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:ir.model.fields,help:l10n_ec_payroll.field_hr_employee__l10n_ec_region
+#: model:ir.model.fields,help:l10n_ec_payroll.field_hr_version__l10n_ec_region
+msgid "Region for the décimo cuarto payment period."
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:ir.model.fields,help:l10n_ec_payroll.field_hr_employee__l10n_ec_iess_death_date
+#: model:ir.model.fields,help:l10n_ec_payroll.field_hr_version__l10n_ec_iess_death_date
+msgid "Required on SAL files when exit cause is death (F)."
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:ir.model.fields,field_description:l10n_ec_payroll.field_l10n_ec_payroll_sri_annual_line__reserve_fund
+msgid "Reserve Fund"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#. odoo-python
+#: code:addons/l10n_ec_payroll/models/sri_annual_wizard.py:0
+#: model:hr.salary.rule,name:l10n_ec_payroll.l10n_ec_salary_rule_rf
+msgid "Reserve fund"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:hr.salary.rule,name:l10n_ec_payroll.l10n_ec_salary_rule_rf_emp
+msgid "Reserve fund (IESS deposit)"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:ir.model.fields,field_description:l10n_ec_payroll.field_hr_employee__l10n_ec_reserve_fund_applies
+#: model:ir.model.fields,field_description:l10n_ec_payroll.field_hr_version__l10n_ec_reserve_fund_applies
+msgid "Reserve fund applies today"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:ir.model.fields,field_description:l10n_ec_payroll.field_l10n_ec_payroll_parameter__reserve_fund_rate
+msgid "Reserve fund rate"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:ir.model.fields,field_description:l10n_ec_payroll.field_l10n_ec_payroll_parameter__source_url_reserve_fund
+msgid "Reserve fund source URL"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model_terms:ir.ui.view,arch_db:l10n_ec_payroll.l10n_ec_profit_sharing_view_form
+msgid "Reset to draft"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:ir.model.fields,field_description:l10n_ec_payroll.field_l10n_ec_payroll_parameter__sbu
+msgid "SBU (USD/month)"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#. odoo-python
+#: code:addons/l10n_ec_payroll/models/payroll_parameter.py:0
+msgid ""
+"SBU USD 500 comes from Decreto Ejecutivo 538 (2026-11-23), read in the press"
+" and a law-firm note; the official text and the Ministry of Labour agreement"
+" it orders were not yet published on 2026-11-26."
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:ir.model.fields,field_description:l10n_ec_payroll.field_l10n_ec_payroll_parameter__source_url_sbu
+msgid "SBU source URL"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:hr.salary.rule,name:l10n_ec_payroll.l10n_ec_salary_rule_secap
+msgid "SECAP"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:ir.model.fields,field_description:l10n_ec_payroll.field_l10n_ec_payroll_parameter__secap_rate
+msgid "SECAP rate"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:ir.model,name:l10n_ec_payroll.model_l10n_ec_payroll_sri_annual_line
+msgid "SRI annual report line"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:ir.actions.act_window,name:l10n_ec_payroll.l10n_ec_sri_annual_wizard_action
+#: model:ir.model,name:l10n_ec_payroll.model_l10n_ec_payroll_sri_annual_wizard
+#: model:ir.ui.menu,name:l10n_ec_payroll.l10n_ec_sri_annual_wizard_menu
+#: model_terms:ir.ui.view,arch_db:l10n_ec_payroll.l10n_ec_sri_annual_wizard_view_form
+msgid "SRI annual reports"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:ir.model.fields,help:l10n_ec_payroll.field_l10n_ec_payroll_parameter__sbu
+msgid "Salario Básico Unificado for the year."
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:ir.model,name:l10n_ec_payroll.model_hr_salary_rule
+msgid "Salary Rule"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:ir.model.fields.selection,name:l10n_ec_payroll.selection__l10n_ec_payroll_iess_export_wizard__file_type__ins
+msgid "Salary variation / extras (INS)"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#. odoo-python
+#: code:addons/l10n_ec_payroll/models/iess_export_wizard.py:0
+msgid "Select a period month."
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:ir.model.fields,field_description:l10n_ec_payroll.field_l10n_ec_payroll_sri_annual_line__senior_exemption
+msgid "Senior Exemption"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#. odoo-python
+#: code:addons/l10n_ec_payroll/models/sri_annual_wizard.py:0
+msgid "Senior exemption"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#. odoo-python
+#: code:addons/l10n_ec_payroll/models/hr_version.py:0
+msgid "Set the exit date before creating a settlement payslip."
+msgstr ""
+
+#. module: l10n_ec_payroll
+#. odoo-python
+#: code:addons/l10n_ec_payroll/models/hr_version.py:0
+msgid "Set the settlement exit cause before creating a settlement payslip."
+msgstr ""
+
+#. module: l10n_ec_payroll
+#. odoo-python
+#: code:addons/l10n_ec_payroll/models/hr_version.py:0
+msgid "Settlement %(employee)s"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model_terms:ir.ui.view,arch_db:l10n_ec_payroll.l10n_ec_payroll_parameter_view_form
+msgid "Settlement (liquidación)"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:ir.model.fields,field_description:l10n_ec_payroll.field_hr_employee__l10n_ec_settlement_exit_cause
+#: model:ir.model.fields,field_description:l10n_ec_payroll.field_hr_version__l10n_ec_settlement_exit_cause
+msgid "Settlement exit cause"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#. odoo-python
+#: code:addons/l10n_ec_payroll/models/hr_version.py:0
+msgid "Settlement salary structure is not installed."
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:ir.model.fields,field_description:l10n_ec_payroll.field_l10n_ec_payroll_parameter__source_url_settlement
+msgid "Settlement source URL"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:ir.model.fields.selection,name:l10n_ec_payroll.selection__hr_version__l10n_ec_region__sierra_amazonia
+msgid "Sierra and Amazonía"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:ir.model.fields,field_description:l10n_ec_payroll.field_l10n_ec_payroll_parameter_copy__source_id
+msgid "Source"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:ir.model.fields.selection,name:l10n_ec_payroll.selection__res_company__l10n_ec_iess_payment_origin__e
+msgid "State budget"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:ir.model.fields,field_description:l10n_ec_payroll.field_l10n_ec_payroll_profit_sharing__state
+msgid "Status"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:ir.model.fields,field_description:l10n_ec_payroll.field_l10n_ec_payroll_sri_annual_line__tax_after_rebate
+msgid "Tax After Rebate"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:ir.model.fields,field_description:l10n_ec_payroll.field_l10n_ec_payroll_sri_annual_line__tax_assumed_income
+msgid "Tax Assumed Income"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:ir.model.fields,field_description:l10n_ec_payroll.field_l10n_ec_payroll_sri_annual_line__tax_assumed_withheld
+msgid "Tax Assumed Withheld"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#. odoo-python
+#: code:addons/l10n_ec_payroll/models/hr_payslip.py:0
+msgid "Tax ID:"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#. odoo-python
+#: code:addons/l10n_ec_payroll/models/sri_annual_wizard.py:0
+msgid "Tax assumed by this employer"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#. odoo-python
+#: code:addons/l10n_ec_payroll/models/sri_annual_wizard.py:0
+msgid "Tax withheld and assumed by other employers"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:ir.model.fields,field_description:l10n_ec_payroll.field_l10n_ec_payroll_sri_annual_line__taxable_base
+msgid "Taxable Base"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:ir.model.fields,field_description:l10n_ec_payroll.field_l10n_ec_payroll_sri_annual_line__taxable_with_this_employer
+msgid "Taxable With This Employer"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#. odoo-python
+#: code:addons/l10n_ec_payroll/models/sri_annual_wizard.py:0
+msgid "Taxable base"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:ir.model.fields,help:l10n_ec_payroll.field_l10n_ec_payroll_profit_sharing__liquid_profit
+msgid ""
+"Taxable liquid profit for the fiscal year (from accounting / Form 104)."
+msgstr ""
+
+#. module: l10n_ec_payroll
+#. odoo-python
+#: code:addons/l10n_ec_payroll/models/sri_annual_wizard.py:0
+msgid "Taxed income from other employers"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#. odoo-python
+#: code:addons/l10n_ec_payroll/models/sri_annual_wizard.py:0
+msgid "Taxed income with this employer"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:ir.model.fields,help:l10n_ec_payroll.field_l10n_ec_payroll_parameter__basic_basket_provisional
+msgid "The January basket is a carry-over until INEC publishes it."
+msgstr ""
+
+#. module: l10n_ec_payroll
+#. odoo-python
+#: code:addons/l10n_ec_payroll/models/payroll_parameter.py:0
+msgid ""
+"The basic family basket is January 2026's (USD 821.80), PROVISIONAL: INEC "
+"publishes January 2027's in February 2027 (RALRTI art. 104 allows the last "
+"known value, adjusted later)."
+msgstr ""
+
+#. module: l10n_ec_payroll
+#. odoo-python
+#: code:addons/l10n_ec_payroll/models/payroll_parameter.py:0
+msgid ""
+"The income-tax table is the 2026 table (NAC-DGERCGC25-00000043), "
+"PROVISIONAL: the SRI had not published the 2027 table on 2026-11-26 (it "
+"published 2026's on 2025-12-29)."
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:ir.model.fields,help:l10n_ec_payroll.field_l10n_ec_payroll_parameter__income_tax_provisional
+msgid ""
+"The table is a carry-over from the previous year until the SRI publishes it."
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:ir.model.fields,field_description:l10n_ec_payroll.field_l10n_ec_payroll_parameter__thirteenth_accrual_end_day
+msgid "Thirteenth Accrual End Day"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:ir.model.fields,field_description:l10n_ec_payroll.field_l10n_ec_payroll_parameter__thirteenth_accrual_end_month
+msgid "Thirteenth Accrual End Month"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:ir.model.fields,field_description:l10n_ec_payroll.field_l10n_ec_payroll_parameter__thirteenth_accrual_start_day
+msgid "Thirteenth Accrual Start Day"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:ir.model.fields,field_description:l10n_ec_payroll.field_l10n_ec_payroll_parameter__thirteenth_accrual_start_month
+msgid "Thirteenth Accrual Start Month"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:ir.model.fields,field_description:l10n_ec_payroll.field_l10n_ec_payroll_parameter__thirteenth_payment_day
+msgid "Thirteenth Payment Day"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:ir.model.fields,field_description:l10n_ec_payroll.field_l10n_ec_payroll_parameter__thirteenth_payment_month
+msgid "Thirteenth Payment Month"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#. odoo-python
+#: code:addons/l10n_ec_payroll/models/sri_annual_wizard.py:0
+#: model:hr.salary.rule,name:l10n_ec_payroll.l10n_ec_salary_rule_d13
+#: model:ir.model.fields,field_description:l10n_ec_payroll.field_l10n_ec_payroll_sri_annual_line__thirteenth
+msgid "Thirteenth salary"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:hr.salary.rule,name:l10n_ec_payroll.l10n_ec_salary_rule_d13_annual
+msgid "Thirteenth salary (annual)"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:ir.model.fields.selection,name:l10n_ec_payroll.selection__l10n_ec_payroll_annual_decimo_wizard__decimo_kind__thirteenth
+msgid "Thirteenth salary (décimo tercero)"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:hr.salary.rule,name:l10n_ec_payroll.l10n_ec_salary_rule_d13_prov
+msgid "Thirteenth salary provision"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:ir.model.fields,field_description:l10n_ec_payroll.field_l10n_ec_payroll_parameter__to_verify
+msgid "To verify against official source"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:ir.model.fields,field_description:l10n_ec_payroll.field_l10n_ec_payroll_profit_sharing_line__total_before_cap
+msgid "Total before cap"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#. odoo-python
+#: code:addons/l10n_ec_payroll/models/hr_payslip.py:0
+msgid "Total deductions"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#. odoo-python
+#: code:addons/l10n_ec_payroll/models/hr_payslip.py:0
+msgid "Total earnings"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#. odoo-python
+#: code:addons/l10n_ec_payroll/models/hr_payslip.py:0
+#: model:ir.model.fields,field_description:l10n_ec_payroll.field_l10n_ec_payroll_profit_sharing__total_payable
+msgid "Total to pay"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:ir.model.fields,help:l10n_ec_payroll.field_l10n_ec_payroll_personal_expense__projected_amount
+msgid ""
+"Total used for the monthly income tax withholding. The RDEP and Form 107 "
+"report the category amounts below."
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:ir.model.fields,help:l10n_ec_payroll.field_hr_employee__l10n_ec_vacation_days_taken
+#: model:ir.model.fields,help:l10n_ec_payroll.field_hr_version__l10n_ec_vacation_days_taken
+msgid "Total vacation days already used (for unused vacation compensation)."
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:ir.model.fields,field_description:l10n_ec_payroll.field_l10n_ec_payroll_personal_expense__tourism
+msgid "Tourism"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:ir.model.fields,help:l10n_ec_payroll.field_res_company__l10n_ec_iess_work_relation_code
+msgid "Two-digit relación de trabajo code (IESS batch annex)."
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:ir.model.fields.selection,name:l10n_ec_payroll.selection__hr_version__l10n_ec_iess_exit_cause__r
+msgid "Unilateral dismissal"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:hr.salary.rule,name:l10n_ec_payroll.l10n_ec_salary_rule_settlement_vac
+msgid "Unused vacation compensation"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:ir.model.fields,field_description:l10n_ec_payroll.field_l10n_ec_payroll_tax_bracket__upper
+msgid "Upper bound (USD/year)"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:ir.model.fields,field_description:l10n_ec_payroll.field_l10n_ec_payroll_parameter__settlement_vacation_base_days
+msgid "Vacation base days per year"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:ir.model.fields,field_description:l10n_ec_payroll.field_l10n_ec_payroll_parameter__settlement_vacation_days_per_period
+msgid "Vacation days per pay period"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:ir.model.fields,field_description:l10n_ec_payroll.field_hr_employee__l10n_ec_vacation_days_taken
+#: model:ir.model.fields,field_description:l10n_ec_payroll.field_hr_version__l10n_ec_vacation_days_taken
+msgid "Vacation days taken"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:ir.model.fields,field_description:l10n_ec_payroll.field_l10n_ec_payroll_parameter__settlement_vacation_remuneration_divisor
+msgid "Vacation pay divisor"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:hr.salary.rule,name:l10n_ec_payroll.l10n_ec_salary_rule_vac_prov
+msgid "Vacation provision"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:ir.model.fields.selection,name:l10n_ec_payroll.selection__hr_version__l10n_ec_settlement_exit_cause__visto_bueno
+msgid "Visto bueno"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:ir.model.fields.selection,name:l10n_ec_payroll.selection__hr_version__l10n_ec_iess_exit_cause__a
+msgid "Voluntary abandonment"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:ir.model.fields.selection,name:l10n_ec_payroll.selection__hr_version__l10n_ec_iess_exit_cause__v
+#: model:ir.model.fields.selection,name:l10n_ec_payroll.selection__hr_version__l10n_ec_settlement_exit_cause__voluntary_resignation
+msgid "Voluntary resignation"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:ir.model.fields,field_description:l10n_ec_payroll.field_l10n_ec_payroll_sri_annual_line__suel_sal
+msgid "Wages and salaries"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#. odoo-python
+#: code:addons/l10n_ec_payroll/models/sri_annual_wizard.py:0
+msgid "Wages taxed for social security"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:ir.model.fields,help:l10n_ec_payroll.field_l10n_ec_payroll_parameter__profit_sharing_redistribute_five_when_no_loads
+msgid ""
+"When no worker has accredited family loads, split the 5% pool like the 10% "
+"pool (MDT-2017 art. 7; derogated — to_verify)."
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:ir.model.fields,help:l10n_ec_payroll.field_hr_employee__l10n_ec_reserve_fund_applies
+#: model:ir.model.fields,help:l10n_ec_payroll.field_hr_version__l10n_ec_reserve_fund_applies
+msgid "Whether fondos de reserva apply as of today (13th month of service)."
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:ir.model.fields,help:l10n_ec_payroll.field_l10n_ec_payroll_parameter__to_verify_reason
+msgid "Which values are unconfirmed or provisional, and why."
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:ir.model.fields,field_description:l10n_ec_payroll.field_l10n_ec_payroll_parameter__to_verify_reason
+msgid "Why to verify"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:ir.model.fields,field_description:l10n_ec_payroll.field_l10n_ec_payroll_sri_annual_line__wizard_id
+msgid "Wizard"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:ir.model,name:l10n_ec_payroll.model_l10n_ec_payroll_profit_sharing
+msgid "Worker profit sharing (utilidades)"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:ir.model.fields,field_description:l10n_ec_payroll.field_l10n_ec_payroll_profit_sharing__line_ids
+#: model_terms:ir.ui.view,arch_db:l10n_ec_payroll.l10n_ec_profit_sharing_view_form
+msgid "Workers"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#: model:ir.model.fields,field_description:l10n_ec_payroll.field_l10n_ec_payroll_parameter__year
+#: model:ir.model.fields,field_description:l10n_ec_payroll.field_l10n_ec_payroll_parameter_copy__year
+#: model:ir.model.fields,field_description:l10n_ec_payroll.field_l10n_ec_payroll_personal_expense__year
+#: model:ir.model.fields,field_description:l10n_ec_payroll.field_l10n_ec_payroll_sri_annual_wizard__year
+msgid "Year"
+msgstr ""
+
+#. module: l10n_ec_payroll
+#. odoo-python
+#: code:addons/l10n_ec_payroll/models/sri_annual_wizard.py:0
+msgid "Year must be 2004 or later."
+msgstr ""
+
+#. module: l10n_ec_payroll
+#. odoo-python
+#: code:addons/l10n_ec_payroll/models/payroll_parameter_copy.py:0
+#: code:addons/l10n_ec_payroll/models/personal_expense.py:0
+msgid "Year must be 2020 or later."
+msgstr ""
+
+#. module: l10n_ec_payroll
+#. odoo-python
+#: code:addons/l10n_ec_payroll/models/payroll_parameter_copy.py:0
+msgid "You can only copy parameters between companies you are allowed to use."
+msgstr ""
+
+#. module: l10n_ec_payroll
+#. odoo-python
+#: code:addons/l10n_ec_payroll/models/annual_decimo_wizard.py:0
+msgid "id"
+msgstr ""

@@ -1,0 +1,182 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<odoo noupdate="1">
+    <record id="l10n_ec_salary_rule_settlement_pending" model="hr.salary.rule">
+        <field name="name">Pending salary</field>
+        <field name="sequence" eval="10" />
+        <field name="code">PENDING_SAL</field>
+        <field name="category_id" ref="l10n_ec_salary_category_alw" />
+        <field name="condition_select">none</field>
+        <field name="amount_select">code</field>
+        <field name="amount_python_compute">
+result = payslip._l10n_ec_monthly_line_amount('PENDING_SAL')
+        </field>
+    </record>
+    <record id="l10n_ec_input_settlement_unpaid" model="hr.rule.input">
+        <field name="code">UNPAID_DAYS</field>
+        <field name="name">Unpaid absence days</field>
+        <field name="input_id" ref="l10n_ec_salary_rule_settlement_pending" />
+    </record>
+    <record id="l10n_ec_input_last_year_rem" model="hr.rule.input">
+        <field name="code">LAST_YEAR_REM</field>
+        <field name="name">Last 12 months remuneration (override)</field>
+        <field name="input_id" ref="l10n_ec_salary_rule_settlement_pending" />
+    </record>
+    <record id="l10n_ec_input_vac_taken" model="hr.rule.input">
+        <field name="code">VAC_TAKEN</field>
+        <field name="name">Vacation days already taken</field>
+        <field name="input_id" ref="l10n_ec_salary_rule_settlement_pending" />
+    </record>
+    <record id="l10n_ec_input_set_inc_tax" model="hr.rule.input">
+        <field name="code">SET_INC_TAX</field>
+        <field name="name">Income tax on settlement</field>
+        <field name="input_id" ref="l10n_ec_salary_rule_settlement_pending" />
+    </record>
+    <record id="l10n_ec_input_advances" model="hr.rule.input">
+        <field name="code">ADVANCES</field>
+        <field name="name">Advances and loans</field>
+        <field name="input_id" ref="l10n_ec_salary_rule_settlement_pending" />
+    </record>
+    <record id="l10n_ec_input_d13_iess_total" model="hr.rule.input">
+        <field name="code">D13_IESS_TOTAL</field>
+        <field name="name">Thirteenth accrual IESS total (override)</field>
+        <field name="input_id" ref="l10n_ec_salary_rule_settlement_pending" />
+    </record>
+    <record id="l10n_ec_input_d14_comm_days" model="hr.rule.input">
+        <field name="code">D14_COMM_DAYS</field>
+        <field name="name">Fourteenth accrual commercial days (override)</field>
+        <field name="input_id" ref="l10n_ec_salary_rule_settlement_pending" />
+    </record>
+
+    <record id="l10n_ec_salary_rule_settlement_d13" model="hr.salary.rule">
+        <field name="name">Proportional thirteenth salary</field>
+        <field name="sequence" eval="20" />
+        <field name="code">D13_PROP</field>
+        <field name="category_id" ref="l10n_ec_salary_category_alw" />
+        <field name="condition_select">none</field>
+        <field name="amount_select">code</field>
+        <field name="amount_python_compute">
+result = payslip._l10n_ec_monthly_line_amount('D13_PROP')
+        </field>
+    </record>
+    <record id="l10n_ec_salary_rule_settlement_d14" model="hr.salary.rule">
+        <field name="name">Proportional fourteenth salary</field>
+        <field name="sequence" eval="30" />
+        <field name="code">D14_PROP</field>
+        <field name="category_id" ref="l10n_ec_salary_category_alw" />
+        <field name="condition_select">none</field>
+        <field name="amount_select">code</field>
+        <field name="amount_python_compute">
+result = payslip._l10n_ec_monthly_line_amount('D14_PROP')
+        </field>
+    </record>
+    <record id="l10n_ec_salary_rule_settlement_rf" model="hr.salary.rule">
+        <field name="name">Proportional reserve fund</field>
+        <field name="sequence" eval="40" />
+        <field name="code">RF_PROP</field>
+        <field name="category_id" ref="l10n_ec_salary_category_alw" />
+        <field name="condition_select">none</field>
+        <field name="amount_select">code</field>
+        <field name="amount_python_compute">
+result = payslip._l10n_ec_monthly_line_amount('RF_PROP')
+        </field>
+    </record>
+    <record id="l10n_ec_salary_rule_settlement_vac" model="hr.salary.rule">
+        <field name="name">Unused vacation compensation</field>
+        <field name="sequence" eval="50" />
+        <field name="code">VAC_COMP</field>
+        <field name="category_id" ref="l10n_ec_salary_category_alw" />
+        <field name="condition_select">none</field>
+        <field name="amount_select">code</field>
+        <field name="amount_python_compute">
+result = payslip._l10n_ec_monthly_line_amount('VAC_COMP')
+        </field>
+    </record>
+    <record id="l10n_ec_salary_rule_settlement_desahucio" model="hr.salary.rule">
+        <field name="name">Desahucio bonus</field>
+        <field name="sequence" eval="60" />
+        <field name="code">DESAHUCIO</field>
+        <field name="category_id" ref="l10n_ec_salary_category_alw" />
+        <field name="condition_select">none</field>
+        <field name="amount_select">code</field>
+        <field name="amount_python_compute">
+result = payslip._l10n_ec_monthly_line_amount('DESAHUCIO')
+        </field>
+    </record>
+    <record id="l10n_ec_salary_rule_settlement_dismissal" model="hr.salary.rule">
+        <field name="name">Dismissal indemnity</field>
+        <field name="sequence" eval="70" />
+        <field name="code">DISMISSAL</field>
+        <field name="category_id" ref="l10n_ec_salary_category_alw" />
+        <field name="condition_select">none</field>
+        <field name="amount_select">code</field>
+        <field name="amount_python_compute">
+result = payslip._l10n_ec_monthly_line_amount('DISMISSAL')
+        </field>
+    </record>
+    <record id="l10n_ec_salary_rule_settlement_iess" model="hr.salary.rule">
+        <field name="name">IESS personal contribution</field>
+        <field name="sequence" eval="80" />
+        <field name="code">IESS_PER</field>
+        <field name="category_id" ref="l10n_ec_salary_category_ded" />
+        <field name="condition_select">none</field>
+        <field name="amount_select">code</field>
+        <field name="amount_python_compute">
+result = payslip._l10n_ec_monthly_line_amount('IESS_PER')
+        </field>
+    </record>
+    <record id="l10n_ec_salary_rule_settlement_inc_tax" model="hr.salary.rule">
+        <field name="name">Income tax withheld</field>
+        <field name="sequence" eval="90" />
+        <field name="code">INC_TAX</field>
+        <field name="category_id" ref="l10n_ec_salary_category_ded" />
+        <field name="condition_select">none</field>
+        <field name="amount_select">code</field>
+        <field name="amount_python_compute">
+result = payslip._l10n_ec_monthly_line_amount('INC_TAX')
+        </field>
+    </record>
+    <record id="l10n_ec_salary_rule_settlement_advances" model="hr.salary.rule">
+        <field name="name">Advances and loans</field>
+        <field name="sequence" eval="100" />
+        <field name="code">ADVANCES</field>
+        <field name="category_id" ref="l10n_ec_salary_category_ded" />
+        <field name="condition_select">none</field>
+        <field name="amount_select">code</field>
+        <field name="amount_python_compute">
+result = payslip._l10n_ec_monthly_line_amount('ADVANCES')
+        </field>
+    </record>
+    <record id="l10n_ec_salary_rule_settlement_net" model="hr.salary.rule">
+        <field name="name">Net pay</field>
+        <field name="sequence" eval="200" />
+        <field name="code">NET</field>
+        <field name="category_id" ref="l10n_ec_salary_category_net" />
+        <field name="condition_select">none</field>
+        <field name="amount_select">code</field>
+        <field name="amount_python_compute">
+result = payslip._l10n_ec_monthly_line_amount('NET')
+        </field>
+    </record>
+
+    <record id="l10n_ec_payroll_structure_settlement" model="hr.payroll.structure">
+        <field name="code">EC_SETTLEMENT</field>
+        <field name="name">Ecuador - settlement (liquidación)</field>
+        <field name="company_id" ref="base.main_company" />
+        <field
+            name="rule_ids"
+            eval="[(6, 0, [
+                ref('l10n_ec_salary_rule_settlement_pending'),
+                ref('l10n_ec_salary_rule_settlement_d13'),
+                ref('l10n_ec_salary_rule_settlement_d14'),
+                ref('l10n_ec_salary_rule_settlement_rf'),
+                ref('l10n_ec_salary_rule_settlement_vac'),
+                ref('l10n_ec_salary_rule_settlement_desahucio'),
+                ref('l10n_ec_salary_rule_settlement_dismissal'),
+                ref('l10n_ec_salary_rule_settlement_iess'),
+                ref('l10n_ec_salary_rule_settlement_inc_tax'),
+                ref('l10n_ec_salary_rule_settlement_advances'),
+                ref('l10n_ec_salary_rule_settlement_net'),
+            ])]"
+        />
+    </record>
+</odoo>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<odoo>
+    <record id="action_report_payslip_rol" model="ir.actions.report">
+        <field name="name">Payroll slip (rol de pagos)</field>
+        <field name="model">hr.payslip</field>
+        <field name="report_type">qweb-pdf</field>
+        <field name="report_name">l10n_ec_payroll.report_payslip_rol</field>
+        <field name="report_file">l10n_ec_payroll.report_payslip_rol</field>
+        <field
+            name="print_report_name"
+        >'Rol-%s' % (object.number or object.name)</field>
+        <field name="binding_model_id" ref="payroll.model_hr_payslip" />
+        <field name="binding_type">report</field>
+        <field name="paperformat_id" ref="base.paperformat_euro" />
+    </record>
+</odoo>

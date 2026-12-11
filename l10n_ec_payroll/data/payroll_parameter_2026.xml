@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<odoo noupdate="1">
+    <!--
+      Values cite official sources in source_url_* fields. to_verify remains True
+      until manually checked each fiscal year.
+    -->
+    <record id="payroll_parameter_2026" model="l10n_ec.payroll.parameter">
+        <field name="year">2026</field>
+        <field name="company_id" ref="base.main_company" />
+        <field name="to_verify" eval="True" />
+        <field name="sbu">482.0</field>
+        <field name="iess_personal_rate">0.0945</field>
+        <field name="iess_employer_rate">0.1115</field>
+        <field name="iece_rate">0.005</field>
+        <field name="secap_rate">0.005</field>
+        <field name="reserve_fund_rate">0.0833</field>
+        <field name="personal_expense_rebate_rate">0.18</field>
+        <field name="personal_expense_basic_basket">821.80</field>
+        <field name="personal_expense_max_0_dependents">5752.60</field>
+        <field name="personal_expense_catastrophic_multiplier">100.0</field>
+        <field
+            name="dependent_multiplier_ids"
+            eval="[
+            (0, 0, {'dependents': 0, 'multiplier': 7.0}),
+            (0, 0, {'dependents': 1, 'multiplier': 9.0}),
+            (0, 0, {'dependents': 2, 'multiplier': 11.0}),
+            (0, 0, {'dependents': 3, 'multiplier': 14.0}),
+            (0, 0, {'dependents': 4, 'multiplier': 17.0}),
+            (0, 0, {'dependents': 5, 'multiplier': 20.0}),
+        ]"
+        />
+        <field
+            name="source_url_sbu"
+        >https://www.trabajo.gob.ec/wp-content/uploads/downloads/2026/01/ACUERDO-MINISTERIAL-MDT-2025-195.pdf</field>
+        <field
+            name="source_url_iess"
+        >https://www.iess.gob.ec/documents/10162/33703/C.D.+501</field>
+        <field
+            name="source_url_income_tax"
+        >https://www.sri.gob.ec/o/sri-portlet-biblioteca-alfresco-internet/descargar?id=bb7aac3c-251d-4243-9477-10a3ba8e7355&amp;nombre=NAC-DGERCGC25-00000043.pdf</field>
+        <field
+            name="source_url_personal_expense"
+        >https://www.sri.gob.ec/o/sri-portlet-biblioteca-alfresco-internet/descargar/e6837384-9873-40b6-a927-6518b81635ac/BOLETI%CC%81N%20032%20-%20%20JUNIO%2C%20MES%20PARA%20ACTUALIZAR%20LA%20PROYECCI%CC%93N%20DE%20GASTOS%20PERSONALES%202026.pdf</field>
+        <field
+            name="source_url_reserve_fund"
+        >https://www.gob.ec/regulaciones/reglamento-pago-devolucion-fondos-reserva</field>
+        <field
+            name="source_url_decimo"
+        >https://www.trabajo.gob.ec/wp-content/uploads/downloads/2013/07/CODIGO-DEL-TRABAJO.pdf</field>
+        <field name="thirteenth_payment_day" eval="24" />
+        <field name="profit_sharing_cap_sbu_multiplier" eval="0" />
+        <field name="profit_sharing_payment_month" eval="4" />
+        <field name="profit_sharing_payment_day" eval="15" />
+        <field name="profit_sharing_redistribute_five_when_no_loads" eval="True" />
+        <field
+            name="source_url_profit_sharing"
+        >https://www.gob.ec/sites/default/files/regulations/2020-06/ACUERDO-MINISTERIAL-2020-079-UTILIDADES.pdf</field>
+        <field
+            name="bracket_ids"
+            eval="[
+            (0, 0, {'lower': 0.0, 'upper': 12208.0, 'base_tax': 0.0, 'rate': 0.0}),
+            (0, 0, {'lower': 12208.0, 'upper': 15549.0, 'base_tax': 0.0, 'rate': 0.05}),
+            (0, 0, {'lower': 15549.0, 'upper': 20188.0, 'base_tax': 167.0, 'rate': 0.10}),
+            (0, 0, {'lower': 20188.0, 'upper': 26700.0, 'base_tax': 631.0, 'rate': 0.12}),
+            (0, 0, {'lower': 26700.0, 'upper': 35136.0, 'base_tax': 1412.0, 'rate': 0.15}),
+            (0, 0, {'lower': 35136.0, 'upper': 46575.0, 'base_tax': 2678.0, 'rate': 0.20}),
+            (0, 0, {'lower': 46575.0, 'upper': 62005.0, 'base_tax': 4965.0, 'rate': 0.25}),
+            (0, 0, {'lower': 62005.0, 'upper': 82679.0, 'base_tax': 8823.0, 'rate': 0.30}),
+            (0, 0, {'lower': 82679.0, 'upper': 109956.0, 'base_tax': 15025.0, 'rate': 0.35}),
+            (0, 0, {'lower': 109956.0, 'upper': False, 'base_tax': 24572.0, 'rate': 0.37}),
+        ]"
+        />
+    </record>
+</odoo>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<odoo>
+    <record id="hr_salary_rule_view_form_l10n_ec" model="ir.ui.view">
+        <field name="name">hr.salary.rule.form.l10n_ec_payroll</field>
+        <field name="model">hr.salary.rule</field>
+        <field name="inherit_id" ref="payroll.hr_salary_rule_view_form" />
+        <field name="arch" type="xml">
+            <group name="principal" position="inside">
+                <group string="Payroll accounts" name="l10n_ec_payroll_accounts">
+                    <field name="l10n_ec_debit_account_id" />
+                    <field name="l10n_ec_credit_account_id" />
+                </group>
+            </group>
+        </field>
+    </record>
+</odoo>

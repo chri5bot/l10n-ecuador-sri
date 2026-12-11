@@ -2,8 +2,9 @@
 
 Odoo Community modules for Ecuador: electronic invoices, credit and debit notes,
 withholdings, purchase settlements and dispatch guides for the SRI; supplier vouchers,
-point of sale, bank payment files and Supercias financial statements. The SRI logic
-lives in a pure Python package, `sri_ec`, in `core/`; the addons map Odoo records to it.
+point of sale, bank payment files, Supercias financial statements and payroll. The SRI
+logic lives in a pure Python package, `sri_ec`, in `core/`; the addons map Odoo records
+to it.
 
 This is the **19.0** branch, the maintained one. The `16.0` branch holds the two Odoo 16
 addons without active maintenance; contributions are welcome there too.
@@ -44,7 +45,9 @@ later.
 
 2. Add the repository root to `addons_path` and update the apps list.
 3. Install `l10n_ec_sri`, then the others you need. `l10n_ec_bank` and
-   `l10n_ec_supercias` depend only on `account` and `l10n_ec`.
+   `l10n_ec_supercias` depend only on `account` and `l10n_ec`. `l10n_ec_payroll` also
+   needs [OCA payroll](https://github.com/OCA/payroll) in `addons_path` (see its README
+   for the tested version).
 
 ## Use with the real SRI
 

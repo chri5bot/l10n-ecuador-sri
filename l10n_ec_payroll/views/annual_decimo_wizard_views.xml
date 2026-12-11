@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<odoo>
+    <record id="l10n_ec_annual_decimo_wizard_view_form" model="ir.ui.view">
+        <field name="name">l10n_ec.payroll.annual.decimo.wizard.form</field>
+        <field name="model">l10n_ec.payroll.annual.decimo.wizard</field>
+        <field name="arch" type="xml">
+            <form string="Generate annual décimos">
+                <group>
+                    <field name="company_id" groups="base.group_multi_company" />
+                    <field
+                        name="payment_year"
+                        options="{'format': false, 'enable_formatting': false}"
+                    />
+                    <field name="decimo_kind" />
+                </group>
+                <field name="payslip_ids" invisible="not payslip_ids">
+                    <list>
+                        <field name="employee_id" />
+                        <field name="date_from" />
+                        <field name="date_to" />
+                        <field name="state" />
+                    </list>
+                </field>
+                <footer>
+                    <button
+                        name="action_generate_payslips"
+                        type="object"
+                        string="Generate payslips"
+                        class="btn-primary"
+                    />
+                    <button string="Close" special="cancel" />
+                </footer>
+            </form>
+        </field>
+    </record>
+
+    <record id="l10n_ec_annual_decimo_wizard_action" model="ir.actions.act_window">
+        <field name="name">Generate annual décimos</field>
+        <field name="res_model">l10n_ec.payroll.annual.decimo.wizard</field>
+        <field name="view_mode">form</field>
+        <field name="target">new</field>
+    </record>
+
+    <menuitem
+        id="l10n_ec_annual_decimo_wizard_menu"
+        name="Generate annual décimos"
+        parent="payroll.payroll_menu_root"
+        action="l10n_ec_annual_decimo_wizard_action"
+        sequence="25"
+        groups="payroll.group_payroll_user"
+    />
+</odoo>

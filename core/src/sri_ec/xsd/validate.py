@@ -105,6 +105,11 @@ def validate_ats(xml_bytes: bytes) -> None:
     _validate_file(xml_bytes, "ats.xsd")
 
 
+def validate_rdep(xml_bytes: bytes) -> None:
+    """Raise :class:`XsdValidationError` unless ``xml_bytes`` matches ``rdep.xsd``."""
+    _validate_file(xml_bytes, "rdep.xsd")
+
+
 def _validate_file(xml_bytes: bytes, filename: str) -> None:
     schema = _compile(filename)
     root = _parse(xml_bytes)

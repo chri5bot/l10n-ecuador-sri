@@ -1,0 +1,215 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<odoo>
+    <record id="l10n_ec_payroll_parameter_copy_view_form" model="ir.ui.view">
+        <field name="name">l10n_ec.payroll.parameter.copy.form</field>
+        <field name="model">l10n_ec.payroll.parameter.copy</field>
+        <field name="arch" type="xml">
+            <form string="Copy legal parameters">
+                <p>
+                    Copies every value, income tax bracket and dependents multiplier of the
+                    source record. The copy is marked to verify.
+                </p>
+                <group>
+                    <field name="source_id" readonly="1" />
+                    <field name="company_id" />
+                    <field
+                        name="year"
+                        options="{'format': false, 'enable_formatting': false}"
+                    />
+                </group>
+                <footer>
+                    <button
+                        name="action_copy"
+                        type="object"
+                        string="Copy"
+                        class="btn-primary"
+                    />
+                    <button string="Cancel" special="cancel" />
+                </footer>
+            </form>
+        </field>
+    </record>
+
+    <record id="l10n_ec_payroll_parameter_copy_action" model="ir.actions.act_window">
+        <field name="name">Copy legal parameters</field>
+        <field name="res_model">l10n_ec.payroll.parameter.copy</field>
+        <field name="view_mode">form</field>
+        <field name="target">new</field>
+    </record>
+    <record id="l10n_ec_payroll_parameter_view_list" model="ir.ui.view">
+        <field name="name">l10n_ec.payroll.parameter.list</field>
+        <field name="model">l10n_ec.payroll.parameter</field>
+        <field name="arch" type="xml">
+            <list>
+                <field
+                    name="year"
+                    options="{'format': false, 'enable_formatting': false}"
+                />
+                <field name="company_id" groups="base.group_multi_company" />
+                <field name="sbu" />
+                <field name="to_verify" />
+            </list>
+        </field>
+    </record>
+
+    <record id="l10n_ec_payroll_parameter_view_form" model="ir.ui.view">
+        <field name="name">l10n_ec.payroll.parameter.form</field>
+        <field name="model">l10n_ec.payroll.parameter</field>
+        <field name="arch" type="xml">
+            <form>
+                <header>
+                    <button
+                        name="%(l10n_ec_payroll_parameter_copy_action)d"
+                        type="action"
+                        string="Copy to company or year"
+                        groups="payroll.group_payroll_manager"
+                        invisible="not id"
+                        context="{'active_id': id}"
+                    />
+                </header>
+                <sheet>
+                    <div
+                        class="alert alert-warning"
+                        role="alert"
+                        invisible="not to_verify"
+                    >
+                        <strong>Warning:</strong>
+                        These values are marked to verify against an official source
+                        (IESS, SRI, Ministerio del Trabajo, Registro Oficial). Check
+                        the source URLs before using them in production payroll.
+                    </div>
+                    <div
+                        class="alert alert-danger"
+                        role="alert"
+                        invisible="not income_tax_provisional"
+                    >
+                        <strong>Provisional income-tax table:</strong>
+                        this year's income-tax table is a carry-over from the previous year.
+                        Payslips use these provisional values until the SRI publishes this
+                        year's table; then update them here and reliquidate the withholdings.
+                    </div>
+                    <div
+                        class="alert alert-danger"
+                        role="alert"
+                        invisible="not basic_basket_provisional"
+                    >
+                        <strong>Provisional basic family basket:</strong>
+                        the January basic family basket is a carry-over from the previous year.
+                        Payslips use these provisional values until INEC publishes it; then
+                        update them here and reliquidate the withholdings.
+                    </div>
+                    <group>
+                        <group>
+                            <field
+                                name="year"
+                                options="{'format': false, 'enable_formatting': false}"
+                            />
+                            <field
+                                name="company_id"
+                                groups="base.group_multi_company"
+                            />
+                            <field name="to_verify" />
+                            <field name="to_verify_reason" invisible="not to_verify" />
+                            <field name="income_tax_provisional" />
+                            <field name="basic_basket_provisional" />
+                            <field name="sbu" />
+                        </group>
+                        <group string="IESS and related rates">
+                            <field name="iess_personal_rate" />
+                            <field name="iess_employer_rate" />
+                            <field name="iece_rate" />
+                            <field name="secap_rate" />
+                            <field name="reserve_fund_rate" />
+                            <field name="source_url_iess" widget="url" />
+                            <field name="source_url_reserve_fund" widget="url" />
+                        </group>
+                    </group>
+                    <group string="Income tax">
+                        <field name="source_url_income_tax" widget="url" />
+                    </group>
+                    <field name="bracket_ids">
+                        <list editable="bottom">
+                            <field name="lower" />
+                            <field name="upper" />
+                            <field name="base_tax" />
+                            <field name="rate" />
+                        </list>
+                    </field>
+                    <group string="Personal expense limits">
+                        <field name="personal_expense_rebate_rate" />
+                        <field name="personal_expense_basic_basket" />
+                        <field name="personal_expense_max_0_dependents" />
+                        <field name="personal_expense_catastrophic_multiplier" />
+                        <field name="source_url_personal_expense" widget="url" />
+                        <field name="source_url_sbu" widget="url" />
+                    </group>
+                    <field name="dependent_multiplier_ids">
+                        <list editable="bottom">
+                            <field name="dependents" />
+                            <field name="multiplier" />
+                        </list>
+                    </field>
+                    <group string="Décimo tercero (annual payment)">
+                        <field name="source_url_decimo" widget="url" />
+                        <field name="thirteenth_accrual_start_month" />
+                        <field name="thirteenth_accrual_start_day" />
+                        <field name="thirteenth_accrual_end_month" />
+                        <field name="thirteenth_accrual_end_day" />
+                        <field name="thirteenth_payment_month" />
+                        <field name="thirteenth_payment_day" />
+                    </group>
+                    <group string="Décimo cuarto Sierra/Amazonía">
+                        <field name="fourteenth_sierra_accrual_start_month" />
+                        <field name="fourteenth_sierra_accrual_start_day" />
+                        <field name="fourteenth_sierra_accrual_end_month" />
+                        <field name="fourteenth_sierra_accrual_end_day" />
+                        <field name="fourteenth_sierra_payment_month" />
+                        <field name="fourteenth_sierra_payment_day" />
+                    </group>
+                    <group string="Décimo cuarto Costa/Galápagos">
+                        <field name="fourteenth_costa_accrual_start_month" />
+                        <field name="fourteenth_costa_accrual_start_day" />
+                        <field name="fourteenth_costa_accrual_end_month" />
+                        <field name="fourteenth_costa_accrual_end_day" />
+                        <field name="fourteenth_costa_payment_month" />
+                        <field name="fourteenth_costa_payment_day" />
+                    </group>
+                    <group string="Profit sharing (utilidades)">
+                        <field name="profit_sharing_cap_sbu_multiplier" />
+                        <field name="profit_sharing_payment_month" />
+                        <field name="profit_sharing_payment_day" />
+                        <field name="profit_sharing_redistribute_five_when_no_loads" />
+                        <field name="source_url_profit_sharing" widget="url" />
+                    </group>
+                    <group string="Settlement (liquidación)">
+                        <field name="settlement_desahucio_rate" />
+                        <field name="settlement_dismissal_flat_years" />
+                        <field name="settlement_dismissal_flat_months" />
+                        <field name="settlement_dismissal_max_months" />
+                        <field name="settlement_vacation_base_days" />
+                        <field name="settlement_vacation_seniority_from_year" />
+                        <field name="settlement_vacation_seniority_extra_cap" />
+                        <field name="settlement_vacation_remuneration_divisor" />
+                        <field name="settlement_vacation_days_per_period" />
+                        <field name="source_url_settlement" />
+                    </group>
+                </sheet>
+            </form>
+        </field>
+    </record>
+
+    <record id="l10n_ec_payroll_parameter_action" model="ir.actions.act_window">
+        <field name="name">Legal parameters</field>
+        <field name="res_model">l10n_ec.payroll.parameter</field>
+        <field name="view_mode">list,form</field>
+    </record>
+
+    <menuitem
+        id="l10n_ec_payroll_parameter_menu"
+        name="Ecuador legal parameters"
+        parent="payroll.payroll_menu_configuration"
+        action="l10n_ec_payroll_parameter_action"
+        sequence="30"
+        groups="payroll.group_payroll_manager"
+    />
+</odoo>

@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<odoo>
+    <template id="report_form_107">
+        <t t-call="web.html_container">
+            <t t-foreach="docs" t-as="o">
+                <t t-set="labels" t-value="o._l10n_ec_form_107_labels()" />
+                <div
+                    class="article page"
+                    style="font-family: Arial, sans-serif; font-size: 11px;"
+                >
+                    <h2 style="text-align: center;" t-out="labels['title']" />
+                    <p style="text-align: center;">
+                        <strong t-out="labels['year']" />
+                        <span t-out="o.wizard_id.year" />
+                        <span> — </span>
+                        <strong t-out="labels['delivery']" />
+                        <span t-out="o.wizard_id.delivery_date" />
+                    </p>
+                    <table style="width: 100%; margin-bottom: 12px;">
+                        <tr>
+                            <td>
+                                <strong t-out="labels['employer_name']" />
+                                <span t-out="o.wizard_id.company_id.name" />
+                            </td>
+                            <td>
+                                <strong t-out="labels['employer_ruc']" />
+                                <span t-out="o.wizard_id.company_id.vat or ''" />
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>
+                                <strong t-out="labels['employee']" />
+                                <span t-out="o.employee_name" />
+                            </td>
+                            <td>
+                                <strong t-out="labels['identification']" />
+                                <span t-out="o.identification" />
+                            </td>
+                        </tr>
+                    </table>
+                    <table style="width: 100%; border-collapse: collapse;">
+                        <thead>
+                            <tr style="background: #eee;">
+                                <th
+                                    style="border: 1px solid #ccc; padding: 4px;"
+                                    t-out="labels['box']"
+                                />
+                                <th
+                                    style="border: 1px solid #ccc; padding: 4px;"
+                                    t-out="labels['concept']"
+                                />
+                                <th
+                                    style="border: 1px solid #ccc; padding: 4px; text-align: right;"
+                                    t-out="labels['amount']"
+                                />
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <t t-foreach="o._l10n_ec_form_107_rows()" t-as="row">
+                                <tr>
+                                    <td
+                                        style="border: 1px solid #ccc; padding: 4px;"
+                                        t-out="row[0]"
+                                    />
+                                    <td
+                                        style="border: 1px solid #ccc; padding: 4px;"
+                                        t-out="row[1]"
+                                    />
+                                    <td
+                                        style="border: 1px solid #ccc; padding: 4px; text-align: right;"
+                                        t-out="o._l10n_ec_money(row[2])"
+                                    />
+                                </tr>
+                            </t>
+                        </tbody>
+                    </table>
+                </div>
+            </t>
+        </t>
+    </template>
+</odoo>

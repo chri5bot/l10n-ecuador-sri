@@ -22,6 +22,7 @@ SRI portal when it is reachable and record the result here.
 | `LiquidacionCompra_V1.1.0.xsd` | liquidación de compra 1.1.0 | OCA 17.0 | `4ebf0d2a4efed3c5b64ad02c17a374f02f43b4dec31dce4bc7dc0dfb580e12a6` |
 | `GuiaRemision_V1.1.0.xsd` | guía de remisión 1.1.0 | OCA 17.0 | `69f09cd42208ed6b1cdccbcd7689b3bb2b80b07e175025a9ffbc4a5562c7c3ed` |
 | `ats.xsd` | Anexo Transaccional Simplificado (ATS) | SRI, <https://descargas.sri.gob.ec/download/anexos/ats/ats.xsd>, fetched 2026-10-13 | `4756fe58c139aff5073137ca3b2e66f7a6a55b096861c682b007d5f99b276a9a` |
+| `rdep.xsd` | Anexo RDEP (relación de dependencia) | SRI portal file "Esquema RDEP 2023.xsd", updated 14 December 2023, fetched 2026-10-15 | `9067640f71c4c14549c5376e0f5c357d01f69189b24346ff70408adbb5c68046` |
 | `xmldsig-core-schema.xsd` | XML Signature (imported by every schema above) | W3C, `https://www.w3.org/TR/xmldsig-core/xmldsig-core-schema.xsd` | `d102ad3df7664c307e0c2c776ba4a90513b1969974d8a940bae1a77f9f21e15d` |
 
 ## Notes

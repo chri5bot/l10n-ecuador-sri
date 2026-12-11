@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<odoo>
+    <record id="l10n_ec_iess_export_wizard_view_form" model="ir.ui.view">
+        <field name="name">l10n_ec.payroll.iess.export.wizard.form</field>
+        <field name="model">l10n_ec.payroll.iess.export.wizard</field>
+        <field name="arch" type="xml">
+            <form string="Export IESS file">
+                <group>
+                    <field name="company_id" groups="base.group_multi_company" />
+                    <field name="period_month" />
+                    <field name="file_type" />
+                </group>
+                <footer>
+                    <button
+                        name="action_export"
+                        type="object"
+                        string="Export"
+                        class="btn-primary"
+                    />
+                    <button string="Cancel" special="cancel" />
+                </footer>
+            </form>
+        </field>
+    </record>
+
+    <record id="l10n_ec_iess_export_wizard_action" model="ir.actions.act_window">
+        <field name="name">Export IESS file</field>
+        <field name="res_model">l10n_ec.payroll.iess.export.wizard</field>
+        <field name="view_mode">form</field>
+        <field name="target">new</field>
+    </record>
+
+    <menuitem
+        id="l10n_ec_iess_export_wizard_menu"
+        name="Export IESS file"
+        parent="payroll.payroll_menu_root"
+        action="l10n_ec_iess_export_wizard_action"
+        sequence="26"
+        groups="payroll.group_payroll_user"
+    />
+</odoo>
