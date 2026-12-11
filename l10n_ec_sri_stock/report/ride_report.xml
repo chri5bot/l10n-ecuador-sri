@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<odoo>
+    <!-- The RIDE of a guía: the layout of l10n_ec_sri (report_ride) rendered for a
+         delivery. A report name of its own keeps the lookup by name unambiguous. -->
+    <record id="action_report_ride_dispatch" model="ir.actions.report">
+        <field name="name">RIDE Dispatch Guide (SRI)</field>
+        <field name="model">stock.picking</field>
+        <field name="report_type">qweb-pdf</field>
+        <field name="report_name">l10n_ec_sri_stock.report_ride_dispatch</field>
+        <field name="report_file">l10n_ec_sri_stock.report_ride_dispatch</field>
+        <field
+            name="print_report_name"
+        >'RIDE-%s' % (object.l10n_ec_sri_dispatch_number or object.name)</field>
+        <field name="paperformat_id" ref="base.paperformat_euro" />
+    </record>
+</odoo>

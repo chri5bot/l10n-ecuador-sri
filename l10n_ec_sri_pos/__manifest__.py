@@ -1,0 +1,20 @@
+{
+    "name": "Ecuador SRI Point of Sale",
+    "summary": "Every point of sale order becomes an electronic invoice signed and sent to the SRI",
+    "version": "19.0.1.0.0",
+    "development_status": "Beta",
+    "category": "Accounting/Localizations/Point of Sale",
+    "website": "https://github.com/chri5bot/l10n-ecuador-sri",
+    "author": "Christian Patricio Torres Ávila",
+    "maintainers": ["chri5bot"],
+    "license": "AGPL-3",
+    "depends": ["l10n_ec_sri", "point_of_sale"],
+    "external_dependencies": {"python": ["sri_ec"]},
+    "data": ["views/pos_order_views.xml", "views/pos_payment_method_views.xml"],
+    "assets": {
+        "point_of_sale._assets_pos": ["l10n_ec_sri_pos/static/src/**/*"],
+        "web.assets_tests": ["l10n_ec_sri_pos/static/tests/tours/**/*"],
+    },
+    "installable": True,
+    "application": False,
+}

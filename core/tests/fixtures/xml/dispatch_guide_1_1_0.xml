@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<guiaRemision id="comprobante" version="1.1.0">
+  <infoTributaria>
+    <ambiente>1</ambiente>
+    <tipoEmision>1</tipoEmision>
+    <razonSocial>Empresa de Pruebas S.A.</razonSocial>
+    <nombreComercial>Empresa Pruebas</nombreComercial>
+    <ruc>1799000012001</ruc>
+    <claveAcceso>1210202606179900001200110010020000000051234567818</claveAcceso>
+    <codDoc>06</codDoc>
+    <estab>001</estab>
+    <ptoEmi>002</ptoEmi>
+    <secuencial>000000005</secuencial>
+    <dirMatriz>Calle Falsa 123 y Av. Perú, Quito</dirMatriz>
+    <agenteRetencion>1</agenteRetencion>
+    <contribuyenteRimpe>CONTRIBUYENTE RÉGIMEN RIMPE</contribuyenteRimpe>
+  </infoTributaria>
+  <infoGuiaRemision>
+    <dirEstablecimiento>Calle Inventada S/N y Calle Falsa</dirEstablecimiento>
+    <dirPartida>Calle Inventada 34 y Calle Falsa Esq.</dirPartida>
+    <razonSocialTransportista>Transportes S.A.</razonSocialTransportista>
+    <tipoIdentificacionTransportista>04</tipoIdentificacionTransportista>
+    <rucTransportista>1799003003001</rucTransportista>
+    <obligadoContabilidad>SI</obligadoContabilidad>
+    <contribuyenteEspecial>5368</contribuyenteEspecial>
+    <fechaIniTransporte>12/10/2026</fechaIniTransporte>
+    <fechaFinTransporte>13/10/2026</fechaFinTransporte>
+    <placa>ABC1234</placa>
+  </infoGuiaRemision>
+  <destinatarios>
+    <destinatario>
+      <identificacionDestinatario>1700000100001</identificacionDestinatario>
+      <razonSocialDestinatario>Prueba Apellido Nombre Dos</razonSocialDestinatario>
+      <dirDestinatario>Calle Falsa S/N Redondel</dirDestinatario>
+      <motivoTraslado>Venta de maquinaria de impresión</motivoTraslado>
+      <docAduaneroUnico>0010000000001</docAduaneroUnico>
+      <codEstabDestino>002</codEstabDestino>
+      <ruta>Quito - Cayambe - Otavalo</ruta>
+      <codDocSustento>01</codDocSustento>
+      <numDocSustento>001-002-000000015</numDocSustento>
+      <numAutDocSustento>1010202601179900001200110020010000000151234567819</numAutDocSustento>
+      <fechaEmisionDocSustento>10/10/2026</fechaEmisionDocSustento>
+      <detalles>
+        <detalle>
+          <codigoInterno>125BJC-01</codigoInterno>
+          <codigoAdicional>1234D56789-A</codigoAdicional>
+          <descripcion>Diésel premium</descripcion>
+          <cantidad>10.254632</cantidad>
+          <detallesAdicionales>
+            <detAdicional nombre="Lote" valor="L-2026-10"/>
+          </detallesAdicionales>
+        </detalle>
+        <detalle>
+          <codigoInterno>125BJC-01</codigoInterno>
+          <codigoAdicional>1234D56789-A</codigoAdicional>
+          <descripcion>Gasolina extra</descripcion>
+          <cantidad>10.254632</cantidad>
+        </detalle>
+      </detalles>
+    </destinatario>
+    <destinatario>
+      <identificacionDestinatario>1700000092</identificacionDestinatario>
+      <razonSocialDestinatario>Persona Prueba Uno</razonSocialDestinatario>
+      <dirDestinatario>Ciudad Ficticia, barrio Central</dirDestinatario>
+      <motivoTraslado>Traslado entre bodegas</motivoTraslado>
+      <detalles>
+        <detalle>
+          <descripcion>Diésel premium</descripcion>
+          <cantidad>3.00</cantidad>
+        </detalle>
+      </detalles>
+    </destinatario>
+  </destinatarios>
+  <infoAdicional>
+    <campoAdicional nombre="Email">despacho@example.com</campoAdicional>
+    <campoAdicional nombre="RUC Proveedor">1790012345001</campoAdicional>
+  </infoAdicional>
+</guiaRemision>

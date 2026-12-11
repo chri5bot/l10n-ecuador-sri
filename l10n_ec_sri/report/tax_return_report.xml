@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<odoo>
+    <record id="action_report_tax_return" model="ir.actions.report">
+        <field name="name">SRI Tax Form (104 / 103)</field>
+        <field name="model">l10n_ec.sri.tax.return</field>
+        <field name="report_type">qweb-pdf</field>
+        <field name="report_name">l10n_ec_sri.report_tax_return</field>
+        <field name="report_file">l10n_ec_sri.report_tax_return</field>
+        <field
+            name="print_report_name"
+        >'SRI-%s-%s-%s' % (object.form, object.year, object.month)</field>
+        <field name="binding_model_id" ref="model_l10n_ec_sri_tax_return" />
+        <field name="binding_type">report</field>
+        <field name="paperformat_id" ref="base.paperformat_euro" />
+    </record>
+</odoo>

@@ -1,0 +1,31 @@
+# Test environments for the addons: one Odoo + PostgreSQL pair for this branch's Odoo version.
+# Use scripts/odoo-test.sh; nothing here talks to the real SRI.
+name: sri-ec-odoo
+
+x-db-env: &db-env
+  POSTGRES_USER: odoo
+  POSTGRES_PASSWORD: odoo
+  POSTGRES_DB: postgres
+
+services:
+  db:
+    image: postgres:16-alpine
+    environment: *db-env
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U odoo"]
+      interval: 5s
+      retries: 20
+
+  odoo:
+    build:
+      context: ..
+      dockerfile: docker/Dockerfile
+    depends_on:
+      db:
+        condition: service_healthy
+    environment:
+      HOST: db
+      USER: odoo
+      PASSWORD: odoo
+    volumes:
+      - ..:/mnt/extra-addons

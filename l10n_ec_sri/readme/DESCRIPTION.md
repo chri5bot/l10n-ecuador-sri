@@ -1,0 +1,5 @@
+This module issues electronic tax documents to the Ecuadorian SRI (Servicio de Rentas Internas) under the offline scheme for companies configured with Ecuadorian accounting (`l10n_ec`). It covers customer invoices (type `01`), purchase settlements (type `03`), credit notes (type `04`), debit notes (type `05`), and electronic withholdings (type `07`), including reimbursed expenses (`codDocReembolso` `41`) on customer invoices and purchase settlements.
+
+Posted documents on SRI-enabled journals are validated against the SRI XSD schemas, signed with a `.p12` certificate, and sent to the SRI reception and authorization SOAP web services. After authorization, the module generates the RIDE PDF from the signed XML, emails the authorized XML and RIDE to the partner, and allows SRI managers to record documents voided in the SRI portal.
+
+Accounting managers can also export the monthly Anexo Transaccional Simplificado (`ATmmaaaa.zip`) validated against `ats.xsd`, and calculate working drafts of SRI tax forms 104 (VAT) and 103 (income tax withholdings) with ATS cross-checking and PDF or XLSX export.

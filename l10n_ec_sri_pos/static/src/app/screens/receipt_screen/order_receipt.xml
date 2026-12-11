@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<templates id="template" xml:space="preserve">
+    <t t-inherit="point_of_sale.OrderReceipt" t-inherit-mode="extension">
+        <!-- Every sale of an SRI point of sale is already invoiced: no "Need an invoice?" QR. -->
+        <xpath expr="//div[hasclass('pos-receipt-qr')]" position="attributes">
+            <attribute
+                name="t-if"
+            >order.company.point_of_sale_use_ticket_qr_code and order.finalized and !order.config._l10n_ec_sri_enabled</attribute>
+        </xpath>
+        <xpath expr="//div[hasclass('before-footer')]" position="after">
+            <div
+                t-if="order.config._l10n_ec_sri_enabled"
+                class="l10n-ec-sri-receipt pos-receipt-center-align pt-3 text-center"
+                style="font-size: 75%;"
+            >
+                <t t-if="order.l10n_ec_sri_access_key">
+                    <div class="l10n-ec-sri-number">
+                        <t t-esc="order.l10n_ec_sri_number" />
+                    </div>
+                    <div class="l10n-ec-sri-environment">
+                        <t
+                            t-if="order.l10n_ec_sri_environment === 'produccion'"
+                        >Production</t>
+                        <t t-else="">Testing</t>
+                    </div>
+                    <div class="l10n-ec-sri-access-key text-break font-monospace">
+                        <t t-esc="order.l10n_ec_sri_access_key" />
+                    </div>
+                    <div class="l10n-ec-sri-consult">
+                        Check your invoice on the SRI portal with the access key.
+                    </div>
+                </t>
+                <div t-else="" class="l10n-ec-sri-pending">
+                    Invoice pending issuance.
+                </div>
+            </div>
+        </xpath>
+    </t>
+</templates>

@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<odoo>
+    <menuitem
+        id="menu_l10n_ec_sri_root"
+        name="SRI Ecuador"
+        parent="account.menu_finance_configuration"
+        sequence="90"
+        groups="l10n_ec_sri.group_sri_manager"
+    />
+    <menuitem
+        id="menu_l10n_ec_sri_certificates"
+        name="Certificates"
+        parent="menu_l10n_ec_sri_root"
+        action="action_sri_certificate"
+        sequence="10"
+    />
+    <menuitem
+        id="menu_l10n_ec_sri_documents"
+        name="SRI Documents"
+        parent="menu_l10n_ec_sri_root"
+        action="action_sri_document"
+        sequence="20"
+    />
+    <menuitem
+        id="menu_l10n_ec_sri_withholds"
+        name="Withholdings (SRI)"
+        parent="account.menu_finance_payables"
+        action="action_sri_withhold"
+        groups="account.group_account_invoice"
+        sequence="90"
+    />
+    <menuitem
+        id="menu_l10n_ec_sri_ats"
+        name="Export ATS"
+        parent="account.menu_finance_reports"
+        action="action_sri_ats_wizard"
+        groups="account.group_account_manager"
+        sequence="95"
+    />
+    <menuitem
+        id="menu_l10n_ec_sri_tax_returns"
+        name="SRI Tax Forms (104 / 103)"
+        parent="account.menu_finance_reports"
+        action="action_sri_tax_return"
+        groups="account.group_account_manager"
+        sequence="96"
+    />
+</odoo>

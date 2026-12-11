@@ -1,0 +1,397 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* l10n_ec_supercias
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 19.0-20260926\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-10-28 05:59+0000\n"
+"PO-Revision-Date: 2026-10-28 05:59+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: l10n_ec_supercias
+#. odoo-python
+#: code:addons/l10n_ec_supercias/models/account_account.py:0
+msgid "%(code)s is not a code of the Supercias 2023 plan (ESF or ERI)."
+msgstr ""
+
+#. module: l10n_ec_supercias
+#: model_terms:ir.ui.view,arch_db:l10n_ec_supercias.view_supercias_statement_form
+msgid ""
+"<strong class=\"me-1\">Out of balance:</strong>\n"
+"                        <span>assets differ from liabilities plus equity by the cuadre difference. Review the warnings before filing.</span>"
+msgstr ""
+
+#. module: l10n_ec_supercias
+#: model_terms:ir.ui.view,arch_db:l10n_ec_supercias.view_supercias_statement_form
+msgid ""
+"<strong class=\"me-1\">To verify:</strong>\n"
+"                        <span>these ERI totals use a formula inferred from the labels of the plan; no Supercias document states it. Check them before filing.</span>"
+msgstr ""
+
+#. module: l10n_ec_supercias
+#: model:ir.model,name:l10n_ec_supercias.model_account_account
+#: model:ir.model.fields,field_description:l10n_ec_supercias.field_l10n_ec_supercias_statement_line__name
+#: model:ir.model.fields,field_description:l10n_ec_supercias.field_l10n_ec_supercias_statement_warning__account_id
+msgid "Account"
+msgstr ""
+
+#. module: l10n_ec_supercias
+#: model:ir.model.fields,field_description:l10n_ec_supercias.field_l10n_ec_supercias_statement_line__account_count
+msgid "Account Count"
+msgstr ""
+
+#. module: l10n_ec_supercias
+#: model:ir.model.fields.selection,name:l10n_ec_supercias.selection__l10n_ec_supercias_statement_warning__kind__unmapped
+msgid "Account without Supercias code"
+msgstr ""
+
+#. module: l10n_ec_supercias
+#: model:ir.model.fields,field_description:l10n_ec_supercias.field_l10n_ec_supercias_statement_line__account_ids
+msgid "Accounts"
+msgstr ""
+
+#. module: l10n_ec_supercias
+#: model:ir.model.fields.selection,name:l10n_ec_supercias.selection__l10n_ec_supercias_statement_warning__kind__cuadre
+msgid "Assets differ from liabilities plus equity"
+msgstr ""
+
+#. module: l10n_ec_supercias
+#: model:ir.model.fields,help:l10n_ec_supercias.field_l10n_ec_supercias_statement__cuadre_difference
+msgid "Assets minus liabilities minus equity. It must be zero."
+msgstr ""
+
+#. module: l10n_ec_supercias
+#: model:ir.model.fields,field_description:l10n_ec_supercias.field_l10n_ec_supercias_statement_warning__kind
+msgid "Check"
+msgstr ""
+
+#. module: l10n_ec_supercias
+#: model:ir.model.fields,field_description:l10n_ec_supercias.field_l10n_ec_supercias_statement_line__code
+#: model:ir.model.fields,field_description:l10n_ec_supercias.field_l10n_ec_supercias_statement_warning__code
+msgid "Code"
+msgstr ""
+
+#. module: l10n_ec_supercias
+#: model:ir.model.fields.selection,name:l10n_ec_supercias.selection__l10n_ec_supercias_statement_warning__kind__not_leaf
+msgid "Code is a total"
+msgstr ""
+
+#. module: l10n_ec_supercias
+#: model:ir.model.fields.selection,name:l10n_ec_supercias.selection__l10n_ec_supercias_statement_warning__kind__unknown_code
+msgid "Code not in the statement"
+msgstr ""
+
+#. module: l10n_ec_supercias
+#: model:ir.model.fields,field_description:l10n_ec_supercias.field_l10n_ec_supercias_statement__company_id
+#: model:ir.model.fields,field_description:l10n_ec_supercias.field_l10n_ec_supercias_statement_line__company_id
+#: model:ir.model.fields,field_description:l10n_ec_supercias.field_l10n_ec_supercias_statement_warning__company_id
+msgid "Company"
+msgstr ""
+
+#. module: l10n_ec_supercias
+#: model:ir.model.fields.selection,name:l10n_ec_supercias.selection__l10n_ec_supercias_statement_warning__kind__oci
+msgid "Comprehensive income booked in equity"
+msgstr ""
+
+#. module: l10n_ec_supercias
+#: model:ir.model.fields.selection,name:l10n_ec_supercias.selection__l10n_ec_supercias_statement_warning__kind__closing
+msgid "Year-end closing entry"
+msgstr ""
+
+#. module: l10n_ec_supercias
+#: model_terms:ir.ui.view,arch_db:l10n_ec_supercias.view_supercias_statement_form
+msgid "Compute"
+msgstr ""
+
+#. module: l10n_ec_supercias
+#: model:ir.model.fields.selection,name:l10n_ec_supercias.selection__l10n_ec_supercias_statement__state__computed
+msgid "Computed"
+msgstr ""
+
+#. module: l10n_ec_supercias
+#: model:ir.model.fields,field_description:l10n_ec_supercias.field_l10n_ec_supercias_statement__computed_on
+msgid "Computed on"
+msgstr ""
+
+#. module: l10n_ec_supercias
+#: model:ir.model.fields,field_description:l10n_ec_supercias.field_l10n_ec_supercias_statement__create_uid
+#: model:ir.model.fields,field_description:l10n_ec_supercias.field_l10n_ec_supercias_statement_line__create_uid
+#: model:ir.model.fields,field_description:l10n_ec_supercias.field_l10n_ec_supercias_statement_warning__create_uid
+msgid "Created by"
+msgstr ""
+
+#. module: l10n_ec_supercias
+#: model:ir.model.fields,field_description:l10n_ec_supercias.field_l10n_ec_supercias_statement__create_date
+#: model:ir.model.fields,field_description:l10n_ec_supercias.field_l10n_ec_supercias_statement_line__create_date
+#: model:ir.model.fields,field_description:l10n_ec_supercias.field_l10n_ec_supercias_statement_warning__create_date
+msgid "Created on"
+msgstr ""
+
+#. module: l10n_ec_supercias
+#: model:ir.model.fields,field_description:l10n_ec_supercias.field_l10n_ec_supercias_statement__cuadre_difference
+msgid "Cuadre difference"
+msgstr ""
+
+#. module: l10n_ec_supercias
+#: model:ir.model.fields,field_description:l10n_ec_supercias.field_l10n_ec_supercias_statement__currency_id
+#: model:ir.model.fields,field_description:l10n_ec_supercias.field_l10n_ec_supercias_statement_line__currency_id
+msgid "Currency"
+msgstr ""
+
+#. module: l10n_ec_supercias
+#: model:ir.model.fields,field_description:l10n_ec_supercias.field_account_account__l10n_ec_supercias_code_default
+msgid "Default Supercias code"
+msgstr ""
+
+#. module: l10n_ec_supercias
+#: model:ir.model.fields,field_description:l10n_ec_supercias.field_l10n_ec_supercias_statement_line__indented_name
+msgid "Description"
+msgstr ""
+
+#. module: l10n_ec_supercias
+#: model:ir.model.fields,field_description:l10n_ec_supercias.field_account_account__display_name
+#: model:ir.model.fields,field_description:l10n_ec_supercias.field_l10n_ec_supercias_statement__display_name
+#: model:ir.model.fields,field_description:l10n_ec_supercias.field_l10n_ec_supercias_statement_line__display_name
+#: model:ir.model.fields,field_description:l10n_ec_supercias.field_l10n_ec_supercias_statement_warning__display_name
+msgid "Display Name"
+msgstr ""
+
+#. module: l10n_ec_supercias
+#: model_terms:ir.ui.view,arch_db:l10n_ec_supercias.view_supercias_statement_form
+msgid "Download ERI"
+msgstr ""
+
+#. module: l10n_ec_supercias
+#: model_terms:ir.ui.view,arch_db:l10n_ec_supercias.view_supercias_statement_form
+msgid "Download ESF"
+msgstr ""
+
+#. module: l10n_ec_supercias
+#: model:ir.model.fields.selection,name:l10n_ec_supercias.selection__l10n_ec_supercias_statement__state__draft
+msgid "Draft"
+msgstr ""
+
+#. module: l10n_ec_supercias
+#: model:ir.model.fields,field_description:l10n_ec_supercias.field_l10n_ec_supercias_statement__eri_line_ids
+#: model_terms:ir.ui.view,arch_db:l10n_ec_supercias.view_supercias_statement_form
+msgid "ERI rows"
+msgstr ""
+
+#. module: l10n_ec_supercias
+#: model:ir.model.fields,field_description:l10n_ec_supercias.field_l10n_ec_supercias_statement__esf_line_ids
+#: model_terms:ir.ui.view,arch_db:l10n_ec_supercias.view_supercias_statement_form
+msgid "ESF rows"
+msgstr ""
+
+#. module: l10n_ec_supercias
+#: model:ir.model.fields,field_description:l10n_ec_supercias.field_account_account__id
+#: model:ir.model.fields,field_description:l10n_ec_supercias.field_l10n_ec_supercias_statement__id
+#: model:ir.model.fields,field_description:l10n_ec_supercias.field_l10n_ec_supercias_statement_line__id
+#: model:ir.model.fields,field_description:l10n_ec_supercias.field_l10n_ec_supercias_statement_warning__id
+msgid "ID"
+msgstr ""
+
+#. module: l10n_ec_supercias
+#: model:ir.model.fields,help:l10n_ec_supercias.field_l10n_ec_supercias_statement_line__inferred
+msgid ""
+"Its formula is inferred from the labels of the plan: no Supercias document "
+"states it."
+msgstr ""
+
+#. module: l10n_ec_supercias
+#: model_terms:ir.ui.view,arch_db:l10n_ec_supercias.view_supercias_statement_line_list
+msgid "Journal items"
+msgstr ""
+
+#. module: l10n_ec_supercias
+#: model:ir.model.fields,field_description:l10n_ec_supercias.field_l10n_ec_supercias_statement__write_uid
+#: model:ir.model.fields,field_description:l10n_ec_supercias.field_l10n_ec_supercias_statement_line__write_uid
+#: model:ir.model.fields,field_description:l10n_ec_supercias.field_l10n_ec_supercias_statement_warning__write_uid
+msgid "Last Updated by"
+msgstr ""
+
+#. module: l10n_ec_supercias
+#: model:ir.model.fields,field_description:l10n_ec_supercias.field_l10n_ec_supercias_statement__write_date
+#: model:ir.model.fields,field_description:l10n_ec_supercias.field_l10n_ec_supercias_statement_line__write_date
+#: model:ir.model.fields,field_description:l10n_ec_supercias.field_l10n_ec_supercias_statement_warning__write_date
+msgid "Last Updated on"
+msgstr ""
+
+#. module: l10n_ec_supercias
+#: model:ir.model.fields,field_description:l10n_ec_supercias.field_l10n_ec_supercias_statement_line__level
+msgid "Level"
+msgstr ""
+
+#. module: l10n_ec_supercias
+#: model:ir.model.fields,field_description:l10n_ec_supercias.field_l10n_ec_supercias_statement_warning__message
+msgid "Message"
+msgstr ""
+
+#. module: l10n_ec_supercias
+#: model:ir.model.fields,field_description:l10n_ec_supercias.field_l10n_ec_supercias_statement__name
+msgid "Name"
+msgstr ""
+
+#. module: l10n_ec_supercias
+#: model_terms:ir.actions.act_window,help:l10n_ec_supercias.action_supercias_statement
+msgid ""
+"Pick a company and a year, compute, review the rows and the warnings, and "
+"download the ESF and ERI TXT files."
+msgstr ""
+
+#. module: l10n_ec_supercias
+#: model_terms:ir.actions.act_window,help:l10n_ec_supercias.action_supercias_statement
+msgid "Prepare the financial statements for the Supercias"
+msgstr ""
+
+#. module: l10n_ec_supercias
+#: model:ir.model.fields,help:l10n_ec_supercias.field_account_account__l10n_ec_supercias_code
+msgid ""
+"Row of the Supercias 2023 plan (ESF or ERI) this account reports to. Leave "
+"it empty to use the default code."
+msgstr ""
+
+#. module: l10n_ec_supercias
+#: model:ir.model.fields,field_description:l10n_ec_supercias.field_l10n_ec_supercias_statement__line_ids
+msgid "Rows"
+msgstr ""
+
+#. module: l10n_ec_supercias
+#: model_terms:ir.ui.view,arch_db:l10n_ec_supercias.view_supercias_statement_form
+msgid "Rows:"
+msgstr ""
+
+#. module: l10n_ec_supercias
+#: model:ir.model.fields,field_description:l10n_ec_supercias.field_l10n_ec_supercias_statement_line__sequence
+msgid "Sequence"
+msgstr ""
+
+#. module: l10n_ec_supercias
+#: model:ir.model.fields,field_description:l10n_ec_supercias.field_l10n_ec_supercias_statement__state
+msgid "State"
+msgstr ""
+
+#. module: l10n_ec_supercias
+#: model:ir.model.fields,field_description:l10n_ec_supercias.field_l10n_ec_supercias_statement_line__report
+#: model:ir.model.fields,field_description:l10n_ec_supercias.field_l10n_ec_supercias_statement_warning__report
+msgid "Statement"
+msgstr ""
+
+#. module: l10n_ec_supercias
+#: model:ir.model.fields.selection,name:l10n_ec_supercias.selection__l10n_ec_supercias_statement_line__report__eri
+#: model:ir.model.fields.selection,name:l10n_ec_supercias.selection__l10n_ec_supercias_statement_warning__report__eri
+msgid "Statement of comprehensive income (ERI)"
+msgstr ""
+
+#. module: l10n_ec_supercias
+#: model:ir.model.fields.selection,name:l10n_ec_supercias.selection__l10n_ec_supercias_statement_line__report__esf
+#: model:ir.model.fields.selection,name:l10n_ec_supercias.selection__l10n_ec_supercias_statement_warning__report__esf
+msgid "Statement of financial position (ESF)"
+msgstr ""
+
+#. module: l10n_ec_supercias
+#: model:ir.model,name:l10n_ec_supercias.model_l10n_ec_supercias_statement
+msgid "Supercias Financial Statements"
+msgstr ""
+
+#. module: l10n_ec_supercias
+#: model:ir.model,name:l10n_ec_supercias.model_l10n_ec_supercias_statement_line
+msgid "Supercias Statement Row"
+msgstr ""
+
+#. module: l10n_ec_supercias
+#: model:ir.model,name:l10n_ec_supercias.model_l10n_ec_supercias_statement_warning
+msgid "Supercias Statement Warning"
+msgstr ""
+
+#. module: l10n_ec_supercias
+#: model:ir.actions.act_window,name:l10n_ec_supercias.action_supercias_statement
+#: model:ir.ui.menu,name:l10n_ec_supercias.menu_l10n_ec_supercias_statements
+msgid "Supercias Statements"
+msgstr ""
+
+#. module: l10n_ec_supercias
+#: model:ir.model.fields,field_description:l10n_ec_supercias.field_account_account__l10n_ec_supercias_code
+msgid "Supercias code"
+msgstr ""
+
+#. module: l10n_ec_supercias
+#: model:ir.model.fields,field_description:l10n_ec_supercias.field_l10n_ec_supercias_statement_line__statement_id
+#: model:ir.model.fields,field_description:l10n_ec_supercias.field_l10n_ec_supercias_statement_warning__statement_id
+msgid "Supercias statements"
+msgstr ""
+
+#. module: l10n_ec_supercias
+#: model:ir.model.fields,help:l10n_ec_supercias.field_account_account__l10n_ec_supercias_code_default
+msgid ""
+"The Supercias 2023 code of this account in the Ecuadorian chart, or of its "
+"longest mapped prefix."
+msgstr ""
+
+#. module: l10n_ec_supercias
+#: model_terms:ir.ui.view,arch_db:l10n_ec_supercias.view_supercias_statement_form
+msgid ""
+"The TXT files follow the Supercias manual (one row per account of the 2023 "
+"plan, \"code value\"), but they are unverified until a file is accepted by "
+"the Supercias portal. The warnings never block the download."
+msgstr ""
+
+#. module: l10n_ec_supercias
+#. odoo-python
+#: code:addons/l10n_ec_supercias/models/supercias_statement.py:0
+msgid "The year must have four digits."
+msgstr ""
+
+#. module: l10n_ec_supercias
+#: model:ir.model.constraint,message:l10n_ec_supercias.constraint_l10n_ec_supercias_statement_company_year_unique
+msgid "There are already Supercias statements for that company and year."
+msgstr ""
+
+#. module: l10n_ec_supercias
+#: model:ir.model.fields,field_description:l10n_ec_supercias.field_l10n_ec_supercias_statement_line__is_total
+msgid "Total"
+msgstr ""
+
+#. module: l10n_ec_supercias
+#: model:ir.model.fields.selection,name:l10n_ec_supercias.selection__l10n_ec_supercias_statement_warning__kind__sign
+msgid "Unexpected sign"
+msgstr ""
+
+#. module: l10n_ec_supercias
+#: model:ir.model.fields,field_description:l10n_ec_supercias.field_l10n_ec_supercias_statement_line__inferred
+msgid "Unverified"
+msgstr ""
+
+#. module: l10n_ec_supercias
+#: model:ir.model.fields,field_description:l10n_ec_supercias.field_l10n_ec_supercias_statement__unverified_codes
+msgid "Unverified totals"
+msgstr ""
+
+#. module: l10n_ec_supercias
+#: model:ir.model.fields,field_description:l10n_ec_supercias.field_l10n_ec_supercias_statement_line__value
+msgid "Value"
+msgstr ""
+
+#. module: l10n_ec_supercias
+#: model:ir.model.fields,field_description:l10n_ec_supercias.field_l10n_ec_supercias_statement__warning_count
+msgid "Warning Count"
+msgstr ""
+
+#. module: l10n_ec_supercias
+#: model:ir.model.fields,field_description:l10n_ec_supercias.field_l10n_ec_supercias_statement__warning_ids
+#: model_terms:ir.ui.view,arch_db:l10n_ec_supercias.view_supercias_statement_form
+#: model_terms:ir.ui.view,arch_db:l10n_ec_supercias.view_supercias_statement_list
+msgid "Warnings"
+msgstr ""
+
+#. module: l10n_ec_supercias
+#: model:ir.model.fields,field_description:l10n_ec_supercias.field_l10n_ec_supercias_statement__year
+msgid "Year"
+msgstr ""

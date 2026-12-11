@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<notaDebito id="comprobante" version="1.0.0">
+  <infoTributaria>
+    <ambiente>1</ambiente>
+    <tipoEmision>1</tipoEmision>
+    <razonSocial>Proveedora de Pruebas S.A.</razonSocial>
+    <nombreComercial>Pruebas Insumos</nombreComercial>
+    <ruc>1790012345001</ruc>
+    <claveAcceso>1210202605179001234500110010020000000023456789011</claveAcceso>
+    <codDoc>05</codDoc>
+    <estab>001</estab>
+    <ptoEmi>002</ptoEmi>
+    <secuencial>000000002</secuencial>
+    <dirMatriz>Calle Falsa 456 y Calle Inventada, Quito</dirMatriz>
+  </infoTributaria>
+  <infoNotaDebito>
+    <fechaEmision>12/10/2026</fechaEmision>
+    <dirEstablecimiento>Calle Inventada 12-34 y Calle Falsa, Quito</dirEstablecimiento>
+    <tipoIdentificacionComprador>04</tipoIdentificacionComprador>
+    <razonSocialComprador>COMPRADOR DE PRUEBA S.A.</razonSocialComprador>
+    <identificacionComprador>1700000019001</identificacionComprador>
+    <obligadoContabilidad>SI</obligadoContabilidad>
+    <codDocModificado>01</codDocModificado>
+    <numDocModificado>001-002-000000015</numDocModificado>
+    <fechaEmisionDocSustento>10/10/2026</fechaEmisionDocSustento>
+    <totalSinImpuestos>15.00</totalSinImpuestos>
+    <impuestos>
+        <impuesto>
+          <codigo>2</codigo>
+          <codigoPorcentaje>4</codigoPorcentaje>
+          <tarifa>15.00</tarifa>
+          <baseImponible>15.00</baseImponible>
+          <valor>2.25</valor>
+        </impuesto>
+    </impuestos>
+    <valorTotal>17.25</valorTotal>
+  </infoNotaDebito>
+  <motivos>
+    <motivo>
+      <razon>Interes por mora</razon>
+      <valor>10.00</valor>
+    </motivo>
+    <motivo>
+      <razon>Gastos de cobranza</razon>
+      <valor>5.00</valor>
+    </motivo>
+  </motivos>
+</notaDebito>

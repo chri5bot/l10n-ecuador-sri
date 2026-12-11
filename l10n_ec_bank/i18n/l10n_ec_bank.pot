@@ -1,0 +1,378 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* l10n_ec_bank
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 19.0-20261015\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-07 22:03+0000\n"
+"PO-Revision-Date: 2026-11-07 22:03+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: l10n_ec_bank
+#: model_terms:ir.ui.view,arch_db:l10n_ec_bank.view_bank_export_wizard_form
+msgid "<strong class=\"me-1\">Already exported:</strong>"
+msgstr ""
+
+#. module: l10n_ec_bank
+#: model_terms:ir.ui.view,arch_db:l10n_ec_bank.view_bank_export_wizard_form
+msgid "<strong class=\"me-1\">Fix before exporting:</strong>"
+msgstr ""
+
+#. module: l10n_ec_bank
+#: model_terms:ir.ui.view,arch_db:l10n_ec_bank.view_bank_export_wizard_form
+msgid ""
+"<strong class=\"me-1\">Unverified:</strong>\n"
+"                    <span>no bank has accepted a file written by this module yet. Upload a first file with one small payment and check the result before relying on it.</span>"
+msgstr ""
+
+#. module: l10n_ec_bank
+#: model:ir.model.fields,field_description:l10n_ec_bank.field_account_setup_bank_manual_config__l10n_ec_account_type
+#: model:ir.model.fields,field_description:l10n_ec_bank.field_res_partner_bank__l10n_ec_account_type
+msgid "Account type"
+msgstr ""
+
+#. module: l10n_ec_bank
+#: model:ir.model.fields,field_description:l10n_ec_bank.field_l10n_ec_bank_export_wizard__attachment_id
+msgid "Attachment"
+msgstr ""
+
+#. module: l10n_ec_bank
+#: model:ir.model.fields.selection,name:l10n_ec_bank.selection__res_bank__l10n_ec_payment_format__bgr
+msgid "Banco General Rumiñahui"
+msgstr ""
+
+#. module: l10n_ec_bank
+#: model:ir.model.fields.selection,name:l10n_ec_bank.selection__res_bank__l10n_ec_payment_format__internacional
+msgid "Banco Internacional"
+msgstr ""
+
+#. module: l10n_ec_bank
+#: model:ir.model.fields.selection,name:l10n_ec_bank.selection__res_bank__l10n_ec_payment_format__pichincha
+msgid "Banco Pichincha"
+msgstr ""
+
+#. module: l10n_ec_bank
+#: model:ir.model,name:l10n_ec_bank.model_res_bank
+msgid "Bank"
+msgstr ""
+
+#. module: l10n_ec_bank
+#: model:ir.model,name:l10n_ec_bank.model_res_partner_bank
+msgid "Bank Accounts"
+msgstr ""
+
+#. module: l10n_ec_bank
+#: model:ir.model.fields,field_description:l10n_ec_bank.field_account_payment__l10n_ec_bank_export_date
+msgid "Bank file exported on"
+msgstr ""
+
+#. module: l10n_ec_bank
+#: model:ir.model.fields,field_description:l10n_ec_bank.field_account_payment__l10n_ec_bank_attachment_id
+msgid "Bank payment file"
+msgstr ""
+
+#. module: l10n_ec_bank
+#: model:ir.model.fields.selection,name:l10n_ec_bank.selection__res_partner_bank__l10n_ec_account_type__checking
+msgid "Checking"
+msgstr ""
+
+#. module: l10n_ec_bank
+#: model_terms:ir.ui.view,arch_db:l10n_ec_bank.view_bank_export_wizard_form
+msgid "Close"
+msgstr ""
+
+#. module: l10n_ec_bank
+#: model:ir.model.fields,help:l10n_ec_bank.field_res_bank__l10n_ec_ifi_code
+msgid "Code of the bank in Ecuadorian bank payment files."
+msgstr ""
+
+#. module: l10n_ec_bank
+#: model:ir.model.fields,field_description:l10n_ec_bank.field_l10n_ec_bank_export_wizard__company_id
+msgid "Company"
+msgstr ""
+
+#. module: l10n_ec_bank
+#: model:ir.model.fields,field_description:l10n_ec_bank.field_l10n_ec_bank_export_wizard__create_uid
+msgid "Created by"
+msgstr ""
+
+#. module: l10n_ec_bank
+#: model:ir.model.fields,field_description:l10n_ec_bank.field_l10n_ec_bank_export_wizard__create_date
+msgid "Created on"
+msgstr ""
+
+#. module: l10n_ec_bank
+#: model:ir.model.fields,field_description:l10n_ec_bank.field_account_payment__display_name
+#: model:ir.model.fields,field_description:l10n_ec_bank.field_l10n_ec_bank_export_wizard__display_name
+#: model:ir.model.fields,field_description:l10n_ec_bank.field_res_bank__display_name
+#: model:ir.model.fields,field_description:l10n_ec_bank.field_res_partner_bank__display_name
+msgid "Display Name"
+msgstr ""
+
+#. module: l10n_ec_bank
+#: model:ir.model.fields.selection,name:l10n_ec_bank.selection__l10n_ec_bank_export_wizard__state__done
+msgid "Done"
+msgstr ""
+
+#. module: l10n_ec_bank
+#: model_terms:ir.ui.view,arch_db:l10n_ec_bank.view_bank_export_wizard_form
+msgid "Download"
+msgstr ""
+
+#. module: l10n_ec_bank
+#: model:ir.model.fields.selection,name:l10n_ec_bank.selection__l10n_ec_bank_export_wizard__state__draft
+msgid "Draft"
+msgstr ""
+
+#. module: l10n_ec_bank
+#. odoo-python
+#: code:addons/l10n_ec_bank/wizard/bank_export_wizard.py:0
+msgid "Draft or cancelled payments cannot be exported."
+msgstr ""
+
+#. module: l10n_ec_bank
+#: model:ir.model.fields,field_description:l10n_ec_bank.field_l10n_ec_bank_export_wizard__error_message
+msgid "Error Message"
+msgstr ""
+
+#. module: l10n_ec_bank
+#: model_terms:ir.ui.view,arch_db:l10n_ec_bank.view_bank_export_wizard_form
+msgid "Export"
+msgstr ""
+
+#. module: l10n_ec_bank
+#: model:ir.actions.act_window,name:l10n_ec_bank.action_bank_export_wizard
+#: model:ir.model,name:l10n_ec_bank.model_l10n_ec_bank_export_wizard
+#: model_terms:ir.ui.view,arch_db:l10n_ec_bank.view_bank_export_wizard_form
+msgid "Export bank payment file"
+msgstr ""
+
+#. module: l10n_ec_bank
+#. odoo-python
+#: code:addons/l10n_ec_bank/wizard/bank_export_wizard.py:0
+msgid "Exported before: %s. Exporting again is allowed."
+msgstr ""
+
+#. module: l10n_ec_bank
+#: model:ir.model.fields,field_description:l10n_ec_bank.field_res_bank__l10n_ec_ifi_code
+msgid "Financial institution code"
+msgstr ""
+
+#. module: l10n_ec_bank
+#: model:ir.model.fields,field_description:l10n_ec_bank.field_account_payment__id
+#: model:ir.model.fields,field_description:l10n_ec_bank.field_l10n_ec_bank_export_wizard__id
+#: model:ir.model.fields,field_description:l10n_ec_bank.field_res_bank__id
+#: model:ir.model.fields,field_description:l10n_ec_bank.field_res_partner_bank__id
+msgid "ID"
+msgstr ""
+
+#. module: l10n_ec_bank
+#: model:ir.model.fields,field_description:l10n_ec_bank.field_l10n_ec_bank_export_wizard__write_uid
+msgid "Last Updated by"
+msgstr ""
+
+#. module: l10n_ec_bank
+#: model:ir.model.fields,field_description:l10n_ec_bank.field_l10n_ec_bank_export_wizard__write_date
+msgid "Last Updated on"
+msgstr ""
+
+#. module: l10n_ec_bank
+#: model:ir.model.fields,field_description:l10n_ec_bank.field_l10n_ec_bank_export_wizard__file_name
+msgid "Name"
+msgstr ""
+
+#. module: l10n_ec_bank
+#. odoo-python
+#: code:addons/l10n_ec_bank/wizard/bank_export_wizard.py:0
+msgid "Only outbound (supplier) payments can be exported."
+msgstr ""
+
+#. module: l10n_ec_bank
+#: model:ir.model.fields,field_description:l10n_ec_bank.field_res_bank__l10n_ec_payment_format
+msgid "Payment file format"
+msgstr ""
+
+#. module: l10n_ec_bank
+#: model:ir.model,name:l10n_ec_bank.model_account_payment
+#: model:ir.model.fields,field_description:l10n_ec_bank.field_l10n_ec_bank_export_wizard__payment_ids
+msgid "Payments"
+msgstr ""
+
+#. module: l10n_ec_bank
+#: model:ir.model.fields,help:l10n_ec_bank.field_account_setup_bank_manual_config__l10n_ec_account_type
+#: model:ir.model.fields,help:l10n_ec_bank.field_res_partner_bank__l10n_ec_account_type
+msgid "Required to pay this account through a bank payment file."
+msgstr ""
+
+#. module: l10n_ec_bank
+#: model:ir.model.fields.selection,name:l10n_ec_bank.selection__res_partner_bank__l10n_ec_account_type__savings
+msgid "Savings"
+msgstr ""
+
+#. module: l10n_ec_bank
+#. odoo-python
+#: code:addons/l10n_ec_bank/wizard/bank_export_wizard.py:0
+msgid "Select at least one payment."
+msgstr ""
+
+#. module: l10n_ec_bank
+#: model:ir.model.fields,help:l10n_ec_bank.field_res_bank__l10n_ec_payment_format
+msgid "Set only on the bank that issues the payments: the format of its file."
+msgstr ""
+
+#. module: l10n_ec_bank
+#: model:ir.model.fields,field_description:l10n_ec_bank.field_l10n_ec_bank_export_wizard__state
+msgid "State"
+msgstr ""
+
+#. module: l10n_ec_bank
+#. odoo-python
+#: code:addons/l10n_ec_bank/wizard/bank_export_wizard.py:0
+msgid "The bank of journal %s has no supported payment file format."
+msgstr ""
+
+#. module: l10n_ec_bank
+#. odoo-python
+#: code:addons/l10n_ec_bank/wizard/bank_export_wizard.py:0
+msgid "The payments must belong to the same company and the same journal."
+msgstr ""
+
+#. module: l10n_ec_bank
+#: model:ir.model.fields,field_description:l10n_ec_bank.field_l10n_ec_bank_export_wizard__warning_message
+msgid "Warning Message"
+msgstr ""
+
+#. module: l10n_ec_bank
+#. odoo-python
+#: code:addons/l10n_ec_bank/wizard/bank_export_wizard.py:0
+msgid "bank account %s has no account type"
+msgstr ""
+
+#. module: l10n_ec_bank
+#. odoo-python
+#: code:addons/l10n_ec_bank/wizard/bank_export_wizard.py:0
+msgid "has no recipient bank account"
+msgstr ""
+
+#. module: l10n_ec_bank
+#. odoo-python
+#: code:addons/l10n_ec_bank/wizard/bank_export_wizard.py:0
+msgid "is not in USD"
+msgstr ""
+
+#. module: l10n_ec_bank
+#. odoo-python
+#: code:addons/l10n_ec_bank/wizard/bank_export_wizard.py:0
+msgid "partner %s has an unsupported identification type"
+msgstr ""
+
+#. module: l10n_ec_bank
+#. odoo-python
+#: code:addons/l10n_ec_bank/wizard/bank_export_wizard.py:0
+msgid "the bank of account %s has no financial institution code"
+msgstr ""
+
+#. module: l10n_ec_bank
+#: model:ir.model,name:l10n_ec_bank.model_l10n_ec_bank_export_sequence
+msgid "Bank payment file numbers"
+msgstr ""
+
+#. module: l10n_ec_bank
+#: model:ir.model.fields,field_description:l10n_ec_bank.field_l10n_ec_bank_export_sequence__last
+msgid "Last"
+msgstr ""
+
+#. module: l10n_ec_bank
+#: model:ir.model.constraint,message:l10n_ec_bank.constraint_l10n_ec_bank_export_sequence__company_prefix_unique
+msgid "One file counter per company, bank and day."
+msgstr ""
+
+#. module: l10n_ec_bank
+#: model:ir.model.fields,field_description:l10n_ec_bank.field_l10n_ec_bank_export_sequence__prefix
+msgid "Prefix"
+msgstr ""
+
+#. module: l10n_ec_bank
+#. odoo-python
+#: code:addons/l10n_ec_bank/wizard/bank_export_wizard.py:0
+msgid "%(field)s can only contain digits"
+msgstr ""
+
+#. module: l10n_ec_bank
+#. odoo-python
+#: code:addons/l10n_ec_bank/wizard/bank_export_wizard.py:0
+msgid "%(field)s is longer than %(limit)s digits"
+msgstr ""
+
+#. module: l10n_ec_bank
+#. odoo-python
+#: code:addons/l10n_ec_bank/wizard/bank_export_wizard.py:0
+msgid "the account number"
+msgstr ""
+
+#. module: l10n_ec_bank
+#. odoo-python
+#: code:addons/l10n_ec_bank/wizard/bank_export_wizard.py:0
+msgid "the account type is not supported"
+msgstr ""
+
+#. module: l10n_ec_bank
+#. odoo-python
+#: code:addons/l10n_ec_bank/wizard/bank_export_wizard.py:0
+msgid "the amount is longer than %(limit)s digits"
+msgstr ""
+
+#. module: l10n_ec_bank
+#. odoo-python
+#: code:addons/l10n_ec_bank/wizard/bank_export_wizard.py:0
+msgid "the amount must be positive with at most 2 decimals"
+msgstr ""
+
+#. module: l10n_ec_bank
+#. odoo-python
+#: code:addons/l10n_ec_bank/wizard/bank_export_wizard.py:0
+msgid "the beneficiary name is empty"
+msgstr ""
+
+#. module: l10n_ec_bank
+#. odoo-python
+#: code:addons/l10n_ec_bank/wizard/bank_export_wizard.py:0
+msgid "the beneficiary's bank needs a financial institution code"
+msgstr ""
+
+#. module: l10n_ec_bank
+#. odoo-python
+#: code:addons/l10n_ec_bank/wizard/bank_export_wizard.py:0
+msgid "the financial institution code"
+msgstr ""
+
+#. module: l10n_ec_bank
+#. odoo-python
+#: code:addons/l10n_ec_bank/wizard/bank_export_wizard.py:0
+msgid "the financial institution code must be at most %(limit)s digits"
+msgstr ""
+
+#. module: l10n_ec_bank
+#. odoo-python
+#: code:addons/l10n_ec_bank/wizard/bank_export_wizard.py:0
+msgid "the identification number"
+msgstr ""
+
+#. module: l10n_ec_bank
+#. odoo-python
+#: code:addons/l10n_ec_bank/wizard/bank_export_wizard.py:0
+msgid "the identification type is not supported"
+msgstr ""
+
+#. module: l10n_ec_bank
+#. odoo-python
+#: code:addons/l10n_ec_bank/wizard/bank_export_wizard.py:0
+msgid "the passport must be at most %(limit)s letters or digits"
+msgstr ""

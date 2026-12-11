@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo noupdate="1">
+    <record id="mail_template_dispatch_authorized" model="mail.template">
+        <field name="name">SRI: authorized dispatch guide</field>
+        <field name="model_id" ref="stock.model_stock_picking"/>
+        <field name="subject">{{ object.company_id.name }}: dispatch guide {{ object.l10n_ec_sri_dispatch_number }}</field>
+        <field name="email_from">{{ (object.company_id.email_formatted or user.email_formatted) }}</field>
+        <field name="email_to">{{ object.partner_id.email }}</field>
+        <field name="lang">{{ object.partner_id.lang }}</field>
+        <field name="body_html" type="html">
+<div style="margin: 0; padding: 0; font-size: 13px;">
+    <p>Dear <t t-out="object.partner_id.name or 'customer'"/>,</p>
+    <p>
+        Attached are the authorized XML and the printable representation (RIDE) of
+        dispatch guide <b t-out="object.l10n_ec_sri_dispatch_number"/>
+        issued by <t t-out="object.company_id.name"/> for your delivery
+        <t t-out="object.name"/>.
+    </p>
+    <p>Authorization number: <b t-out="object.l10n_ec_sri_authorization_number"/></p>
+    <p>Thank you for your business.</p>
+</div>
+        </field>
+        <field name="auto_delete" eval="True"/>
+    </record>
+</odoo>

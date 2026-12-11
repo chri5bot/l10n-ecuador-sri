@@ -1,0 +1,4 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_supercias_statement_manager,l10n_ec.supercias.statement accounting manager,model_l10n_ec_supercias_statement,account.group_account_manager,1,1,1,1
+access_supercias_statement_line_manager,l10n_ec.supercias.statement.line accounting manager,model_l10n_ec_supercias_statement_line,account.group_account_manager,1,1,1,1
+access_supercias_statement_warning_manager,l10n_ec.supercias.statement.warning accounting manager,model_l10n_ec_supercias_statement_warning,account.group_account_manager,1,1,1,1

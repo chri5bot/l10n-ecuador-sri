@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<odoo>
+    <record id="view_account_list_supercias" model="ir.ui.view">
+        <field name="name">account.account.list.supercias</field>
+        <field name="model">account.account</field>
+        <field name="inherit_id" ref="account.view_account_list" />
+        <field name="arch" type="xml">
+            <field name="account_type" position="after">
+                <field
+                    name="l10n_ec_supercias_code"
+                    optional="show"
+                    widget="char_with_placeholder_field"
+                    options="{'placeholder_field': 'l10n_ec_supercias_code_default'}"
+                />
+                <field name="l10n_ec_supercias_code_default" optional="hide" />
+            </field>
+        </field>
+    </record>
+
+    <record id="view_account_form_supercias" model="ir.ui.view">
+        <field name="name">account.account.form.supercias</field>
+        <field name="model">account.account</field>
+        <field name="inherit_id" ref="account.view_account_form" />
+        <field name="arch" type="xml">
+            <xpath
+                expr="//page[@name='accounting']//field[@name='tag_ids']"
+                position="after"
+            >
+                <field
+                    name="l10n_ec_supercias_code"
+                    widget="char_with_placeholder_field"
+                    options="{'placeholder_field': 'l10n_ec_supercias_code_default'}"
+                />
+                <field name="l10n_ec_supercias_code_default" />
+            </xpath>
+        </field>
+    </record>
+</odoo>

@@ -1,0 +1,193 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<odoo>
+    <record id="view_supercias_statement_line_list" model="ir.ui.view">
+        <field name="name">l10n_ec.supercias.statement.line.list</field>
+        <field name="model">l10n_ec.supercias.statement.line</field>
+        <field name="arch" type="xml">
+            <list
+                create="0"
+                delete="0"
+                edit="0"
+                limit="400"
+                decoration-bf="is_total"
+                decoration-warning="inferred"
+                decoration-muted="not value"
+            >
+                <field name="sequence" column_invisible="1" />
+                <field name="currency_id" column_invisible="1" />
+                <field name="is_total" column_invisible="1" />
+                <field name="account_count" column_invisible="1" />
+                <field name="code" />
+                <field name="indented_name" class="text-wrap" />
+                <field name="value" />
+                <field name="inferred" optional="hide" />
+                <field name="account_ids" widget="many2many_tags" optional="hide" />
+                <button
+                    name="action_drill_down"
+                    type="object"
+                    icon="fa-search"
+                    title="Journal items"
+                    invisible="account_count == 0"
+                />
+            </list>
+        </field>
+    </record>
+
+    <record id="view_supercias_statement_warning_list" model="ir.ui.view">
+        <field name="name">l10n_ec.supercias.statement.warning.list</field>
+        <field name="model">l10n_ec.supercias.statement.warning</field>
+        <field name="arch" type="xml">
+            <list create="0" delete="0" edit="0">
+                <field name="report" />
+                <field name="kind" widget="badge" />
+                <field name="code" />
+                <field name="account_id" />
+                <field name="message" class="text-wrap" />
+            </list>
+        </field>
+    </record>
+
+    <record id="view_supercias_statement_list" model="ir.ui.view">
+        <field name="name">l10n_ec.supercias.statement.list</field>
+        <field name="model">l10n_ec.supercias.statement</field>
+        <field name="arch" type="xml">
+            <list decoration-muted="state == 'draft'">
+                <field name="name" />
+                <field name="year" />
+                <field name="company_id" groups="base.group_multi_company" />
+                <field name="state" widget="badge" />
+                <field name="computed_on" />
+                <field name="warning_count" string="Warnings" />
+            </list>
+        </field>
+    </record>
+
+    <record id="view_supercias_statement_form" model="ir.ui.view">
+        <field name="name">l10n_ec.supercias.statement.form</field>
+        <field name="model">l10n_ec.supercias.statement</field>
+        <field name="arch" type="xml">
+            <form>
+                <header>
+                    <button
+                        name="action_compute"
+                        type="object"
+                        string="Compute"
+                        class="btn-primary"
+                        data-hotkey="q"
+                    />
+                    <button
+                        name="action_download_esf"
+                        type="object"
+                        string="Download ESF"
+                    />
+                    <button
+                        name="action_download_eri"
+                        type="object"
+                        string="Download ERI"
+                    />
+                    <field
+                        name="state"
+                        widget="statusbar"
+                        statusbar_visible="draft,computed"
+                    />
+                </header>
+                <sheet>
+                    <div class="oe_title">
+                        <h1>
+                            <field name="name" />
+                        </h1>
+                    </div>
+                    <group>
+                        <group>
+                            <field
+                                name="company_id"
+                                groups="base.group_multi_company"
+                            />
+                            <field name="year" />
+                        </group>
+                        <group>
+                            <field name="computed_on" />
+                            <field name="currency_id" invisible="1" />
+                            <field
+                                name="cuadre_difference"
+                                invisible="state == 'draft'"
+                            />
+                        </group>
+                    </group>
+                    <div
+                        class="alert alert-danger"
+                        role="alert"
+                        invisible="state == 'draft' or cuadre_difference == 0"
+                    >
+                        <strong class="me-1">Out of balance:</strong>
+                        <span
+                        >assets differ from liabilities plus equity by the cuadre difference. Review the warnings before filing.</span>
+                    </div>
+                    <div
+                        class="alert alert-warning"
+                        role="alert"
+                        invisible="not unverified_codes"
+                    >
+                        <strong class="me-1">To verify:</strong>
+                        <span
+                        >these ERI totals use a formula inferred from the labels of the plan; no Supercias document states it. Check them before filing.</span>
+                        <div>Rows: <field
+                            name="unverified_codes"
+                            class="fw-bold"
+                        /></div>
+                    </div>
+                    <div class="alert alert-info" role="alert">
+                        The TXT files follow the Supercias manual (one row per account of the 2023 plan, "code value"), but they are unverified until a file is accepted by the Supercias portal. The warnings never block the download.
+                    </div>
+                    <notebook>
+                        <page name="esf" string="ESF rows">
+                            <field
+                                name="esf_line_ids"
+                                readonly="1"
+                                context="{'list_view_ref': 'l10n_ec_supercias.view_supercias_statement_line_list'}"
+                            />
+                        </page>
+                        <page name="eri" string="ERI rows">
+                            <field
+                                name="eri_line_ids"
+                                readonly="1"
+                                context="{'list_view_ref': 'l10n_ec_supercias.view_supercias_statement_line_list'}"
+                            />
+                        </page>
+                        <page name="warnings" string="Warnings">
+                            <field
+                                name="warning_ids"
+                                readonly="1"
+                                context="{'list_view_ref': 'l10n_ec_supercias.view_supercias_statement_warning_list'}"
+                            />
+                        </page>
+                    </notebook>
+                </sheet>
+            </form>
+        </field>
+    </record>
+
+    <record id="view_supercias_statement_search" model="ir.ui.view">
+        <field name="name">l10n_ec.supercias.statement.search</field>
+        <field name="model">l10n_ec.supercias.statement</field>
+        <field name="arch" type="xml">
+            <search>
+                <field name="year" />
+                <field name="company_id" groups="base.group_multi_company" />
+            </search>
+        </field>
+    </record>
+
+    <record id="action_supercias_statement" model="ir.actions.act_window">
+        <field name="name">Supercias Statements</field>
+        <field name="res_model">l10n_ec.supercias.statement</field>
+        <field name="view_mode">list,form</field>
+        <field name="help" type="html">
+            <p
+                class="o_view_nocontent_smiling_face"
+            >Prepare the financial statements for the Supercias</p>
+            <p
+            >Pick a company and a year, compute, review the rows and the warnings, and download the ESF and ERI TXT files.</p>
+        </field>
+    </record>
+</odoo>

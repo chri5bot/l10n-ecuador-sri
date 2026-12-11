@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<odoo>
+    <menuitem
+        id="menu_l10n_ec_supercias_statements"
+        name="Supercias Statements"
+        parent="account.menu_finance_reports"
+        action="action_supercias_statement"
+        groups="account.group_account_manager"
+        sequence="97"
+    />
+</odoo>

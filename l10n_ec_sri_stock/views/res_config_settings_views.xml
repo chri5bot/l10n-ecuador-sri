@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<odoo>
+    <record id="res_config_settings_view_form_l10n_ec_sri_stock" model="ir.ui.view">
+        <field name="name">res.config.settings.view.form.l10n_ec_sri_stock</field>
+        <field name="model">res.config.settings</field>
+        <field
+            name="inherit_id"
+            ref="l10n_ec_sri.res_config_settings_view_form_l10n_ec_sri"
+        />
+        <field name="arch" type="xml">
+            <xpath
+                expr="//field[@name='l10n_ec_sri_email_template_id']/ancestor::div[hasclass('row')]"
+                position="after"
+            >
+                <div class="row mt-1">
+                    <label
+                        for="l10n_ec_sri_dispatch_email_template_id"
+                        class="col-lg-4 o_light_label"
+                    />
+                    <field name="l10n_ec_sri_dispatch_email_template_id" />
+                </div>
+            </xpath>
+        </field>
+    </record>
+</odoo>

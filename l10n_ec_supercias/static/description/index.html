@@ -1,0 +1,587 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en" lang="en">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<meta name="generator" content="Docutils: https://docutils.sourceforge.io/" />
+<title>README.rst</title>
+<style type="text/css">
+
+/*
+:Author: David Goodger
+:Id: $Id: html4css1.css 9511 2024-01-13 09:50:07Z milde $
+:Copyright: This stylesheet has been placed in the public domain.
+
+Default cascading style sheet for the HTML output of Docutils.
+Despite the name, some widely supported CSS2 features are used.
+
+See https://docutils.sourceforge.io/docs/howto/html-stylesheets.html for how to
+customize this style sheet.
+*/
+
+/* used to remove borders from tables and images */
+.borderless, table.borderless td, table.borderless th {
+  border: 0 }
+
+table.borderless td, table.borderless th {
+  /* Override padding for "table.docutils td" with "! important".
+     The right padding separates the table cells. */
+  padding: 0 0.5em 0 0 ! important }
+
+.first {
+  /* Override more specific margin styles with "! important". */
+  margin-top: 0 ! important }
+
+.last, .with-subtitle {
+  margin-bottom: 0 ! important }
+
+.hidden {
+  display: none }
+
+.subscript {
+  vertical-align: sub;
+  font-size: smaller }
+
+.superscript {
+  vertical-align: super;
+  font-size: smaller }
+
+a.toc-backref {
+  text-decoration: none ;
+  color: black }
+
+blockquote.epigraph {
+  margin: 2em 5em ; }
+
+dl.docutils dd {
+  margin-bottom: 0.5em }
+
+object[type="image/svg+xml"], object[type="application/x-shockwave-flash"] {
+  overflow: hidden;
+}
+
+/* Uncomment (and remove this text!) to get bold-faced definition list terms
+dl.docutils dt {
+  font-weight: bold }
+*/
+
+div.abstract {
+  margin: 2em 5em }
+
+div.abstract p.topic-title {
+  font-weight: bold ;
+  text-align: center }
+
+div.admonition, div.attention, div.caution, div.danger, div.error,
+div.hint, div.important, div.note, div.tip, div.warning {
+  margin: 2em ;
+  border: medium outset ;
+  padding: 1em }
+
+div.admonition p.admonition-title, div.hint p.admonition-title,
+div.important p.admonition-title, div.note p.admonition-title,
+div.tip p.admonition-title {
+  font-weight: bold ;
+  font-family: sans-serif }
+
+div.attention p.admonition-title, div.caution p.admonition-title,
+div.danger p.admonition-title, div.error p.admonition-title,
+div.warning p.admonition-title, .code .error {
+  color: red ;
+  font-weight: bold ;
+  font-family: sans-serif }
+
+/* Uncomment (and remove this text!) to get reduced vertical space in
+   compound paragraphs.
+div.compound .compound-first, div.compound .compound-middle {
+  margin-bottom: 0.5em }
+
+div.compound .compound-last, div.compound .compound-middle {
+  margin-top: 0.5em }
+*/
+
+div.dedication {
+  margin: 2em 5em ;
+  text-align: center ;
+  font-style: italic }
+
+div.dedication p.topic-title {
+  font-weight: bold ;
+  font-style: normal }
+
+div.figure {
+  margin-left: 2em ;
+  margin-right: 2em }
+
+div.footer, div.header {
+  clear: both;
+  font-size: smaller }
+
+div.line-block {
+  display: block ;
+  margin-top: 1em ;
+  margin-bottom: 1em }
+
+div.line-block div.line-block {
+  margin-top: 0 ;
+  margin-bottom: 0 ;
+  margin-left: 1.5em }
+
+div.sidebar {
+  margin: 0 0 0.5em 1em ;
+  border: medium outset ;
+  padding: 1em ;
+  background-color: #ffffee ;
+  width: 40% ;
+  float: right ;
+  clear: right }
+
+div.sidebar p.rubric {
+  font-family: sans-serif ;
+  font-size: medium }
+
+div.system-messages {
+  margin: 5em }
+
+div.system-messages h1 {
+  color: red }
+
+div.system-message {
+  border: medium outset ;
+  padding: 1em }
+
+div.system-message p.system-message-title {
+  color: red ;
+  font-weight: bold }
+
+div.topic {
+  margin: 2em }
+
+h1.section-subtitle, h2.section-subtitle, h3.section-subtitle,
+h4.section-subtitle, h5.section-subtitle, h6.section-subtitle {
+  margin-top: 0.4em }
+
+h1.title {
+  text-align: center }
+
+h2.subtitle {
+  text-align: center }
+
+hr.docutils {
+  width: 75% }
+
+img.align-left, .figure.align-left, object.align-left, table.align-left {
+  clear: left ;
+  float: left ;
+  margin-right: 1em }
+
+img.align-right, .figure.align-right, object.align-right, table.align-right {
+  clear: right ;
+  float: right ;
+  margin-left: 1em }
+
+img.align-center, .figure.align-center, object.align-center {
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+table.align-center {
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.align-left {
+  text-align: left }
+
+.align-center {
+  clear: both ;
+  text-align: center }
+
+.align-right {
+  text-align: right }
+
+/* reset inner alignment in figures */
+div.align-right {
+  text-align: inherit }
+
+/* div.align-center * { */
+/*   text-align: left } */
+
+.align-top    {
+  vertical-align: top }
+
+.align-middle {
+  vertical-align: middle }
+
+.align-bottom {
+  vertical-align: bottom }
+
+ol.simple, ul.simple {
+  margin-bottom: 1em }
+
+ol.arabic {
+  list-style: decimal }
+
+ol.loweralpha {
+  list-style: lower-alpha }
+
+ol.upperalpha {
+  list-style: upper-alpha }
+
+ol.lowerroman {
+  list-style: lower-roman }
+
+ol.upperroman {
+  list-style: upper-roman }
+
+p.attribution {
+  text-align: right ;
+  margin-left: 50% }
+
+p.caption {
+  font-style: italic }
+
+p.credits {
+  font-style: italic ;
+  font-size: smaller }
+
+p.label {
+  white-space: nowrap }
+
+p.rubric {
+  font-weight: bold ;
+  font-size: larger ;
+  color: maroon ;
+  text-align: center }
+
+p.sidebar-title {
+  font-family: sans-serif ;
+  font-weight: bold ;
+  font-size: larger }
+
+p.sidebar-subtitle {
+  font-family: sans-serif ;
+  font-weight: bold }
+
+p.topic-title {
+  font-weight: bold }
+
+pre.address {
+  margin-bottom: 0 ;
+  margin-top: 0 ;
+  font: inherit }
+
+pre.literal-block, pre.doctest-block, pre.math, pre.code {
+  margin-left: 2em ;
+  margin-right: 2em }
+
+pre.code .ln { color: gray; } /* line numbers */
+pre.code, code { background-color: #eeeeee }
+pre.code .comment, code .comment { color: #5C6576 }
+pre.code .keyword, code .keyword { color: #3B0D06; font-weight: bold }
+pre.code .literal.string, code .literal.string { color: #0C5404 }
+pre.code .name.builtin, code .name.builtin { color: #352B84 }
+pre.code .deleted, code .deleted { background-color: #DEB0A1}
+pre.code .inserted, code .inserted { background-color: #A3D289}
+
+span.classifier {
+  font-family: sans-serif ;
+  font-style: oblique }
+
+span.classifier-delimiter {
+  font-family: sans-serif ;
+  font-weight: bold }
+
+span.interpreted {
+  font-family: sans-serif }
+
+span.option {
+  white-space: nowrap }
+
+span.pre {
+  white-space: pre }
+
+span.problematic, pre.problematic {
+  color: red }
+
+span.section-subtitle {
+  /* font-size relative to parent (h1..h6 element) */
+  font-size: 80% }
+
+table.citation {
+  border-left: solid 1px gray;
+  margin-left: 1px }
+
+table.docinfo {
+  margin: 2em 4em }
+
+table.docutils {
+  margin-top: 0.5em ;
+  margin-bottom: 0.5em }
+
+table.footnote {
+  border-left: solid 1px black;
+  margin-left: 1px }
+
+table.docutils td, table.docutils th,
+table.docinfo td, table.docinfo th {
+  padding-left: 0.5em ;
+  padding-right: 0.5em ;
+  vertical-align: top }
+
+table.docutils th.field-name, table.docinfo th.docinfo-name {
+  font-weight: bold ;
+  text-align: left ;
+  white-space: nowrap ;
+  padding-left: 0 }
+
+/* "booktabs" style (no vertical lines) */
+table.docutils.booktabs {
+  border: 0px;
+  border-top: 2px solid;
+  border-bottom: 2px solid;
+  border-collapse: collapse;
+}
+table.docutils.booktabs * {
+  border: 0px;
+}
+table.docutils.booktabs th {
+  border-bottom: thin solid;
+  text-align: left;
+}
+
+h1 tt.docutils, h2 tt.docutils, h3 tt.docutils,
+h4 tt.docutils, h5 tt.docutils, h6 tt.docutils {
+  font-size: 100% }
+
+ul.auto-toc {
+  list-style-type: none }
+
+</style>
+</head>
+<body>
+<div class="document">
+
+
+<div class="section" id="ecuador-supercias-financial-statements">
+<h1>Ecuador Supercias Financial Statements</h1>
+<!-- !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+!! This file is generated by oca-gen-addon-readme !!
+!! changes will be overwritten.                   !!
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+!! source digest: sha256:5da83bf5a7d93d3ebf0dd83205590a85455402bbed689839306648f5164104a4
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! -->
+<p><a class="reference external image-reference" href="https://odoo-community.org/page/development-status"><img alt="Beta" src="https://img.shields.io/badge/maturity-Beta-yellow.png" /></a> <a class="reference external image-reference" href="http://www.gnu.org/licenses/agpl-3.0-standalone.html"><img alt="License: AGPL-3" src="https://img.shields.io/badge/license-AGPL--3-blue.png" /></a> <a class="reference external image-reference" href="https://github.com/chri5bot/l10n-ecuador-sri/tree/19.0/l10n_ec_supercias"><img alt="chri5bot/l10n-ecuador-sri" src="https://img.shields.io/badge/github-chri5bot%2Fl10n--ecuador--sri-lightgray.png?logo=github" /></a></p>
+<p>Builds the annual statements the Superintendencia de Compañías, Valores
+y Seguros asks for: the Estado de Situación Financiera (ESF) and the
+Estado de Resultado Integral (ERI). An accounting administrator of an
+Ecuadorian company computes one year, reviews the rows and the warnings,
+and downloads one TXT file for each statement.</p>
+<p>The module writes the files. It does not send them to the portal.</p>
+<p><strong>Table of contents</strong></p>
+<div class="contents local topic" id="contents">
+<ul class="simple">
+<li><a class="reference internal" href="#installation" id="toc-entry-1">Installation</a></li>
+<li><a class="reference internal" href="#configuration" id="toc-entry-2">Configuration</a></li>
+<li><a class="reference internal" href="#usage" id="toc-entry-3">Usage</a><ul>
+<li><a class="reference internal" href="#compute" id="toc-entry-4">Compute</a></li>
+<li><a class="reference internal" href="#review" id="toc-entry-5">Review</a></li>
+<li><a class="reference internal" href="#download" id="toc-entry-6">Download</a></li>
+<li><a class="reference internal" href="#what-is-refused" id="toc-entry-7">What is refused</a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="#known-issues-roadmap" id="toc-entry-8">Known issues / Roadmap</a></li>
+<li><a class="reference internal" href="#bug-tracker" id="toc-entry-9">Bug Tracker</a></li>
+<li><a class="reference internal" href="#credits" id="toc-entry-10">Credits</a><ul>
+<li><a class="reference internal" href="#authors" id="toc-entry-11">Authors</a></li>
+<li><a class="reference internal" href="#contributors" id="toc-entry-12">Contributors</a></li>
+<li><a class="reference internal" href="#maintainers" id="toc-entry-13">Maintainers</a></li>
+</ul>
+</li>
+</ul>
+</div>
+<div class="section" id="installation">
+<h2><a class="toc-backref" href="#toc-entry-1">Installation</a></h2>
+<p>Install the Python package <tt class="docutils literal">sri_ec</tt> before installing the module. From
+the repository root, in the environment Odoo runs in:</p>
+<pre class="literal-block">
+pip install ./core
+</pre>
+<p>The module depends on the Odoo modules <tt class="docutils literal">account</tt> and <tt class="docutils literal">l10n_ec</tt>.</p>
+</div>
+<div class="section" id="configuration">
+<h2><a class="toc-backref" href="#toc-entry-2">Configuration</a></h2>
+<p>On the chart of accounts, each account has <strong>Supercias code</strong> (Spanish:
+<strong>Código Supercias</strong>). The same field is on the account form. Leave it
+empty to use <strong>Default Supercias code</strong> (Spanish: <strong>Código Supercias
+predeterminado</strong>).</p>
+<p>The default is the 2023 code of that account in the Ecuadorian chart, or
+the code of its longest mapped prefix. A company that adds a sub-account
+under a template account keeps the code of that template account. An
+account with no mapped prefix has no default.</p>
+<p>A code you type must be a row of the 2023 ESF or the 2023 ERI. Saving
+any other code raises “%(code)s is not a code of the Supercias 2023 plan
+(ESF or ERI).” Spanish: “%(code)s no es un código del plan de cuentas
+Supercias 2023 (ESF o ERI).”</p>
+<p>The statement company must be in Ecuador. The company field only offers
+companies whose partner country is Ecuador.</p>
+</div>
+<div class="section" id="usage">
+<h2><a class="toc-backref" href="#toc-entry-3">Usage</a></h2>
+<p>Open <strong>Invoicing &gt; Reporting &gt; Supercias Statements</strong> (Spanish:
+<strong>Estados financieros Supercias</strong>). Only an accounting administrator
+sees the menu. Create one record per company and year. <strong>Year</strong>
+(Spanish: <strong>Año</strong>) defaults to the previous calendar year. <strong>Company</strong>
+(Spanish: <strong>Compañía</strong>) is the current company, and it is shown when
+more than one company is enabled.</p>
+<div class="section" id="compute">
+<h3><a class="toc-backref" href="#toc-entry-4">Compute</a></h3>
+<p><strong>Compute</strong> (Spanish: <strong>Calcular</strong>) reads the posted journal items of
+that company, in the company currency. Items of child companies are not
+included. Draft items are not included. Computing again replaces the
+rows and the warnings.</p>
+<p>The ESF takes asset, liability, and equity accounts up to 31 December of
+the year. Income and expense accounts stay open in Odoo, so the year’s
+income minus expenses is added to <tt class="docutils literal">30701</tt> (a loss goes to <tt class="docutils literal">30702</tt>)
+and the result of earlier years to <tt class="docutils literal">30601</tt> (a loss goes to <tt class="docutils literal">30602</tt>).
+On the Ecuadorian chart, <tt class="docutils literal">3701</tt> maps to <tt class="docutils literal">30701</tt>, <tt class="docutils literal">3601</tt> to
+<tt class="docutils literal">30601</tt>, and <tt class="docutils literal">3602</tt> to <tt class="docutils literal">30602</tt>. Amounts already posted on the
+current-result accounts are replayed year by year, and earlier years are
+settled first.</p>
+<p>The ERI takes income and expense movements from 1 January to 31
+December. It leaves out a posted entry of the year that only touches
+income, expense, and the result rows <tt class="docutils literal">30701</tt>, <tt class="docutils literal">30702</tt>, <tt class="docutils literal">30601</tt>,
+and <tt class="docutils literal">30602</tt>.</p>
+<p>On the ESF, a row whose code starts with <tt class="docutils literal">1</tt> keeps debit minus credit.
+Every other ESF row shows credit minus debit. On the ERI, a row whose
+code starts with <tt class="docutils literal">4</tt>, <tt class="docutils literal">606</tt>, <tt class="docutils literal">700</tt>, or <tt class="docutils literal">80</tt> shows credit minus
+debit. Every other ERI row keeps debit minus credit. Values are rounded
+to cents. The rows of each statement follow the 2023 plan: <strong>Code</strong>,
+<strong>Description</strong>, <strong>Value</strong>, the <strong>Unverified</strong> flag, and the
+<strong>Accounts</strong> behind the row. A total row is bold. A row with no value is
+muted.</p>
+<p>The <strong>Journal items</strong> button (Spanish: <strong>Apuntes contables</strong>) opens the
+posted items of that row’s accounts, up to 31 December. On an ERI row it
+also starts at 1 January and leaves out the closing entries excluded
+above. The button is hidden when the row has no accounts.</p>
+</div>
+<div class="section" id="review">
+<h3><a class="toc-backref" href="#toc-entry-5">Review</a></h3>
+<p>The form has pages <strong>ESF rows</strong>, <strong>ERI rows</strong>, and <strong>Warnings</strong>
+(Spanish: <strong>Filas del ESF</strong>, <strong>Filas del ERI</strong>, <strong>Advertencias</strong>).
+<strong>Cuadre difference</strong> (Spanish: <strong>Diferencia de cuadre</strong>) is assets
+minus liabilities minus equity. <strong>Computed on</strong> (Spanish: <strong>Calculado
+el</strong>) is the last compute. The state is <strong>Draft</strong> or <strong>Computed</strong>
+(Spanish: <strong>Borrador</strong>, <strong>Calculado</strong>).</p>
+<p>The <strong>Check</strong> column is translated. The <strong>Message</strong> column is English.</p>
+<p>Each warning names the account or row it is about. The checks are:</p>
+<ul class="simple">
+<li><strong>Account without Supercias code</strong>: the account has a balance and no
+code. The balance is left out of the files. A zero balance with no
+code is silent.</li>
+<li><strong>Code not in the statement</strong>: the code of the account is not a row of
+the ESF or the ERI. The balance is left out of that statement.</li>
+<li><strong>Code is a total</strong>: the code points at a total row. Map the account
+to one of its detail rows. The balance is left out.</li>
+<li><strong>Unexpected sign</strong>: a row has the opposite sign to the one the plan
+expects.</li>
+<li><strong>Assets differ from liabilities plus equity</strong>: the balance sheet does
+not balance.</li>
+<li><strong>Comprehensive income booked in equity</strong>: an equity account with a
+code starting with <tt class="docutils literal">305</tt> has movements in the year that rows 800 and
+801 do not include. Check them.</li>
+<li><strong>Year-end closing entry</strong>: an entry closes income and expenses into
+equity. The ERI does not include it, or includes it when the entry
+also books other accounts. Check the rows.</li>
+</ul>
+<p>Three banners sit on the form.</p>
+<ul class="simple">
+<li><strong>Out of balance</strong> is shown when the statement is computed and
+<strong>Cuadre difference</strong> is not zero. Review the warnings before filing.</li>
+<li><strong>To verify</strong> lists the non-zero ERI totals that use a formula
+inferred from the labels of the plan. No Supercias document states
+that formula, so check them before filing.</li>
+<li>An information banner is always visible: the TXT files follow the
+Supercias manual, but they are unverified until the Supercias portal
+accepts a file. Warnings never block the download.</li>
+</ul>
+<p>Changing <strong>Company</strong> or <strong>Year</strong> on a computed statement deletes the
+rows, the warnings, and the TXT files, and sets the state back to
+<strong>Draft</strong>.</p>
+</div>
+<div class="section" id="download">
+<h3><a class="toc-backref" href="#toc-entry-6">Download</a></h3>
+<p><strong>Download ESF</strong> and <strong>Download ERI</strong> (Spanish: <strong>Descargar ESF</strong>,
+<strong>Descargar ERI</strong>) compute the statement when it is still draft, then
+download the stored rows. On a computed statement they do not read the
+books again. Each download replaces the previous file of the same name.</p>
+<p>The files are <tt class="docutils literal"><span class="pre">Supercias-ESF-&lt;year&gt;.txt</span></tt> and
+<tt class="docutils literal"><span class="pre">Supercias-ERI-&lt;year&gt;.txt</span></tt>. They are UTF-8, with LF line endings.
+Every row of the plan is one line, <tt class="docutils literal">code value</tt>, with two decimals. A
+negative value has a leading <tt class="docutils literal">-</tt>. Zero is <tt class="docutils literal">0.00</tt>.</p>
+</div>
+<div class="section" id="what-is-refused">
+<h3><a class="toc-backref" href="#toc-entry-7">What is refused</a></h3>
+<p>A year that is not four digits, or is below 2000, is refused. A second
+statement for the same company and year is refused.</p>
+<p>The Spanish strings are in <tt class="docutils literal">es</tt> and <tt class="docutils literal">es_EC</tt>.</p>
+</div>
+</div>
+<div class="section" id="known-issues-roadmap">
+<h2><a class="toc-backref" href="#toc-entry-8">Known issues / Roadmap</a></h2>
+<p>No file from this module has been accepted by the Supercias portal.</p>
+<p>These ERI totals use a formula taken from the labels and the order of
+the plan. No Supercias document states the formula: <tt class="docutils literal">402</tt>, <tt class="docutils literal">600</tt>,
+<tt class="docutils literal">602</tt>, <tt class="docutils literal">604</tt>, <tt class="docutils literal">607</tt>, <tt class="docutils literal">702</tt>, <tt class="docutils literal">704</tt>, <tt class="docutils literal">706</tt>, <tt class="docutils literal">707</tt>, and
+<tt class="docutils literal">801</tt>. The other rows are the sum of their children.</p>
+<p>The split between <tt class="docutils literal">30601</tt> / <tt class="docutils literal">30602</tt> and <tt class="docutils literal">30701</tt> / <tt class="docutils literal">30702</tt> can be
+wrong. The allocation entries do not say which year they belong to, so
+earlier years are settled first. A manual entry that undoes an
+allocation, and that is not an Odoo reversal, is not paired with the
+entry it undoes. Moving an amount between those rows does not change
+total equity.</p>
+<p>Only journal items of the statement company are read, not items of its
+branches. Balances are the company-currency balance, rounded to cents.</p>
+<p>An entry that books accounts other than income, expense, and those
+result rows stays in the ERI. It is warned when a result-row line has
+the opposite sign of the income and expense net of that entry. An entry
+that parks the result on an interim income or expense account, and that
+does not touch <tt class="docutils literal">30701</tt>, <tt class="docutils literal">30702</tt>, <tt class="docutils literal">30601</tt>, or <tt class="docutils literal">30602</tt>, stays in
+the ERI and is not marked as a closing entry.</p>
+<p>The module does not produce a cash-flow statement, a statement of
+changes in equity, or a consolidated statement.</p>
+</div>
+<div class="section" id="bug-tracker">
+<h2><a class="toc-backref" href="#toc-entry-9">Bug Tracker</a></h2>
+<p>Bugs are tracked on <a class="reference external" href="https://github.com/chri5bot/l10n-ecuador-sri/issues">GitHub Issues</a>.
+In case of trouble, please check there if your issue has already been reported.
+If you spotted it first, help us to smash it by providing a detailed and welcomed
+<a class="reference external" href="https://github.com/chri5bot/l10n-ecuador-sri/issues/new?body=module:%20l10n_ec_supercias%0Aversion:%2019.0%0A%0A**Steps%20to%20reproduce**%0A-%20...%0A%0A**Current%20behavior**%0A%0A**Expected%20behavior**">feedback</a>.</p>
+<p>Do not contact contributors directly about support or help with technical issues.</p>
+</div>
+<div class="section" id="credits">
+<h2><a class="toc-backref" href="#toc-entry-10">Credits</a></h2>
+<div class="section" id="authors">
+<h3><a class="toc-backref" href="#toc-entry-11">Authors</a></h3>
+<ul class="simple">
+<li>Christian Patricio Torres Ávila</li>
+</ul>
+</div>
+<div class="section" id="contributors">
+<h3><a class="toc-backref" href="#toc-entry-12">Contributors</a></h3>
+<ul class="simple">
+<li>Christian Patricio Torres Ávila</li>
+</ul>
+</div>
+<div class="section" id="maintainers">
+<h3><a class="toc-backref" href="#toc-entry-13">Maintainers</a></h3>
+<p>Current maintainer:</p>
+<p><a class="reference external image-reference" href="https://github.com/chri5bot"><img alt="chri5bot" src="https://github.com/chri5bot.png?size=40px" /></a></p>
+<p>This module is part of the <a class="reference external" href="https://github.com/chri5bot/l10n-ecuador-sri/tree/19.0/l10n_ec_supercias">chri5bot/l10n-ecuador-sri</a> project on GitHub.</p>
+<p>You are welcome to contribute.</p>
+</div>
+</div>
+</div>
+</div>
+</body>
+</html>

@@ -1,0 +1,3 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_bank_export_wizard_manager,l10n_ec.bank.export.wizard accounting manager,model_l10n_ec_bank_export_wizard,account.group_account_manager,1,1,1,1
+access_bank_export_sequence_manager,l10n_ec.bank.export.sequence accounting manager,model_l10n_ec_bank_export_sequence,account.group_account_manager,1,0,0,0

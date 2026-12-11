@@ -1,0 +1,149 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<odoo>
+    <record id="view_sri_document_list" model="ir.ui.view">
+        <field name="name">l10n_ec.sri.document.list</field>
+        <field name="model">l10n_ec.sri.document</field>
+        <field name="arch" type="xml">
+            <list
+                decoration-danger="state in ('rejected', 'not_authorized')"
+                decoration-success="state == 'authorized'"
+                decoration-muted="state == 'voided'"
+                create="0"
+            >
+                <field name="move_id" />
+                <field name="doc_type" />
+                <field name="access_key" />
+                <field name="state" widget="badge" />
+                <field name="environment" />
+                <field name="attempts" />
+                <field name="next_attempt_at" />
+                <field name="authorization_date" />
+                <field name="voided_date" optional="hide" />
+            </list>
+        </field>
+    </record>
+
+    <record id="view_sri_document_form" model="ir.ui.view">
+        <field name="name">l10n_ec.sri.document.form</field>
+        <field name="model">l10n_ec.sri.document</field>
+        <field name="arch" type="xml">
+            <form create="0" edit="0">
+                <header>
+                    <button
+                        name="action_regenerate_ride"
+                        type="object"
+                        string="Regenerate RIDE"
+                        invisible="state != 'authorized'"
+                    />
+                    <button
+                        name="action_open_void_wizard"
+                        type="object"
+                        string="Mark as voided in SRI"
+                        groups="l10n_ec_sri.group_sri_manager"
+                        invisible="state != 'authorized'"
+                    />
+                    <field
+                        name="state"
+                        widget="statusbar"
+                        statusbar_visible="signed,sent,authorized"
+                    />
+                </header>
+                <sheet>
+                    <group>
+                        <group>
+                            <field name="move_id" />
+                            <field name="doc_type" />
+                            <field name="access_key" />
+                            <field name="environment" />
+                        </group>
+                        <group>
+                            <field name="authorization_number" />
+                            <field name="authorization_date" />
+                            <field name="attempts" />
+                            <field name="since" />
+                            <field name="last_attempt_at" />
+                            <field name="next_attempt_at" />
+                        </group>
+                    </group>
+                    <group invisible="state != 'voided'" string="Voiding">
+                        <field name="voided_date" />
+                        <field name="voided_by" />
+                        <field name="voided_reference" />
+                    </group>
+                    <group>
+                        <field name="signed_attachment_id" />
+                        <field name="authorized_attachment_id" />
+                        <field name="ride_state" invisible="state != 'authorized'" />
+                        <field name="ride_attempts" invisible="not ride_attempts" />
+                        <field name="ride_error" invisible="not ride_error" />
+                        <field
+                            name="ride_next_attempt_at"
+                            invisible="not ride_next_attempt_at"
+                        />
+                        <field name="email_sent" invisible="state != 'authorized'" />
+                    </group>
+                    <field name="sri_message_ids">
+                        <list
+                            decoration-danger="type == 'ERROR' and is_current"
+                            decoration-muted="not is_current"
+                        >
+                            <field name="batch" column_invisible="True" />
+                            <field name="is_current" column_invisible="True" />
+                            <field name="identifier" />
+                            <field name="message" class="o_list_text" />
+                            <field name="additional_info" />
+                            <field name="type" />
+                            <field name="classification" />
+                        </list>
+                    </field>
+                </sheet>
+                <chatter />
+            </form>
+        </field>
+    </record>
+
+    <record id="view_sri_document_search" model="ir.ui.view">
+        <field name="name">l10n_ec.sri.document.search</field>
+        <field name="model">l10n_ec.sri.document</field>
+        <field name="arch" type="xml">
+            <search>
+                <field name="access_key" />
+                <field name="move_id" />
+                <filter
+                    name="rejected"
+                    string="SRI Rejected"
+                    domain="[('state', 'in', ('rejected', 'not_authorized'))]"
+                />
+                <filter
+                    name="waiting"
+                    string="Waiting for the SRI"
+                    domain="[('state', 'in', ('signed', 'sent', 'pending', 'error_transient'))]"
+                />
+                <filter
+                    name="authorized"
+                    string="Authorized"
+                    domain="[('state', '=', 'authorized')]"
+                />
+                <filter
+                    name="voided"
+                    string="Voided"
+                    domain="[('state', '=', 'voided')]"
+                />
+                <group>
+                    <filter
+                        name="group_state"
+                        string="Status"
+                        context="{'group_by': 'state'}"
+                    />
+                </group>
+            </search>
+        </field>
+    </record>
+
+    <record id="action_sri_document" model="ir.actions.act_window">
+        <field name="name">SRI Documents</field>
+        <field name="res_model">l10n_ec.sri.document</field>
+        <field name="view_mode">list,form</field>
+        <field name="context">{'search_default_waiting': 1}</field>
+    </record>
+</odoo>

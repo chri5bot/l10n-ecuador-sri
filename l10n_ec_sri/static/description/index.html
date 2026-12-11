@@ -1,0 +1,815 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en" lang="en">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<meta name="generator" content="Docutils: https://docutils.sourceforge.io/" />
+<title>README.rst</title>
+<style type="text/css">
+
+/*
+:Author: David Goodger
+:Id: $Id: html4css1.css 9511 2024-01-13 09:50:07Z milde $
+:Copyright: This stylesheet has been placed in the public domain.
+
+Default cascading style sheet for the HTML output of Docutils.
+Despite the name, some widely supported CSS2 features are used.
+
+See https://docutils.sourceforge.io/docs/howto/html-stylesheets.html for how to
+customize this style sheet.
+*/
+
+/* used to remove borders from tables and images */
+.borderless, table.borderless td, table.borderless th {
+  border: 0 }
+
+table.borderless td, table.borderless th {
+  /* Override padding for "table.docutils td" with "! important".
+     The right padding separates the table cells. */
+  padding: 0 0.5em 0 0 ! important }
+
+.first {
+  /* Override more specific margin styles with "! important". */
+  margin-top: 0 ! important }
+
+.last, .with-subtitle {
+  margin-bottom: 0 ! important }
+
+.hidden {
+  display: none }
+
+.subscript {
+  vertical-align: sub;
+  font-size: smaller }
+
+.superscript {
+  vertical-align: super;
+  font-size: smaller }
+
+a.toc-backref {
+  text-decoration: none ;
+  color: black }
+
+blockquote.epigraph {
+  margin: 2em 5em ; }
+
+dl.docutils dd {
+  margin-bottom: 0.5em }
+
+object[type="image/svg+xml"], object[type="application/x-shockwave-flash"] {
+  overflow: hidden;
+}
+
+/* Uncomment (and remove this text!) to get bold-faced definition list terms
+dl.docutils dt {
+  font-weight: bold }
+*/
+
+div.abstract {
+  margin: 2em 5em }
+
+div.abstract p.topic-title {
+  font-weight: bold ;
+  text-align: center }
+
+div.admonition, div.attention, div.caution, div.danger, div.error,
+div.hint, div.important, div.note, div.tip, div.warning {
+  margin: 2em ;
+  border: medium outset ;
+  padding: 1em }
+
+div.admonition p.admonition-title, div.hint p.admonition-title,
+div.important p.admonition-title, div.note p.admonition-title,
+div.tip p.admonition-title {
+  font-weight: bold ;
+  font-family: sans-serif }
+
+div.attention p.admonition-title, div.caution p.admonition-title,
+div.danger p.admonition-title, div.error p.admonition-title,
+div.warning p.admonition-title, .code .error {
+  color: red ;
+  font-weight: bold ;
+  font-family: sans-serif }
+
+/* Uncomment (and remove this text!) to get reduced vertical space in
+   compound paragraphs.
+div.compound .compound-first, div.compound .compound-middle {
+  margin-bottom: 0.5em }
+
+div.compound .compound-last, div.compound .compound-middle {
+  margin-top: 0.5em }
+*/
+
+div.dedication {
+  margin: 2em 5em ;
+  text-align: center ;
+  font-style: italic }
+
+div.dedication p.topic-title {
+  font-weight: bold ;
+  font-style: normal }
+
+div.figure {
+  margin-left: 2em ;
+  margin-right: 2em }
+
+div.footer, div.header {
+  clear: both;
+  font-size: smaller }
+
+div.line-block {
+  display: block ;
+  margin-top: 1em ;
+  margin-bottom: 1em }
+
+div.line-block div.line-block {
+  margin-top: 0 ;
+  margin-bottom: 0 ;
+  margin-left: 1.5em }
+
+div.sidebar {
+  margin: 0 0 0.5em 1em ;
+  border: medium outset ;
+  padding: 1em ;
+  background-color: #ffffee ;
+  width: 40% ;
+  float: right ;
+  clear: right }
+
+div.sidebar p.rubric {
+  font-family: sans-serif ;
+  font-size: medium }
+
+div.system-messages {
+  margin: 5em }
+
+div.system-messages h1 {
+  color: red }
+
+div.system-message {
+  border: medium outset ;
+  padding: 1em }
+
+div.system-message p.system-message-title {
+  color: red ;
+  font-weight: bold }
+
+div.topic {
+  margin: 2em }
+
+h1.section-subtitle, h2.section-subtitle, h3.section-subtitle,
+h4.section-subtitle, h5.section-subtitle, h6.section-subtitle {
+  margin-top: 0.4em }
+
+h1.title {
+  text-align: center }
+
+h2.subtitle {
+  text-align: center }
+
+hr.docutils {
+  width: 75% }
+
+img.align-left, .figure.align-left, object.align-left, table.align-left {
+  clear: left ;
+  float: left ;
+  margin-right: 1em }
+
+img.align-right, .figure.align-right, object.align-right, table.align-right {
+  clear: right ;
+  float: right ;
+  margin-left: 1em }
+
+img.align-center, .figure.align-center, object.align-center {
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+table.align-center {
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.align-left {
+  text-align: left }
+
+.align-center {
+  clear: both ;
+  text-align: center }
+
+.align-right {
+  text-align: right }
+
+/* reset inner alignment in figures */
+div.align-right {
+  text-align: inherit }
+
+/* div.align-center * { */
+/*   text-align: left } */
+
+.align-top    {
+  vertical-align: top }
+
+.align-middle {
+  vertical-align: middle }
+
+.align-bottom {
+  vertical-align: bottom }
+
+ol.simple, ul.simple {
+  margin-bottom: 1em }
+
+ol.arabic {
+  list-style: decimal }
+
+ol.loweralpha {
+  list-style: lower-alpha }
+
+ol.upperalpha {
+  list-style: upper-alpha }
+
+ol.lowerroman {
+  list-style: lower-roman }
+
+ol.upperroman {
+  list-style: upper-roman }
+
+p.attribution {
+  text-align: right ;
+  margin-left: 50% }
+
+p.caption {
+  font-style: italic }
+
+p.credits {
+  font-style: italic ;
+  font-size: smaller }
+
+p.label {
+  white-space: nowrap }
+
+p.rubric {
+  font-weight: bold ;
+  font-size: larger ;
+  color: maroon ;
+  text-align: center }
+
+p.sidebar-title {
+  font-family: sans-serif ;
+  font-weight: bold ;
+  font-size: larger }
+
+p.sidebar-subtitle {
+  font-family: sans-serif ;
+  font-weight: bold }
+
+p.topic-title {
+  font-weight: bold }
+
+pre.address {
+  margin-bottom: 0 ;
+  margin-top: 0 ;
+  font: inherit }
+
+pre.literal-block, pre.doctest-block, pre.math, pre.code {
+  margin-left: 2em ;
+  margin-right: 2em }
+
+pre.code .ln { color: gray; } /* line numbers */
+pre.code, code { background-color: #eeeeee }
+pre.code .comment, code .comment { color: #5C6576 }
+pre.code .keyword, code .keyword { color: #3B0D06; font-weight: bold }
+pre.code .literal.string, code .literal.string { color: #0C5404 }
+pre.code .name.builtin, code .name.builtin { color: #352B84 }
+pre.code .deleted, code .deleted { background-color: #DEB0A1}
+pre.code .inserted, code .inserted { background-color: #A3D289}
+
+span.classifier {
+  font-family: sans-serif ;
+  font-style: oblique }
+
+span.classifier-delimiter {
+  font-family: sans-serif ;
+  font-weight: bold }
+
+span.interpreted {
+  font-family: sans-serif }
+
+span.option {
+  white-space: nowrap }
+
+span.pre {
+  white-space: pre }
+
+span.problematic, pre.problematic {
+  color: red }
+
+span.section-subtitle {
+  /* font-size relative to parent (h1..h6 element) */
+  font-size: 80% }
+
+table.citation {
+  border-left: solid 1px gray;
+  margin-left: 1px }
+
+table.docinfo {
+  margin: 2em 4em }
+
+table.docutils {
+  margin-top: 0.5em ;
+  margin-bottom: 0.5em }
+
+table.footnote {
+  border-left: solid 1px black;
+  margin-left: 1px }
+
+table.docutils td, table.docutils th,
+table.docinfo td, table.docinfo th {
+  padding-left: 0.5em ;
+  padding-right: 0.5em ;
+  vertical-align: top }
+
+table.docutils th.field-name, table.docinfo th.docinfo-name {
+  font-weight: bold ;
+  text-align: left ;
+  white-space: nowrap ;
+  padding-left: 0 }
+
+/* "booktabs" style (no vertical lines) */
+table.docutils.booktabs {
+  border: 0px;
+  border-top: 2px solid;
+  border-bottom: 2px solid;
+  border-collapse: collapse;
+}
+table.docutils.booktabs * {
+  border: 0px;
+}
+table.docutils.booktabs th {
+  border-bottom: thin solid;
+  text-align: left;
+}
+
+h1 tt.docutils, h2 tt.docutils, h3 tt.docutils,
+h4 tt.docutils, h5 tt.docutils, h6 tt.docutils {
+  font-size: 100% }
+
+ul.auto-toc {
+  list-style-type: none }
+
+</style>
+</head>
+<body>
+<div class="document">
+
+
+<div class="section" id="ecuador-sri-electronic-invoicing">
+<h1>Ecuador SRI Electronic Invoicing</h1>
+<!-- !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+!! This file is generated by oca-gen-addon-readme !!
+!! changes will be overwritten.                   !!
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+!! source digest: sha256:5c3f0ac8e5b86770dd5060fefa0f98ad524b585d97ea8c8c6089b68046f5f372
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! -->
+<p><a class="reference external image-reference" href="https://odoo-community.org/page/development-status"><img alt="Beta" src="https://img.shields.io/badge/maturity-Beta-yellow.png" /></a> <a class="reference external image-reference" href="http://www.gnu.org/licenses/agpl-3.0-standalone.html"><img alt="License: AGPL-3" src="https://img.shields.io/badge/license-AGPL--3-blue.png" /></a> <a class="reference external image-reference" href="https://github.com/chri5bot/l10n-ecuador-sri/tree/19.0/l10n_ec_sri"><img alt="chri5bot/l10n-ecuador-sri" src="https://img.shields.io/badge/github-chri5bot%2Fl10n--ecuador--sri-lightgray.png?logo=github" /></a></p>
+<p>This module issues electronic tax documents to the Ecuadorian SRI
+(Servicio de Rentas Internas) under the offline scheme for companies
+configured with Ecuadorian accounting (<tt class="docutils literal">l10n_ec</tt>). It covers customer
+invoices (type <tt class="docutils literal">01</tt>), purchase settlements (type <tt class="docutils literal">03</tt>), credit notes
+(type <tt class="docutils literal">04</tt>), debit notes (type <tt class="docutils literal">05</tt>), and electronic withholdings
+(type <tt class="docutils literal">07</tt>), including reimbursed expenses (<tt class="docutils literal">codDocReembolso</tt>
+<tt class="docutils literal">41</tt>) on customer invoices and purchase settlements.</p>
+<p>Posted documents on SRI-enabled journals are validated against the SRI
+XSD schemas, signed with a <tt class="docutils literal">.p12</tt> certificate, and sent to the SRI
+reception and authorization SOAP web services. After authorization, the
+module generates the RIDE PDF from the signed XML, emails the authorized
+XML and RIDE to the partner, and allows SRI managers to record documents
+voided in the SRI portal.</p>
+<p>Accounting managers can also export the monthly Anexo Transaccional
+Simplificado (<tt class="docutils literal">ATmmaaaa.zip</tt>) validated against <tt class="docutils literal">ats.xsd</tt>, and
+calculate working drafts of SRI tax forms 104 (VAT) and 103 (income tax
+withholdings) with ATS cross-checking and PDF or XLSX export.</p>
+<p><strong>Table of contents</strong></p>
+<div class="contents local topic" id="contents">
+<ul class="simple">
+<li><a class="reference internal" href="#installation" id="toc-entry-1">Installation</a></li>
+<li><a class="reference internal" href="#configuration" id="toc-entry-2">Configuration</a><ul>
+<li><a class="reference internal" href="#access-rights" id="toc-entry-3">Access rights</a></li>
+<li><a class="reference internal" href="#company-and-tax-rounding" id="toc-entry-4">Company and tax rounding</a></li>
+<li><a class="reference internal" href="#sri-settings" id="toc-entry-5">SRI settings</a></li>
+<li><a class="reference internal" href="#signing-certificate" id="toc-entry-6">Signing certificate</a></li>
+<li><a class="reference internal" href="#journals" id="toc-entry-7">Journals</a></li>
+<li><a class="reference internal" href="#taxes-and-partners" id="toc-entry-8">Taxes and partners</a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="#usage" id="toc-entry-9">Usage</a><ul>
+<li><a class="reference internal" href="#invoices-credit-notes-debit-notes-and-purchase-settlements" id="toc-entry-10">Invoices, credit notes, debit notes and purchase settlements</a></li>
+<li><a class="reference internal" href="#reimbursed-expenses" id="toc-entry-11">Reimbursed expenses</a></li>
+<li><a class="reference internal" href="#withholdings" id="toc-entry-12">Withholdings</a></li>
+<li><a class="reference internal" href="#voiding-authorized-documents" id="toc-entry-13">Voiding authorized documents</a></li>
+<li><a class="reference internal" href="#exporting-the-ats" id="toc-entry-14">Exporting the ATS</a></li>
+<li><a class="reference internal" href="#sri-tax-forms-104-and-103" id="toc-entry-15">SRI tax forms 104 and 103</a></li>
+<li><a class="reference internal" href="#what-the-module-refuses" id="toc-entry-16">What the module refuses</a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="#known-issues-roadmap" id="toc-entry-17">Known issues / Roadmap</a></li>
+<li><a class="reference internal" href="#bug-tracker" id="toc-entry-18">Bug Tracker</a></li>
+<li><a class="reference internal" href="#credits" id="toc-entry-19">Credits</a><ul>
+<li><a class="reference internal" href="#authors" id="toc-entry-20">Authors</a></li>
+<li><a class="reference internal" href="#contributors" id="toc-entry-21">Contributors</a></li>
+<li><a class="reference internal" href="#other-credits" id="toc-entry-22">Other credits</a></li>
+<li><a class="reference internal" href="#maintainers" id="toc-entry-23">Maintainers</a></li>
+</ul>
+</li>
+</ul>
+</div>
+<div class="section" id="installation">
+<h2><a class="toc-backref" href="#toc-entry-1">Installation</a></h2>
+<p>This module depends on the Odoo modules <tt class="docutils literal">l10n_ec</tt>, <tt class="docutils literal">account</tt>, and
+<tt class="docutils literal">mail</tt>, and on the Python packages <tt class="docutils literal">lxml</tt>, <tt class="docutils literal">xlsxwriter</tt>, and
+<tt class="docutils literal">sri_ec</tt>.</p>
+<p>Install the Python dependencies, including the <tt class="docutils literal">sri_ec</tt> package in
+<tt class="docutils literal">core/</tt>, from the repository root before installing the module:</p>
+<pre class="code bash literal-block">
+pip<span class="w"> </span>install<span class="w"> </span>-r<span class="w"> </span>requirements.txt
+</pre>
+<p><tt class="docutils literal">sri_ec</tt> requires Python 3.9 or later and installs
+<tt class="docutils literal"><span class="pre">cryptography&gt;=42</span></tt> and <tt class="docutils literal">requests</tt>.</p>
+<p>Before uploading a <tt class="docutils literal">.p12</tt> signing certificate, configure the master
+encryption keyring on the Odoo server using one of these environment
+variables:</p>
+<ul class="simple">
+<li><tt class="docutils literal">SRI_EC_MASTER_KEY</tt>: keyring content directly in the environment.</li>
+<li><tt class="docutils literal">SRI_EC_MASTER_KEY_FILE</tt>: path to a UTF-8 file readable only by its
+owner (mode <tt class="docutils literal">0600</tt> or <tt class="docutils literal">0400</tt>).</li>
+</ul>
+<p>Each non-empty line (ignoring lines starting with <tt class="docutils literal">#</tt>) has the format
+<tt class="docutils literal"><span class="pre">&lt;version&gt;:&lt;secret&gt;</span></tt>:</p>
+<ul class="simple">
+<li><tt class="docutils literal">&lt;version&gt;</tt>: 1 to 16 ASCII letters, digits, <tt class="docutils literal">-</tt>, or <tt class="docutils literal">_</tt>.</li>
+<li><tt class="docutils literal">&lt;secret&gt;</tt>: at least 32 characters.</li>
+<li>The last line is the active version used for new encryptions. Keep
+older lines in the keyring until all certificates have been rotated.</li>
+</ul>
+<p>To change the HTTP timeout for SRI SOAP calls (default 30 seconds), set
+the <tt class="docutils literal">l10n_ec_sri.timeout</tt> system parameter.</p>
+</div>
+<div class="section" id="configuration">
+<h2><a class="toc-backref" href="#toc-entry-2">Configuration</a></h2>
+<div class="section" id="access-rights">
+<h3><a class="toc-backref" href="#toc-entry-3">Access rights</a></h3>
+<ul class="simple">
+<li>Assign <strong>SRI Manager</strong> (under <strong>Ecuador SRI</strong> in user settings;
+implied by system administrators) to users who configure SRI settings,
+manage certificates, rotate certificate encryption, update withholding
+rates, or mark documents as voided.</li>
+<li>Invoicing users can issue SRI documents, read SRI documents and
+messages, and manage reimbursed documents on draft invoices.</li>
+<li>Accounting managers can export the ATS and calculate or edit SRI tax
+forms.</li>
+</ul>
+</div>
+<div class="section" id="company-and-tax-rounding">
+<h3><a class="toc-backref" href="#toc-entry-4">Company and tax rounding</a></h3>
+<ul class="simple">
+<li>Set the company’s 13-digit RUC (ending in <tt class="docutils literal">001</tt> for ATS export) and
+street address on the company record.</li>
+<li>Set the company tax rounding method to <strong>Round per Line</strong> so Odoo
+totals match SRI per-line totals.</li>
+</ul>
+</div>
+<div class="section" id="sri-settings">
+<h3><a class="toc-backref" href="#toc-entry-5">SRI settings</a></h3>
+<p>Go to <strong>Invoicing &gt; Configuration &gt; Settings</strong> and open the <strong>Ecuador
+SRI</strong> section (visible when the company country is Ecuador):</p>
+<ul class="simple">
+<li>Set <strong>SRI Environment</strong> to <strong>Testing (celcer)</strong>
+(<tt class="docutils literal"><span class="pre">https://celcer.sri.gob.ec</span></tt>) or <strong>Production</strong>
+(<tt class="docutils literal"><span class="pre">https://cel.sri.gob.ec</span></tt>).</li>
+<li>Fill the fields under <strong>Issuer legends</strong>: <strong>Trade Name</strong>, <strong>Provider
+RUC</strong> (13 digits), <strong>Required to Keep Accounting</strong>, <strong>Special Taxpayer
+Number</strong> (3 to 13 characters), <strong>Withholding Agent Resolution</strong>
+(digits only, up to 8 characters), <strong>Large Taxpayer Resolution</strong>, and
+<strong>RIMPE Regime</strong> (<strong>Not RIMPE</strong>, <strong>Emprendedor</strong>, or <strong>Negocio
+Popular</strong>).</li>
+<li>Under <strong>Email authorized documents</strong>, keep <strong>Email Authorized
+Documents</strong> enabled to email the authorized XML and RIDE PDF to the
+partner, and select <strong>Authorized Document Email</strong> (default: <strong>SRI:
+authorized electronic document</strong>).</li>
+<li>Under <strong>Development endpoints</strong>, leave <strong>SRI Endpoint Override</strong> empty
+and <strong>Use SRI Simulator (development)</strong> unticked to connect to the
+official SRI. When testing against a simulator, set <strong>SRI Endpoint
+Override</strong> or tick <strong>Use SRI Simulator (development)</strong> with
+<tt class="docutils literal">SRI_FAKE_URL</tt> set in the server environment while <strong>SRI
+Environment</strong> is <strong>Testing (celcer)</strong>.</li>
+</ul>
+</div>
+<div class="section" id="signing-certificate">
+<h3><a class="toc-backref" href="#toc-entry-6">Signing certificate</a></h3>
+<p>Go to <strong>Invoicing &gt; Configuration &gt; SRI Ecuador &gt; Certificates</strong> (or
+click <strong>Manage certificates</strong> in Settings):</p>
+<ul class="simple">
+<li>Create a certificate record, set <strong>Name</strong>, upload <strong>File (.p12)</strong>,
+enter <strong>Certificate Password</strong>, and keep <strong>Active Certificate</strong>
+ticked.</li>
+<li>Only one certificate can be active per company. Activating a
+certificate deactivates the previous one.</li>
+<li>Both <strong>File (.p12)</strong> and <strong>Certificate Password</strong> are write-only and
+stored encrypted.</li>
+<li>After adding a new version line to the master keyring, click <strong>Rotate
+certificate password encryption</strong> on the certificate form (or from the
+list action menu) to re-encrypt stored secrets with the current key
+version.</li>
+<li>The daily scheduled action <strong>SRI: certificate expiry reminders</strong>
+notifies SRI managers at 60, 30, and 7 days before expiry and once the
+certificate expires.</li>
+</ul>
+</div>
+<div class="section" id="journals">
+<h3><a class="toc-backref" href="#toc-entry-7">Journals</a></h3>
+<p>Go to <strong>Invoicing &gt; Configuration &gt; Journals</strong>:</p>
+<ul class="simple">
+<li>Sales journals: tick <strong>Electronic Invoicing (SRI)</strong> and set the
+3-digit emission entity, 3-digit emission point, and emission address.
+Journals without <strong>Electronic Invoicing (SRI)</strong> never create SRI
+documents.</li>
+<li>Purchase journals for purchase settlements (type <tt class="docutils literal">03</tt>): tick
+<strong>Electronic Invoicing (SRI)</strong> and set a dedicated 3-digit emission
+entity, 3-digit emission point, and emission address. Regular vendor
+bills posted in the same journal are not sent to the SRI.</li>
+<li>Withholding journals: create a dedicated miscellaneous journal (for
+example, <tt class="docutils literal">Retenciones</tt>), tick <strong>Electronic Invoicing (SRI)</strong>, and
+set its 3-digit emission entity and 3-digit emission point. The
+journal cannot contain posted non-withholding entries and cannot be
+the company’s exchange difference, cash basis, opening balance, or
+default miscellaneous journal.</li>
+</ul>
+</div>
+<div class="section" id="taxes-and-partners">
+<h3><a class="toc-backref" href="#toc-entry-8">Taxes and partners</a></h3>
+<p>Go to <strong>Invoicing &gt; Configuration &gt; Taxes</strong>:</p>
+<ul class="simple">
+<li>IVA percentage codes come from the tax group type. Set <strong>SRI
+Percentage Code</strong> to override it (<tt class="docutils literal">6</tt> no objeto, <tt class="docutils literal">7</tt> exento, <tt class="docutils literal">8</tt>
+diferenciado).</li>
+<li>Set <strong>SRI ICE Code</strong> (4 characters) on ICE taxes.</li>
+<li>Income tax withholding codes use the tax ATS code; VAT withholding
+codes come from the tax percentage.</li>
+<li>In <strong>Invoicing &gt; Configuration &gt; Settings</strong> (<strong>Ecuador SRI</strong> section),
+click <strong>Update withholding rates from SRI table</strong> to align unused
+income withholding taxes and their names with the verified SRI rate
+table. Taxes already used on posted entries are not changed and are
+listed in a warning notification so an accountant can archive and
+duplicate each one with the SRI rate.</li>
+<li>On supplier records, tick <strong>Related Party (SRI)</strong> when applicable for
+withholdings.</li>
+</ul>
+</div>
+</div>
+<div class="section" id="usage">
+<h2><a class="toc-backref" href="#toc-entry-9">Usage</a></h2>
+<div class="section" id="invoices-credit-notes-debit-notes-and-purchase-settlements">
+<h3><a class="toc-backref" href="#toc-entry-10">Invoices, credit notes, debit notes and purchase settlements</a></h3>
+<ul class="simple">
+<li>Posting a customer invoice (<tt class="docutils literal">01</tt>), credit note (<tt class="docutils literal">04</tt>), or debit
+note (<tt class="docutils literal">05</tt>) in an SRI-enabled sales journal builds the XML,
+validates it against the XSD, signs it, and triggers the scheduled
+action <strong>SRI: send and authorize documents</strong> (runs every 5 minutes).</li>
+<li>Posting a vendor bill of document type <strong>Settlement of purchase of
+goods or provision of services</strong> (<tt class="docutils literal">03</tt>) in an SRI-enabled purchase
+journal issues it to the SRI under the journal series
+(<tt class="docutils literal">LiqCo <span class="pre">001-004-000000001</span></tt>). Only IVA taxes are allowed, and the
+supplier must have an identification (final consumer is refused).</li>
+<li>Header buttons on the move form:<ul>
+<li><strong>Send to SRI</strong>: sends a signed document immediately.</li>
+<li><strong>Check authorization</strong>: queries the SRI when the status is
+<strong>Received by the SRI</strong>, <strong>Waiting for the SRI</strong>, or <strong>Connection
+problem</strong>.</li>
+<li><strong>Retry</strong>: re-signs and resends a posted document in <strong>Returned
+(DEVUELTA)</strong> or <strong>Not authorized</strong> status while keeping the original
+access key.</li>
+<li><strong>Download XML</strong>: downloads the authorized XML (or the signed XML
+before authorization).</li>
+<li><strong>Regenerate RIDE</strong>: renders the RIDE PDF again for an authorized
+document and resets automatic retries. If PDF rendering fails after
+authorization, the document stays authorized and the scheduled
+action retries up to 5 times. The partner email is sent once the PDF
+exists.</li>
+<li><strong>Mark as voided in SRI</strong>: opens the voiding wizard for SRI managers
+on authorized documents.</li>
+</ul>
+</li>
+<li>Use the <strong>SRI Rejected</strong>, <strong>SRI Voided</strong>, and <strong>SRI Pending</strong> search
+filters on invoices, or open <strong>Invoicing &gt; Configuration &gt; SRI Ecuador
+&gt; SRI Documents</strong> to review all documents and SRI messages.</li>
+</ul>
+</div>
+<div class="section" id="reimbursed-expenses">
+<h3><a class="toc-backref" href="#toc-entry-11">Reimbursed expenses</a></h3>
+<ul class="simple">
+<li>On a draft customer invoice or purchase settlement, open the
+<strong>Reimbursements</strong> tab and add each supplier document paid on behalf
+of the customer.</li>
+<li>Fill <strong>Supplier ID Type</strong>, <strong>Supplier ID</strong>, <strong>Supplier Type</strong>,
+<strong>Payment Country</strong> (default <tt class="docutils literal">593</tt>), <strong>Document Type</strong>, <strong>Number</strong>
+(establishment, emission point, sequential), <strong>Issue Date</strong>,
+<strong>Authorization No.</strong>, and at least one tax line (<strong>Tax</strong>, <strong>Base</strong>,
+<strong>Tax Amount</strong>).</li>
+<li><strong>Tax Amount</strong> is computed from <strong>Base</strong> and <strong>Tax</strong> and can be edited
+manually to match the supplier document.</li>
+<li>When at least one row is present, the XML carries <tt class="docutils literal">codDocReembolso</tt>
+<tt class="docutils literal">41</tt> and the reimbursement totals, and the RIDE prints the
+reimbursed documents.</li>
+</ul>
+</div>
+<div class="section" id="withholdings">
+<h3><a class="toc-backref" href="#toc-entry-12">Withholdings</a></h3>
+<ul class="simple">
+<li>Open a posted vendor bill and click <strong>Withholding</strong> to open the
+<strong>Withholding (retención)</strong> wizard.</li>
+<li>Select <strong>Withholding Journal</strong>, <strong>Withholding Date</strong>, <strong>Support Type</strong>
+(default <tt class="docutils literal">01</tt>), and optional <strong>Supporting Authorization No.</strong> (10,
+37, or 49 digits; prefilled from the bill’s <strong>ATS</strong> tab or from an
+authorized purchase settlement).</li>
+<li>For each bill line, choose <strong>Income Tax Withholding</strong> and/or <strong>VAT
+Withholding</strong>. Rows with the same tax and account are summed and
+rounded half up.</li>
+<li>Click <strong>Issue Withholding</strong> to create and post a miscellaneous entry
+numbered <tt class="docutils literal">Ret <span class="pre">001-002-000000001</span></tt>. The entry debits the bill’s
+payable account, credits each withholding liability account with its
+report tags, reconciles the payable with the bill, and creates the SRI
+document.</li>
+<li>View issued withholdings under <strong>Invoicing &gt; Vendors &gt; Withholdings
+(SRI)</strong> or via the <strong>Withholdings</strong> smart button on the bill.</li>
+<li>A bill can have one active withholding. Resetting a rejected
+withholding to draft undoes the reconciliation; reposting restores it
+and keeps the number and access key.</li>
+</ul>
+</div>
+<div class="section" id="voiding-authorized-documents">
+<h3><a class="toc-backref" href="#toc-entry-13">Voiding authorized documents</a></h3>
+<ul class="simple">
+<li>Void the document in the SRI portal first, then click <strong>Mark as voided
+in SRI</strong> on the invoice, entry, or SRI document.</li>
+<li>Enter <strong>Voided On</strong> (not in the future, not before the authorization
+date) and an optional <strong>Reference or Reason</strong>, then click <strong>Mark as
+voided</strong>. Nothing is sent to the SRI.</li>
+<li>The SRI document enters the terminal state <strong>Voided in the SRI</strong>,
+keeps its access key and sequential, posts a note on both records, and
+unlocks <strong>Cancel</strong> on the move.</li>
+</ul>
+</div>
+<div class="section" id="exporting-the-ats">
+<h3><a class="toc-backref" href="#toc-entry-14">Exporting the ATS</a></h3>
+<ul class="simple">
+<li>Open <strong>Invoicing &gt; Reporting &gt; Export ATS</strong>.</li>
+<li>Choose <strong>Company</strong>, <strong>Year</strong>, <strong>Month</strong> (default: previous month), and
+<strong>Default Payment Form</strong>, then click <strong>Generate</strong> and <strong>Download</strong> to
+get <tt class="docutils literal">ATmmaaaa.zip</tt>.</li>
+<li>On vendor bills, enter <strong>Supplier Authorization No.</strong> and <strong>Support
+Type (SRI)</strong> in the <strong>ATS</strong> tab.</li>
+<li>Sales (<tt class="docutils literal">18</tt>, <tt class="docutils literal">04</tt>, <tt class="docutils literal">05</tt>, or <tt class="docutils literal">41</tt> for reimbursements) are
+aggregated per customer, document type, and emission (<tt class="docutils literal">E</tt>
+electronic, <tt class="docutils literal">F</tt> physical), with credit notes subtracting.</li>
+<li>Purchases include posted vendor bills and purchase settlements;
+authorized withholdings fill the retention fields.</li>
+<li>Annulled records include cancelled numbered documents never authorized
+by the SRI; documents voided in the SRI portal are excluded from
+sales, purchases, and annulled records.</li>
+<li>Unauthorized electronic documents are omitted and listed under
+<strong>Review</strong>. Mapping errors block generation and list up to 25
+documents.</li>
+</ul>
+</div>
+<div class="section" id="sri-tax-forms-104-and-103">
+<h3><a class="toc-backref" href="#toc-entry-15">SRI tax forms 104 and 103</a></h3>
+<ul class="simple">
+<li>Open <strong>Invoicing &gt; Reporting &gt; SRI Tax Forms (104 / 103)</strong> and click
+<strong>Calculate a form</strong>.</li>
+<li>Choose <strong>Form</strong> (<strong>Form 104 - VAT</strong> or <strong>Form 103 - Income tax
+withholdings</strong>), <strong>Company</strong>, <strong>Year</strong>, and <strong>Month</strong> (default:
+previous month), then click <strong>Calculate</strong>.</li>
+<li>One return is stored per company, form, and month. Clicking
+<strong>Calculate</strong> again recalculates from posted documents while keeping
+typed-in manual casilleros.</li>
+<li>Use <strong>Show all casilleros</strong> and <strong>Show only the casilleros with a
+value</strong> to switch the <strong>Casilleros</strong> tab view.</li>
+<li>Edit manual casilleros in the <strong>Manual</strong> column; untick <strong>Typed in</strong>
+to restore the default value. Click the magnifying glass icon on a
+casillero or retention code row to open the contributing journal
+items.</li>
+<li>Casilleros marked <strong>To verify</strong> use formulas inferred from the form
+layout; verify them against the SRI portal before filing.</li>
+<li>Form 103 adds the <strong>By retention code</strong> tab. Both forms include the
+<strong>ATS cross-check</strong> tab (updated on <strong>Calculate</strong> or <strong>Check against
+the ATS</strong>, tolerance 0.01).</li>
+<li>Click <strong>Print PDF</strong> for a Spanish working draft or <strong>Export XLSX</strong> for
+a workbook with the form, <strong>By code</strong> (on 103), and <strong>ATS
+cross-check</strong> sheets.</li>
+</ul>
+</div>
+<div class="section" id="what-the-module-refuses">
+<h3><a class="toc-backref" href="#toc-entry-16">What the module refuses</a></h3>
+<p>Each refusal shows a message that says what to do; the Spanish text is
+in the <tt class="docutils literal">es</tt> and <tt class="docutils literal">es_EC</tt> translations.</p>
+<ul class="simple">
+<li>An authorized document cannot be reset to draft or cancelled until it
+is marked as voided, and a voided document cannot be posted or issued
+again.</li>
+<li>A document already sent to the SRI cannot be edited until the SRI
+answers.</li>
+<li>SRI documents cannot be deleted.</li>
+<li>A final consumer (<em>consumidor final</em>) invoice above USD 50 is refused.</li>
+<li>Posting without an active, unexpired signing certificate is refused.</li>
+<li>A purchase settlement accepts IVA taxes only.</li>
+<li>A withholding is refused when the bill is in a foreign currency, is
+already paid or has less open payable than the amount withheld,
+already applies withholding taxes in its lines, already has an active
+withholding, or is being withheld by another user.</li>
+<li>A withholding journal accepts only withholdings, and cannot be a
+journal the company uses for automatic entries.</li>
+<li>An income withholding tax whose rate differs from the SRI table is
+refused before a sequential is used.</li>
+</ul>
+</div>
+</div>
+<div class="section" id="known-issues-roadmap">
+<h2><a class="toc-backref" href="#toc-entry-17">Known issues / Roadmap</a></h2>
+<ul class="simple">
+<li>Automated tests run only against a simulated SRI. End-to-end document
+issuance, authorization, and ATS upload have not been verified against
+the official SRI production or testing servers. The rate table covers
+only 11 income withholding codes (<tt class="docutils literal">303</tt>, <tt class="docutils literal">307</tt>, <tt class="docutils literal">308</tt>, <tt class="docutils literal">309</tt>,
+<tt class="docutils literal">310</tt>, <tt class="docutils literal">311</tt>, <tt class="docutils literal">312</tt>, <tt class="docutils literal">319</tt>, <tt class="docutils literal">322</tt>, <tt class="docutils literal">3440</tt>, <tt class="docutils literal">346</tt>).</li>
+<li>Income withholding codes outside that 11-code table (<tt class="docutils literal">304</tt>, <tt class="docutils literal">320</tt>,
+<tt class="docutils literal">323</tt>, <tt class="docutils literal">343</tt>, <tt class="docutils literal">344</tt>, and others) are not rate-checked before
+sending.</li>
+<li>The bundled document XSD files (<tt class="docutils literal">factura_V1.0.0.xsd</tt>,
+<tt class="docutils literal">factura_V1.1.0.xsd</tt>, <tt class="docutils literal">NotaCredito_V1.1.0.xsd</tt>,
+<tt class="docutils literal">NotaDebito_V1.0.0.xsd</tt>, <tt class="docutils literal">ComprobanteRetencion_V2.0.0.xsd</tt>,
+<tt class="docutils literal">LiquidacionCompra_V1.1.0.xsd</tt>) have not been diffed against the
+copies on the SRI portal (<tt class="docutils literal">ats.xsd</tt> was fetched from the SRI; see
+<tt class="docutils literal">core/src/sri_ec/xsd/SOURCES.md</tt>).</li>
+<li>Withholding XML blocks for dividends, banana boxes, and reimbursements
+are not supported.</li>
+<li>Withholdings cannot be issued for foreign-currency vendor bills
+because SRI documents are issued in USD.</li>
+<li>Voiding records a portal voiding locally. It does not contact the SRI,
+enforces no SRI voiding deadlines or exceptions, and does not map an
+SRI <tt class="docutils literal">ANULADO</tt> authorization answer to <strong>Voided in the SRI</strong>.</li>
+<li>ATS export does not cover reimbursement purchases (document types
+<tt class="docutils literal">41</tt>, <tt class="docutils literal">47</tt>, <tt class="docutils literal">48</tt>; omitted with a warning), payments to
+non-residents (every purchase is reported as a resident payment),
+customer withholdings (<tt class="docutils literal">valorRetIva</tt> and <tt class="docutils literal">valorRetRenta</tt> are
+<tt class="docutils literal">0.00</tt>), compensations, exports, or credit-card and financial
+sections.</li>
+<li>Tax forms 104 and 103 are working drafts, not filed declarations.
+Miscellaneous entries with tax tags are excluded and counted in a
+warning. Payments abroad and casilleros absent from the ATS are not
+compared in the ATS cross-check. Retention code <tt class="docutils literal">323O</tt> maps to
+casillero <tt class="docutils literal">3230</tt> (0 %, base only); any withheld amount on it is
+reported in a warning and omitted from the withheld total. Totals
+marked <strong>To verify</strong> use formulas inferred from the form layout.</li>
+</ul>
+</div>
+<div class="section" id="bug-tracker">
+<h2><a class="toc-backref" href="#toc-entry-18">Bug Tracker</a></h2>
+<p>Bugs are tracked on <a class="reference external" href="https://github.com/chri5bot/l10n-ecuador-sri/issues">GitHub Issues</a>.
+In case of trouble, please check there if your issue has already been reported.
+If you spotted it first, help us to smash it by providing a detailed and welcomed
+<a class="reference external" href="https://github.com/chri5bot/l10n-ecuador-sri/issues/new?body=module:%20l10n_ec_sri%0Aversion:%2019.0%0A%0A**Steps%20to%20reproduce**%0A-%20...%0A%0A**Current%20behavior**%0A%0A**Expected%20behavior**">feedback</a>.</p>
+<p>Do not contact contributors directly about support or help with technical issues.</p>
+</div>
+<div class="section" id="credits">
+<h2><a class="toc-backref" href="#toc-entry-19">Credits</a></h2>
+<div class="section" id="authors">
+<h3><a class="toc-backref" href="#toc-entry-20">Authors</a></h3>
+<ul class="simple">
+<li>Christian Patricio Torres Ávila</li>
+</ul>
+</div>
+<div class="section" id="contributors">
+<h3><a class="toc-backref" href="#toc-entry-21">Contributors</a></h3>
+<ul class="simple">
+<li>Christian Patricio Torres Ávila</li>
+</ul>
+</div>
+<div class="section" id="other-credits">
+<h3><a class="toc-backref" href="#toc-entry-22">Other credits</a></h3>
+<p>The SRI XML schemas bundled with the <tt class="docutils literal">sri_ec</tt> core and the list of tax
+support codes (<tt class="docutils literal">codSustento</tt>) come from
+<a class="reference external" href="https://github.com/OCA/l10n-ecuador">OCA/l10n-ecuador</a> (AGPL-3.0).
+<tt class="docutils literal">docs/CREDITS.md</tt> in the repository lists the files.</p>
+</div>
+<div class="section" id="maintainers">
+<h3><a class="toc-backref" href="#toc-entry-23">Maintainers</a></h3>
+<p>Current maintainer:</p>
+<p><a class="reference external image-reference" href="https://github.com/chri5bot"><img alt="chri5bot" src="https://github.com/chri5bot.png?size=40px" /></a></p>
+<p>This module is part of the <a class="reference external" href="https://github.com/chri5bot/l10n-ecuador-sri/tree/19.0/l10n_ec_sri">chri5bot/l10n-ecuador-sri</a> project on GitHub.</p>
+<p>You are welcome to contribute.</p>
+</div>
+</div>
+</div>
+</div>
+</body>
+</html>

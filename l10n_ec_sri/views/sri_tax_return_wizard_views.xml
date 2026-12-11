@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<odoo>
+    <record id="view_sri_tax_return_wizard_form" model="ir.ui.view">
+        <field name="name">l10n_ec.sri.tax.return.wizard.form</field>
+        <field name="model">l10n_ec.sri.tax.return.wizard</field>
+        <field name="arch" type="xml">
+            <form>
+                <div class="alert alert-info" role="alert">
+                    <span
+                    >The form is calculated from the posted invoices, credit notes, vendor bills and withholdings of the month, and checked against the ATS of the same month. It is a working draft to compare with the SRI portal, not a filed declaration.</span>
+                </div>
+                <group>
+                    <field name="form" />
+                    <field name="company_id" groups="base.group_multi_company" />
+                    <field name="year" />
+                    <field name="month" />
+                </group>
+                <footer>
+                    <button
+                        name="action_compute"
+                        type="object"
+                        string="Calculate"
+                        class="btn-primary"
+                        data-hotkey="q"
+                    />
+                    <button string="Close" special="cancel" data-hotkey="x" />
+                </footer>
+            </form>
+        </field>
+    </record>
+
+    <record id="action_sri_tax_return_wizard" model="ir.actions.act_window">
+        <field name="name">Calculate an SRI Tax Form</field>
+        <field name="res_model">l10n_ec.sri.tax.return.wizard</field>
+        <field name="view_mode">form</field>
+        <field name="target">new</field>
+    </record>
+</odoo>

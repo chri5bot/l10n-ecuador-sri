@@ -1,0 +1,23 @@
+{
+    "name": "Ecuador Bank Payment Files",
+    "summary": "Export supplier payments as the CM SHORT bank file (Pichincha, Internacional, BGR)",
+    "version": "19.0.1.0.0",
+    "development_status": "Beta",
+    "category": "Accounting/Localizations/Payment",
+    "website": "https://github.com/chri5bot/l10n-ecuador-sri",
+    "author": "Christian Patricio Torres Ávila",
+    "maintainers": ["chri5bot"],
+    "license": "AGPL-3",
+    "depends": ["account", "l10n_ec"],
+    "external_dependencies": {"python": ["sri_ec"]},
+    "data": [
+        "security/security.xml",
+        "security/ir.model.access.csv",
+        "data/res_bank_data.xml",
+        "views/res_bank_views.xml",
+        "views/account_payment_views.xml",
+        "wizard/bank_export_wizard_views.xml",
+    ],
+    "installable": True,
+    "application": False,
+}

@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<notaCredito id="comprobante" version="1.1.0">
+  <infoTributaria>
+    <ambiente>1</ambiente>
+    <tipoEmision>1</tipoEmision>
+    <razonSocial>Empresa de Pruebas S.A.</razonSocial>
+    <nombreComercial>Empresa Pruebas</nombreComercial>
+    <ruc>1799000012001</ruc>
+    <claveAcceso>1210202604179900001200110010020000000041234567811</claveAcceso>
+    <codDoc>04</codDoc>
+    <estab>001</estab>
+    <ptoEmi>002</ptoEmi>
+    <secuencial>000000004</secuencial>
+    <dirMatriz>Calle Falsa 123 y Av. Perú, Quito</dirMatriz>
+    <agenteRetencion>1</agenteRetencion>
+    <contribuyenteRimpe>CONTRIBUYENTE RÉGIMEN RIMPE</contribuyenteRimpe>
+  </infoTributaria>
+  <infoNotaCredito>
+    <fechaEmision>12/10/2026</fechaEmision>
+    <dirEstablecimiento>Calle Inventada S/N y Calle Falsa</dirEstablecimiento>
+    <tipoIdentificacionComprador>04</tipoIdentificacionComprador>
+    <razonSocialComprador>PRUEBAS SERVICIO DE RENTAS INTERNAS</razonSocialComprador>
+    <identificacionComprador>1700000019001</identificacionComprador>
+    <contribuyenteEspecial>5368</contribuyenteEspecial>
+    <obligadoContabilidad>SI</obligadoContabilidad>
+    <codDocModificado>01</codDocModificado>
+    <numDocModificado>001-002-000000015</numDocModificado>
+    <fechaEmisionDocSustento>10/10/2026</fechaEmisionDocSustento>
+    <totalSinImpuestos>450.00</totalSinImpuestos>
+    <valorModificacion>517.50</valorModificacion>
+    <moneda>DOLAR</moneda>
+    <totalConImpuestos>
+      <totalImpuesto>
+        <codigo>2</codigo>
+        <codigoPorcentaje>4</codigoPorcentaje>
+        <baseImponible>450.00</baseImponible>
+        <valor>67.50</valor>
+      </totalImpuesto>
+    </totalConImpuestos>
+    <motivo>Devolución de mercadería</motivo>
+  </infoNotaCredito>
+  <detalles>
+    <detalle>
+      <codigoInterno>LAP-14</codigoInterno>
+      <codigoAdicional>7861234567890</codigoAdicional>
+      <descripcion>Laptop 14" Pro</descripcion>
+      <cantidad>1.00</cantidad>
+      <precioUnitario>450.00</precioUnitario>
+      <descuento>0.00</descuento>
+      <precioTotalSinImpuesto>450.00</precioTotalSinImpuesto>
+      <impuestos>
+        <impuesto>
+          <codigo>2</codigo>
+          <codigoPorcentaje>4</codigoPorcentaje>
+          <tarifa>15.00</tarifa>
+          <baseImponible>450.00</baseImponible>
+          <valor>67.50</valor>
+        </impuesto>
+      </impuestos>
+    </detalle>
+  </detalles>
+  <infoAdicional>
+    <campoAdicional nombre="Email">compras@example.com</campoAdicional>
+    <campoAdicional nombre="RUC Proveedor">1790012345001</campoAdicional>
+  </infoAdicional>
+</notaCredito>

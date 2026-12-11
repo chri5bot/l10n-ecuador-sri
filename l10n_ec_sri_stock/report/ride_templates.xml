@@ -1,0 +1,155 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<odoo>
+    <template id="report_ride_dispatch">
+        <t t-call="l10n_ec_sri.report_ride" />
+    </template>
+
+    <!-- The captions are fixed by the SRI (Ficha técnica, Anexo 3): Spanish on purpose.
+         A guía has no buyer block, prices or totals. -->
+    <template id="report_ride_guia" inherit_id="l10n_ec_sri.report_ride">
+        <xpath expr="//div[hasclass('ride-party')]" position="attributes">
+            <attribute name="t-if">not r['dispatch']</attribute>
+        </xpath>
+        <xpath expr="//div[hasclass('ride-party')]" position="after">
+            <t t-if="r['dispatch']" t-translation="off">
+                <div class="box" style="margin-top: 6px;">
+                    <table>
+                        <tr>
+                            <td>
+                                <strong>Identificación (Transportista):</strong>
+                                <span t-out="r['buyer']['identification']" />
+                            </td>
+                            <td>
+                                <strong>Razón Social / Nombres y Apellidos:</strong>
+                                <span t-out="r['buyer']['name']" />
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>
+                                <strong>Placa:</strong>
+                                <span t-out="r['dispatch']['plate']" />
+                            </td>
+                            <td>
+                                <strong>Punto de partida:</strong>
+                                <span t-out="r['dispatch']['departure_address']" />
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>
+                                <strong>Fecha inicio Transporte:</strong>
+                                <span t-out="r['dispatch']['start']" />
+                            </td>
+                            <td>
+                                <strong>Fecha fin Transporte:</strong>
+                                <span t-out="r['dispatch']['end']" />
+                            </td>
+                        </tr>
+                        <tr t-if="r['dispatch']['carrier_rise']">
+                            <td colspan="2">
+                                <span t-out="r['dispatch']['carrier_rise']" />
+                            </td>
+                        </tr>
+                    </table>
+                </div>
+                <div
+                    class="box"
+                    style="margin-top: 6px;"
+                    t-foreach="r['dispatch']['recipients']"
+                    t-as="recipient"
+                >
+                    <table>
+                        <tr t-if="recipient['support']">
+                            <td>
+                                <strong>Comprobante de venta:</strong>
+                                <span t-out="recipient['support']['type']" />
+                                <span t-out="recipient['support']['number']" />
+                            </td>
+                            <td>
+                                <strong>Fecha de emisión:</strong>
+                                <span t-out="recipient['support']['date']" />
+                            </td>
+                        </tr>
+                        <tr
+                            t-if="recipient['support'] and recipient['support']['authorization']"
+                        >
+                            <td colspan="2">
+                                <strong>Número de autorización:</strong>
+                                <span t-out="recipient['support']['authorization']" />
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>
+                                <strong>Motivo traslado:</strong>
+                                <span t-out="recipient['reason']" />
+                            </td>
+                            <td t-if="recipient['route']">
+                                <strong>Ruta:</strong>
+                                <span t-out="recipient['route']" />
+                            </td>
+                        </tr>
+                        <tr t-if="recipient['customs_document']">
+                            <td colspan="2">
+                                <strong>DAU:</strong>
+                                <span t-out="recipient['customs_document']" />
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>
+                                <strong>Identificación (Destinatario):</strong>
+                                <span t-out="recipient['identification']" />
+                            </td>
+                            <td>
+                                <strong>Razón Social / Nombres y Apellidos:</strong>
+                                <span t-out="recipient['name']" />
+                            </td>
+                        </tr>
+                        <tr>
+                            <td colspan="2">
+                                <strong>Destino (Punto de llegada):</strong>
+                                <span t-out="recipient['address']" />
+                            </td>
+                        </tr>
+                        <tr t-if="recipient['destination_establishment']">
+                            <td colspan="2">
+                                <strong>Código establecimiento destino:</strong>
+                                <span t-out="recipient['destination_establishment']" />
+                            </td>
+                        </tr>
+                    </table>
+                    <table class="grid" style="margin-top: 6px;">
+                        <thead>
+                            <tr>
+                                <th>Cantidad</th>
+                                <th>Descripción</th>
+                                <th>Código Principal</th>
+                                <th>Código Auxiliar</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr t-foreach="recipient['lines']" t-as="line">
+                                <td class="num" t-out="line['quantity']" />
+                                <td>
+                                    <span t-out="line['description']" />
+                                    <div
+                                        class="small"
+                                        t-foreach="line['details']"
+                                        t-as="detail"
+                                    >
+                                        <span t-out="detail[0]" />: <span
+                                        t-out="detail[1]"
+                                    />
+                                    </div>
+                                </td>
+                                <td t-out="line['code']" />
+                                <td t-out="line['additional_code']" />
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </t>
+        </xpath>
+        <xpath expr="//td[hasclass('ride-totals')]" position="attributes">
+            <attribute name="t-if">not r['dispatch']</attribute>
+        </xpath>
+    </template>
+</odoo>

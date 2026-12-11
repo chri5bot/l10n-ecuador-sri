@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<odoo>
+    <menuitem
+        id="menu_l10n_ec_sri_received"
+        name="Received Vouchers (SRI)"
+        parent="account.menu_finance_payables"
+        action="action_sri_received_document"
+        groups="account.group_account_invoice"
+        sequence="91"
+    />
+    <menuitem
+        id="menu_l10n_ec_sri_received_import"
+        name="Import Supplier Vouchers"
+        parent="account.menu_finance_payables"
+        action="action_sri_received_import_wizard"
+        groups="account.group_account_invoice"
+        sequence="92"
+    />
+</odoo>

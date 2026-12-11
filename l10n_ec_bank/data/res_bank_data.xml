@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<odoo noupdate="1">
+    <!-- Codes of pichincha-codigos-bancos.pdf for the banks l10n_ec ships; users edit them. -->
+    <record id="l10n_ec.bank_2" model="res.bank">
+        <field name="l10n_ec_ifi_code">10</field>
+        <field name="l10n_ec_payment_format">pichincha</field>
+    </record>
+    <record id="l10n_ec.bank_3" model="res.bank">
+        <field name="l10n_ec_ifi_code">17</field>
+    </record>
+    <record id="l10n_ec.bank_7" model="res.bank">
+        <field name="l10n_ec_ifi_code">30</field>
+    </record>
+    <record id="l10n_ec.bank_8" model="res.bank">
+        <field name="l10n_ec_ifi_code">32</field>
+        <field name="l10n_ec_payment_format">internacional</field>
+    </record>
+    <record id="l10n_ec.bank_11" model="res.bank">
+        <field name="l10n_ec_ifi_code">36</field>
+    </record>
+    <record id="l10n_ec.bank_12" model="res.bank">
+        <field name="l10n_ec_ifi_code">37</field>
+    </record>
+    <record id="l10n_ec.bank_14" model="res.bank">
+        <field name="l10n_ec_ifi_code">42</field>
+        <field name="l10n_ec_payment_format">bgr</field>
+    </record>
+</odoo>

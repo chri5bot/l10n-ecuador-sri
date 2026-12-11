@@ -1,0 +1,22 @@
+{
+    "name": "Ecuador Supercias Financial Statements",
+    "summary": "Annual ESF and ERI TXT files for the Superintendencia de Compañías portal",
+    "version": "19.0.1.0.0",
+    "development_status": "Beta",
+    "category": "Accounting/Localizations/Reporting",
+    "website": "https://github.com/chri5bot/l10n-ecuador-sri",
+    "author": "Christian Patricio Torres Ávila",
+    "maintainers": ["chri5bot"],
+    "license": "AGPL-3",
+    "depends": ["account", "l10n_ec"],
+    "external_dependencies": {"python": ["sri_ec"]},
+    "data": [
+        "security/security.xml",
+        "security/ir.model.access.csv",
+        "views/account_account_views.xml",
+        "views/supercias_statement_views.xml",
+        "views/menus.xml",
+    ],
+    "installable": True,
+    "application": False,
+}

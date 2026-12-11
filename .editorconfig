@@ -1,0 +1,19 @@
+root = true
+
+[*.{css,js,json,md,py,rst,toml,xml,yaml,yml,sh}]
+charset = utf-8
+end_of_line = lf
+indent_size = 4
+indent_style = space
+insert_final_newline = true
+trim_trailing_whitespace = true
+
+[*.{json,yml,yaml,rst,md,toml}]
+indent_size = 2
+
+# Generated or copied verbatim
+[{*/static/description/index.html,*/README.rst,core/src/sri_ec/xsd/*,core/tests/fixtures/**}]
+charset = unset
+end_of_line = unset
+insert_final_newline = false
+trim_trailing_whitespace = false

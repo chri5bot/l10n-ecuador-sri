@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<odoo>
+    <record id="view_picking_type_form_l10n_ec_sri" model="ir.ui.view">
+        <field name="name">stock.picking.type.form.l10n_ec_sri</field>
+        <field name="model">stock.picking.type</field>
+        <field name="inherit_id" ref="stock.view_picking_type_form" />
+        <field name="arch" type="xml">
+            <xpath expr="//group[@name='second']" position="inside">
+                <group
+                    string="Dispatch Guide (SRI)"
+                    invisible="code != 'outgoing'"
+                    name="l10n_ec_sri_dispatch"
+                >
+                    <field name="l10n_ec_sri_dispatch_enabled" />
+                    <field
+                        name="l10n_ec_sri_entity"
+                        invisible="not l10n_ec_sri_dispatch_enabled"
+                        required="l10n_ec_sri_dispatch_enabled"
+                    />
+                    <field
+                        name="l10n_ec_sri_emission"
+                        invisible="not l10n_ec_sri_dispatch_enabled"
+                        required="l10n_ec_sri_dispatch_enabled"
+                    />
+                    <field
+                        name="l10n_ec_sri_last_sequential"
+                        invisible="not l10n_ec_sri_dispatch_enabled"
+                    />
+                </group>
+            </xpath>
+        </field>
+    </record>
+</odoo>

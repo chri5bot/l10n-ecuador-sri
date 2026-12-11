@@ -1,0 +1,12 @@
+# Credits
+
+Code reused from other open-source projects is listed here, with its origin, license and
+the files that carry an attribution header.
+
+| Source                                                                                        | License              | Files                                                                                     | Notes                                                                                                              |
+| --------------------------------------------------------------------------------------------- | -------------------- | ----------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------ |
+| [OCA/l10n-ecuador](https://github.com/OCA/l10n-ecuador) 17.0, `l10n_ec_account_edi/data/xsd/` | AGPL-3.0             | the seven SRI document schemas in `core/src/sri_ec/xsd/` (unmodified)                     | Public SRI XSDs taken from OCA's copy; see `core/src/sri_ec/xsd/SOURCES.md`                                        |
+| [W3C XML Signature schema](https://www.w3.org/TR/xmldsig-core/xmldsig-core-schema.xsd)        | W3C Software License | `core/src/sri_ec/xsd/xmldsig-core-schema.xsd` (unmodified)                                | Imported by every SRI schema                                                                                       |
+| [OCA/l10n-ecuador](https://github.com/OCA/l10n-ecuador) `l10n_ec_withhold` (`TAX_SUPPORT`)    | AGPL-3.0             | `core/src/sri_ec/catalogs.py` (`SUPPORT_CODES`, codSustento 00-15)                        | Code list and wording for 00-13; the list was checked against Tabla 5 of the SRI ATS catalog, which adds 14 and 15 |
+| [SRI Anexo Transaccional (ats.xsd)](https://descargas.sri.gob.ec/download/anexos/ats/ats.xsd) | Public SRI schema    | `core/src/sri_ec/xsd/ats.xsd` (unmodified)                                                | Fetched from the SRI; see `core/src/sri_ec/xsd/SOURCES.md`                                                         |
+| [Odoo Community](https://github.com/odoo/odoo) `l10n_ec`                                      | LGPL-3.0             | `core/tests/fixtures/odoo/`, `core/tests/fixtures/supercias/*.csv` (verbatim data copies) | Used only by table-integrity tests; see the README in each fixtures folder                                         |

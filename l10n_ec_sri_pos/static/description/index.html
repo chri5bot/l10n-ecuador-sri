@@ -1,0 +1,543 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en" lang="en">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<meta name="generator" content="Docutils: https://docutils.sourceforge.io/" />
+<title>README.rst</title>
+<style type="text/css">
+
+/*
+:Author: David Goodger
+:Id: $Id: html4css1.css 9511 2024-01-13 09:50:07Z milde $
+:Copyright: This stylesheet has been placed in the public domain.
+
+Default cascading style sheet for the HTML output of Docutils.
+Despite the name, some widely supported CSS2 features are used.
+
+See https://docutils.sourceforge.io/docs/howto/html-stylesheets.html for how to
+customize this style sheet.
+*/
+
+/* used to remove borders from tables and images */
+.borderless, table.borderless td, table.borderless th {
+  border: 0 }
+
+table.borderless td, table.borderless th {
+  /* Override padding for "table.docutils td" with "! important".
+     The right padding separates the table cells. */
+  padding: 0 0.5em 0 0 ! important }
+
+.first {
+  /* Override more specific margin styles with "! important". */
+  margin-top: 0 ! important }
+
+.last, .with-subtitle {
+  margin-bottom: 0 ! important }
+
+.hidden {
+  display: none }
+
+.subscript {
+  vertical-align: sub;
+  font-size: smaller }
+
+.superscript {
+  vertical-align: super;
+  font-size: smaller }
+
+a.toc-backref {
+  text-decoration: none ;
+  color: black }
+
+blockquote.epigraph {
+  margin: 2em 5em ; }
+
+dl.docutils dd {
+  margin-bottom: 0.5em }
+
+object[type="image/svg+xml"], object[type="application/x-shockwave-flash"] {
+  overflow: hidden;
+}
+
+/* Uncomment (and remove this text!) to get bold-faced definition list terms
+dl.docutils dt {
+  font-weight: bold }
+*/
+
+div.abstract {
+  margin: 2em 5em }
+
+div.abstract p.topic-title {
+  font-weight: bold ;
+  text-align: center }
+
+div.admonition, div.attention, div.caution, div.danger, div.error,
+div.hint, div.important, div.note, div.tip, div.warning {
+  margin: 2em ;
+  border: medium outset ;
+  padding: 1em }
+
+div.admonition p.admonition-title, div.hint p.admonition-title,
+div.important p.admonition-title, div.note p.admonition-title,
+div.tip p.admonition-title {
+  font-weight: bold ;
+  font-family: sans-serif }
+
+div.attention p.admonition-title, div.caution p.admonition-title,
+div.danger p.admonition-title, div.error p.admonition-title,
+div.warning p.admonition-title, .code .error {
+  color: red ;
+  font-weight: bold ;
+  font-family: sans-serif }
+
+/* Uncomment (and remove this text!) to get reduced vertical space in
+   compound paragraphs.
+div.compound .compound-first, div.compound .compound-middle {
+  margin-bottom: 0.5em }
+
+div.compound .compound-last, div.compound .compound-middle {
+  margin-top: 0.5em }
+*/
+
+div.dedication {
+  margin: 2em 5em ;
+  text-align: center ;
+  font-style: italic }
+
+div.dedication p.topic-title {
+  font-weight: bold ;
+  font-style: normal }
+
+div.figure {
+  margin-left: 2em ;
+  margin-right: 2em }
+
+div.footer, div.header {
+  clear: both;
+  font-size: smaller }
+
+div.line-block {
+  display: block ;
+  margin-top: 1em ;
+  margin-bottom: 1em }
+
+div.line-block div.line-block {
+  margin-top: 0 ;
+  margin-bottom: 0 ;
+  margin-left: 1.5em }
+
+div.sidebar {
+  margin: 0 0 0.5em 1em ;
+  border: medium outset ;
+  padding: 1em ;
+  background-color: #ffffee ;
+  width: 40% ;
+  float: right ;
+  clear: right }
+
+div.sidebar p.rubric {
+  font-family: sans-serif ;
+  font-size: medium }
+
+div.system-messages {
+  margin: 5em }
+
+div.system-messages h1 {
+  color: red }
+
+div.system-message {
+  border: medium outset ;
+  padding: 1em }
+
+div.system-message p.system-message-title {
+  color: red ;
+  font-weight: bold }
+
+div.topic {
+  margin: 2em }
+
+h1.section-subtitle, h2.section-subtitle, h3.section-subtitle,
+h4.section-subtitle, h5.section-subtitle, h6.section-subtitle {
+  margin-top: 0.4em }
+
+h1.title {
+  text-align: center }
+
+h2.subtitle {
+  text-align: center }
+
+hr.docutils {
+  width: 75% }
+
+img.align-left, .figure.align-left, object.align-left, table.align-left {
+  clear: left ;
+  float: left ;
+  margin-right: 1em }
+
+img.align-right, .figure.align-right, object.align-right, table.align-right {
+  clear: right ;
+  float: right ;
+  margin-left: 1em }
+
+img.align-center, .figure.align-center, object.align-center {
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+table.align-center {
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.align-left {
+  text-align: left }
+
+.align-center {
+  clear: both ;
+  text-align: center }
+
+.align-right {
+  text-align: right }
+
+/* reset inner alignment in figures */
+div.align-right {
+  text-align: inherit }
+
+/* div.align-center * { */
+/*   text-align: left } */
+
+.align-top    {
+  vertical-align: top }
+
+.align-middle {
+  vertical-align: middle }
+
+.align-bottom {
+  vertical-align: bottom }
+
+ol.simple, ul.simple {
+  margin-bottom: 1em }
+
+ol.arabic {
+  list-style: decimal }
+
+ol.loweralpha {
+  list-style: lower-alpha }
+
+ol.upperalpha {
+  list-style: upper-alpha }
+
+ol.lowerroman {
+  list-style: lower-roman }
+
+ol.upperroman {
+  list-style: upper-roman }
+
+p.attribution {
+  text-align: right ;
+  margin-left: 50% }
+
+p.caption {
+  font-style: italic }
+
+p.credits {
+  font-style: italic ;
+  font-size: smaller }
+
+p.label {
+  white-space: nowrap }
+
+p.rubric {
+  font-weight: bold ;
+  font-size: larger ;
+  color: maroon ;
+  text-align: center }
+
+p.sidebar-title {
+  font-family: sans-serif ;
+  font-weight: bold ;
+  font-size: larger }
+
+p.sidebar-subtitle {
+  font-family: sans-serif ;
+  font-weight: bold }
+
+p.topic-title {
+  font-weight: bold }
+
+pre.address {
+  margin-bottom: 0 ;
+  margin-top: 0 ;
+  font: inherit }
+
+pre.literal-block, pre.doctest-block, pre.math, pre.code {
+  margin-left: 2em ;
+  margin-right: 2em }
+
+pre.code .ln { color: gray; } /* line numbers */
+pre.code, code { background-color: #eeeeee }
+pre.code .comment, code .comment { color: #5C6576 }
+pre.code .keyword, code .keyword { color: #3B0D06; font-weight: bold }
+pre.code .literal.string, code .literal.string { color: #0C5404 }
+pre.code .name.builtin, code .name.builtin { color: #352B84 }
+pre.code .deleted, code .deleted { background-color: #DEB0A1}
+pre.code .inserted, code .inserted { background-color: #A3D289}
+
+span.classifier {
+  font-family: sans-serif ;
+  font-style: oblique }
+
+span.classifier-delimiter {
+  font-family: sans-serif ;
+  font-weight: bold }
+
+span.interpreted {
+  font-family: sans-serif }
+
+span.option {
+  white-space: nowrap }
+
+span.pre {
+  white-space: pre }
+
+span.problematic, pre.problematic {
+  color: red }
+
+span.section-subtitle {
+  /* font-size relative to parent (h1..h6 element) */
+  font-size: 80% }
+
+table.citation {
+  border-left: solid 1px gray;
+  margin-left: 1px }
+
+table.docinfo {
+  margin: 2em 4em }
+
+table.docutils {
+  margin-top: 0.5em ;
+  margin-bottom: 0.5em }
+
+table.footnote {
+  border-left: solid 1px black;
+  margin-left: 1px }
+
+table.docutils td, table.docutils th,
+table.docinfo td, table.docinfo th {
+  padding-left: 0.5em ;
+  padding-right: 0.5em ;
+  vertical-align: top }
+
+table.docutils th.field-name, table.docinfo th.docinfo-name {
+  font-weight: bold ;
+  text-align: left ;
+  white-space: nowrap ;
+  padding-left: 0 }
+
+/* "booktabs" style (no vertical lines) */
+table.docutils.booktabs {
+  border: 0px;
+  border-top: 2px solid;
+  border-bottom: 2px solid;
+  border-collapse: collapse;
+}
+table.docutils.booktabs * {
+  border: 0px;
+}
+table.docutils.booktabs th {
+  border-bottom: thin solid;
+  text-align: left;
+}
+
+h1 tt.docutils, h2 tt.docutils, h3 tt.docutils,
+h4 tt.docutils, h5 tt.docutils, h6 tt.docutils {
+  font-size: 100% }
+
+ul.auto-toc {
+  list-style-type: none }
+
+</style>
+</head>
+<body>
+<div class="document">
+
+
+<div class="section" id="ecuador-sri-point-of-sale">
+<h1>Ecuador SRI Point of Sale</h1>
+<!-- !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+!! This file is generated by oca-gen-addon-readme !!
+!! changes will be overwritten.                   !!
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+!! source digest: sha256:127ecc24e97119edc29be4d634375a1b180903f106281ce13e094918828c9847
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! -->
+<p><a class="reference external image-reference" href="https://odoo-community.org/page/development-status"><img alt="Beta" src="https://img.shields.io/badge/maturity-Beta-yellow.png" /></a> <a class="reference external image-reference" href="http://www.gnu.org/licenses/agpl-3.0-standalone.html"><img alt="License: AGPL-3" src="https://img.shields.io/badge/license-AGPL--3-blue.png" /></a> <a class="reference external image-reference" href="https://github.com/chri5bot/l10n-ecuador-sri/tree/19.0/l10n_ec_sri_pos"><img alt="chri5bot/l10n-ecuador-sri" src="https://img.shields.io/badge/github-chri5bot%2Fl10n--ecuador--sri-lightgray.png?logo=github" /></a></p>
+<p>On an SRI point of sale, every paid order becomes a posted customer
+invoice in the invoice journal. That invoice is signed and sent to the
+SRI by the invoicing flow.</p>
+<p>A point of sale is an SRI point of sale when its company is in Ecuador
+and its invoice journal has <strong>Electronic Invoicing (SRI)</strong> on. Any other
+point of sale keeps its previous behavior.</p>
+<p><strong>Table of contents</strong></p>
+<div class="contents local topic" id="contents">
+<ul class="simple">
+<li><a class="reference internal" href="#installation" id="toc-entry-1">Installation</a></li>
+<li><a class="reference internal" href="#configuration" id="toc-entry-2">Configuration</a></li>
+<li><a class="reference internal" href="#usage" id="toc-entry-3">Usage</a><ul>
+<li><a class="reference internal" href="#receipt-and-the-order-form" id="toc-entry-4">Receipt and the order form</a></li>
+<li><a class="reference internal" href="#refunds" id="toc-entry-5">Refunds</a></li>
+<li><a class="reference internal" href="#refusals" id="toc-entry-6">Refusals</a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="#known-issues-roadmap" id="toc-entry-7">Known issues / Roadmap</a></li>
+<li><a class="reference internal" href="#bug-tracker" id="toc-entry-8">Bug Tracker</a></li>
+<li><a class="reference internal" href="#credits" id="toc-entry-9">Credits</a><ul>
+<li><a class="reference internal" href="#authors" id="toc-entry-10">Authors</a></li>
+<li><a class="reference internal" href="#contributors" id="toc-entry-11">Contributors</a></li>
+<li><a class="reference internal" href="#maintainers" id="toc-entry-12">Maintainers</a></li>
+</ul>
+</li>
+</ul>
+</div>
+<div class="section" id="installation">
+<h2><a class="toc-backref" href="#toc-entry-1">Installation</a></h2>
+<p>Install the Python package <tt class="docutils literal">sri_ec</tt> before installing the module. From
+the repository root:</p>
+<pre class="literal-block">
+pip install ./core
+</pre>
+<p>The module depends on <tt class="docutils literal">l10n_ec_sri</tt> and <tt class="docutils literal">point_of_sale</tt>.</p>
+</div>
+<div class="section" id="configuration">
+<h2><a class="toc-backref" href="#toc-entry-2">Configuration</a></h2>
+<p>The company country is Ecuador. In the <strong>Ecuador SRI</strong> section of the
+accounting settings, set <strong>SRI Environment</strong> to <strong>Production</strong> to send
+invoices to the real SRI, or <strong>Testing (celcer)</strong> for the test
+environment. Leave <strong>SRI Endpoint Override</strong> empty and <strong>Use SRI
+Simulator (development)</strong> off. Keep an active signing certificate.</p>
+<p>On the point of sale, set the invoice journal to a sales journal with
+<strong>Electronic Invoicing (SRI)</strong> on, and set that journal’s establishment
+and emission point (3 digits each). Saving the point of sale without
+them is refused: “The invoice journal %s issues SRI documents: set its
+establishment and emission point before using it in a point of sale.”
+Spanish: “El diario de facturas %s emite documentos del SRI: define su
+establecimiento y punto de emisión antes de usarlo en un punto de
+venta.”</p>
+<p>On every payment method of that point of sale, set <strong>Payment Method
+(SRI)</strong> (Spanish: <strong>Forma de pago (SRI)</strong>). A cash method with an empty
+value receives code 01 (no use of the financial system). Other methods
+stay empty until someone sets them.</p>
+<p>Customers who are not the final consumer need an identification number
+on the contact.</p>
+</div>
+<div class="section" id="usage">
+<h2><a class="toc-backref" href="#toc-entry-3">Usage</a></h2>
+<p>A new order starts with the final consumer (identification
+9999999999999). That partner is loaded even when the point of sale loads
+only some contacts.</p>
+<p>On the payment screen, <strong>Invoice</strong> is on and the cashier cannot turn it
+off. A paid order that reaches the server without the invoice flag is
+invoiced anyway. A draft order is not.</p>
+<p>The posted invoice uses the payment method that paid the most, after the
+change given back is subtracted. Amounts are compared by absolute value,
+so a refund uses the method that returned the most. The first payment
+wins a tie.</p>
+<div class="section" id="receipt-and-the-order-form">
+<h3><a class="toc-backref" href="#toc-entry-4">Receipt and the order form</a></h3>
+<p>When the invoice already has an access key, the receipt shows the
+invoice number (three digits, three digits, nine digits), the
+environment, the 49-digit access key, and “Check your invoice on the SRI
+portal with the access key.” Spanish: “Consulta tu factura en el portal
+del SRI con la clave de acceso.”</p>
+<p>The environment line is <strong>Production</strong> (Spanish: <strong>Producción</strong>) when
+the document environment is production. Any other value, including an
+empty one, shows <strong>Testing</strong> (Spanish: <strong>Pruebas</strong>).</p>
+<p>With no access key yet, the receipt shows “Invoice pending issuance.”
+Spanish: “Factura pendiente de emisión.”</p>
+<p>The self-invoicing QR is hidden, because the sale is already invoiced.</p>
+<p>On the point of sale order in the backend, the form shows <strong>Invoice
+Number</strong>, <strong>SRI Status</strong>, and <strong>Access Key</strong> once the invoice exists.</p>
+</div>
+<div class="section" id="refunds">
+<h3><a class="toc-backref" href="#toc-entry-5">Refunds</a></h3>
+<p>Refunding an invoiced order of an identified customer posts a credit
+note (document 04) linked to the original invoice. The reason is
+“Devolución en punto de venta”.</p>
+<p>Refunding an order invoiced to the final consumer is blocked on the
+ticket screen, on the server, and from the backend refund. The dialog
+title is <strong>Refund not allowed</strong> (Spanish: <strong>Devolución no permitida</strong>).
+The message is “Since 2026 the SRI does not allow voiding or issuing
+credit notes on invoices to consumidor final.” Spanish: “Desde 2026 el
+SRI no permite anular ni emitir notas de crédito sobre facturas a
+consumidor final.” The server stores nothing.</p>
+</div>
+<div class="section" id="refusals">
+<h3><a class="toc-backref" href="#toc-entry-6">Refusals</a></h3>
+<p>Opening the session while a payment method has no <strong>Payment Method
+(SRI)</strong>: “Set the SRI payment method (forma de pago) of these payment
+methods before opening the session: %s.” Spanish: “Define la forma de
+pago del SRI de estos métodos de pago antes de abrir la sesión: %s.”</p>
+<p>Validating an order whose customer has no identification number opens
+the customer form. The dialog title is <strong>Missing identification</strong>
+(Spanish: <strong>Falta la identificación</strong>). The message is “This customer
+needs a cédula, RUC or passport for the invoice.” Spanish: “Este cliente
+necesita su cédula, RUC o pasaporte para la factura.” The server refuses
+the same order with the same message and stores nothing.</p>
+<p>Validating an order to the final consumer above USD 50.00 is blocked.
+Exactly USD 50.00 is allowed. The dialog title is <strong>Consumidor final
+limit</strong> (Spanish: <strong>Límite de consumidor final</strong>). The message is “Sales
+to consumidor final cannot exceed USD 50. Identify the customer with a
+cédula, RUC or passport.” Spanish: “Las ventas a consumidor final no
+pueden superar USD 50. Identifica al cliente con su cédula, RUC o
+pasaporte.” The server uses the same message and stores nothing.</p>
+<p>An order that mixes returned lines with new products is refused when it
+reaches the server. The ticket screen does not show this message. The
+message is “An order cannot mix returns and new products. Record the
+return and the new sale separately.” Spanish: “Una venta no puede
+mezclar devoluciones y productos nuevos. Registra la devolución y la
+nueva venta por separado.” The server stores nothing.</p>
+</div>
+</div>
+<div class="section" id="known-issues-roadmap">
+<h2><a class="toc-backref" href="#toc-entry-7">Known issues / Roadmap</a></h2>
+<p>Signing the invoice and sending it to the SRI were not verified against
+the real service. The tests use a simulated SRI.</p>
+<p>The module checks that the customer has an identification number. It
+does not check the shape of a cédula, a RUC, or a passport.</p>
+<p>It loads Ecuador identification types into the session. It does not add
+fields to the point of sale customer form.</p>
+</div>
+<div class="section" id="bug-tracker">
+<h2><a class="toc-backref" href="#toc-entry-8">Bug Tracker</a></h2>
+<p>Bugs are tracked on <a class="reference external" href="https://github.com/chri5bot/l10n-ecuador-sri/issues">GitHub Issues</a>.
+In case of trouble, please check there if your issue has already been reported.
+If you spotted it first, help us to smash it by providing a detailed and welcomed
+<a class="reference external" href="https://github.com/chri5bot/l10n-ecuador-sri/issues/new?body=module:%20l10n_ec_sri_pos%0Aversion:%2019.0%0A%0A**Steps%20to%20reproduce**%0A-%20...%0A%0A**Current%20behavior**%0A%0A**Expected%20behavior**">feedback</a>.</p>
+<p>Do not contact contributors directly about support or help with technical issues.</p>
+</div>
+<div class="section" id="credits">
+<h2><a class="toc-backref" href="#toc-entry-9">Credits</a></h2>
+<div class="section" id="authors">
+<h3><a class="toc-backref" href="#toc-entry-10">Authors</a></h3>
+<ul class="simple">
+<li>Christian Patricio Torres Ávila</li>
+</ul>
+</div>
+<div class="section" id="contributors">
+<h3><a class="toc-backref" href="#toc-entry-11">Contributors</a></h3>
+<ul class="simple">
+<li>Christian Patricio Torres Ávila</li>
+</ul>
+</div>
+<div class="section" id="maintainers">
+<h3><a class="toc-backref" href="#toc-entry-12">Maintainers</a></h3>
+<p>Current maintainer:</p>
+<p><a class="reference external image-reference" href="https://github.com/chri5bot"><img alt="chri5bot" src="https://github.com/chri5bot.png?size=40px" /></a></p>
+<p>This module is part of the <a class="reference external" href="https://github.com/chri5bot/l10n-ecuador-sri/tree/19.0/l10n_ec_sri_pos">chri5bot/l10n-ecuador-sri</a> project on GitHub.</p>
+<p>You are welcome to contribute.</p>
+</div>
+</div>
+</div>
+</div>
+</body>
+</html>

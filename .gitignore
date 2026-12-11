@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.venv/
+.coverage
+*.p12
+*.pfx
+.env
+.ruff_cache/
+.pytest_cache/
+node_modules/

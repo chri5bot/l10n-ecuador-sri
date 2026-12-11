@@ -1,0 +1,576 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en" lang="en">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<meta name="generator" content="Docutils: https://docutils.sourceforge.io/" />
+<title>README.rst</title>
+<style type="text/css">
+
+/*
+:Author: David Goodger
+:Id: $Id: html4css1.css 9511 2024-01-13 09:50:07Z milde $
+:Copyright: This stylesheet has been placed in the public domain.
+
+Default cascading style sheet for the HTML output of Docutils.
+Despite the name, some widely supported CSS2 features are used.
+
+See https://docutils.sourceforge.io/docs/howto/html-stylesheets.html for how to
+customize this style sheet.
+*/
+
+/* used to remove borders from tables and images */
+.borderless, table.borderless td, table.borderless th {
+  border: 0 }
+
+table.borderless td, table.borderless th {
+  /* Override padding for "table.docutils td" with "! important".
+     The right padding separates the table cells. */
+  padding: 0 0.5em 0 0 ! important }
+
+.first {
+  /* Override more specific margin styles with "! important". */
+  margin-top: 0 ! important }
+
+.last, .with-subtitle {
+  margin-bottom: 0 ! important }
+
+.hidden {
+  display: none }
+
+.subscript {
+  vertical-align: sub;
+  font-size: smaller }
+
+.superscript {
+  vertical-align: super;
+  font-size: smaller }
+
+a.toc-backref {
+  text-decoration: none ;
+  color: black }
+
+blockquote.epigraph {
+  margin: 2em 5em ; }
+
+dl.docutils dd {
+  margin-bottom: 0.5em }
+
+object[type="image/svg+xml"], object[type="application/x-shockwave-flash"] {
+  overflow: hidden;
+}
+
+/* Uncomment (and remove this text!) to get bold-faced definition list terms
+dl.docutils dt {
+  font-weight: bold }
+*/
+
+div.abstract {
+  margin: 2em 5em }
+
+div.abstract p.topic-title {
+  font-weight: bold ;
+  text-align: center }
+
+div.admonition, div.attention, div.caution, div.danger, div.error,
+div.hint, div.important, div.note, div.tip, div.warning {
+  margin: 2em ;
+  border: medium outset ;
+  padding: 1em }
+
+div.admonition p.admonition-title, div.hint p.admonition-title,
+div.important p.admonition-title, div.note p.admonition-title,
+div.tip p.admonition-title {
+  font-weight: bold ;
+  font-family: sans-serif }
+
+div.attention p.admonition-title, div.caution p.admonition-title,
+div.danger p.admonition-title, div.error p.admonition-title,
+div.warning p.admonition-title, .code .error {
+  color: red ;
+  font-weight: bold ;
+  font-family: sans-serif }
+
+/* Uncomment (and remove this text!) to get reduced vertical space in
+   compound paragraphs.
+div.compound .compound-first, div.compound .compound-middle {
+  margin-bottom: 0.5em }
+
+div.compound .compound-last, div.compound .compound-middle {
+  margin-top: 0.5em }
+*/
+
+div.dedication {
+  margin: 2em 5em ;
+  text-align: center ;
+  font-style: italic }
+
+div.dedication p.topic-title {
+  font-weight: bold ;
+  font-style: normal }
+
+div.figure {
+  margin-left: 2em ;
+  margin-right: 2em }
+
+div.footer, div.header {
+  clear: both;
+  font-size: smaller }
+
+div.line-block {
+  display: block ;
+  margin-top: 1em ;
+  margin-bottom: 1em }
+
+div.line-block div.line-block {
+  margin-top: 0 ;
+  margin-bottom: 0 ;
+  margin-left: 1.5em }
+
+div.sidebar {
+  margin: 0 0 0.5em 1em ;
+  border: medium outset ;
+  padding: 1em ;
+  background-color: #ffffee ;
+  width: 40% ;
+  float: right ;
+  clear: right }
+
+div.sidebar p.rubric {
+  font-family: sans-serif ;
+  font-size: medium }
+
+div.system-messages {
+  margin: 5em }
+
+div.system-messages h1 {
+  color: red }
+
+div.system-message {
+  border: medium outset ;
+  padding: 1em }
+
+div.system-message p.system-message-title {
+  color: red ;
+  font-weight: bold }
+
+div.topic {
+  margin: 2em }
+
+h1.section-subtitle, h2.section-subtitle, h3.section-subtitle,
+h4.section-subtitle, h5.section-subtitle, h6.section-subtitle {
+  margin-top: 0.4em }
+
+h1.title {
+  text-align: center }
+
+h2.subtitle {
+  text-align: center }
+
+hr.docutils {
+  width: 75% }
+
+img.align-left, .figure.align-left, object.align-left, table.align-left {
+  clear: left ;
+  float: left ;
+  margin-right: 1em }
+
+img.align-right, .figure.align-right, object.align-right, table.align-right {
+  clear: right ;
+  float: right ;
+  margin-left: 1em }
+
+img.align-center, .figure.align-center, object.align-center {
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+table.align-center {
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.align-left {
+  text-align: left }
+
+.align-center {
+  clear: both ;
+  text-align: center }
+
+.align-right {
+  text-align: right }
+
+/* reset inner alignment in figures */
+div.align-right {
+  text-align: inherit }
+
+/* div.align-center * { */
+/*   text-align: left } */
+
+.align-top    {
+  vertical-align: top }
+
+.align-middle {
+  vertical-align: middle }
+
+.align-bottom {
+  vertical-align: bottom }
+
+ol.simple, ul.simple {
+  margin-bottom: 1em }
+
+ol.arabic {
+  list-style: decimal }
+
+ol.loweralpha {
+  list-style: lower-alpha }
+
+ol.upperalpha {
+  list-style: upper-alpha }
+
+ol.lowerroman {
+  list-style: lower-roman }
+
+ol.upperroman {
+  list-style: upper-roman }
+
+p.attribution {
+  text-align: right ;
+  margin-left: 50% }
+
+p.caption {
+  font-style: italic }
+
+p.credits {
+  font-style: italic ;
+  font-size: smaller }
+
+p.label {
+  white-space: nowrap }
+
+p.rubric {
+  font-weight: bold ;
+  font-size: larger ;
+  color: maroon ;
+  text-align: center }
+
+p.sidebar-title {
+  font-family: sans-serif ;
+  font-weight: bold ;
+  font-size: larger }
+
+p.sidebar-subtitle {
+  font-family: sans-serif ;
+  font-weight: bold }
+
+p.topic-title {
+  font-weight: bold }
+
+pre.address {
+  margin-bottom: 0 ;
+  margin-top: 0 ;
+  font: inherit }
+
+pre.literal-block, pre.doctest-block, pre.math, pre.code {
+  margin-left: 2em ;
+  margin-right: 2em }
+
+pre.code .ln { color: gray; } /* line numbers */
+pre.code, code { background-color: #eeeeee }
+pre.code .comment, code .comment { color: #5C6576 }
+pre.code .keyword, code .keyword { color: #3B0D06; font-weight: bold }
+pre.code .literal.string, code .literal.string { color: #0C5404 }
+pre.code .name.builtin, code .name.builtin { color: #352B84 }
+pre.code .deleted, code .deleted { background-color: #DEB0A1}
+pre.code .inserted, code .inserted { background-color: #A3D289}
+
+span.classifier {
+  font-family: sans-serif ;
+  font-style: oblique }
+
+span.classifier-delimiter {
+  font-family: sans-serif ;
+  font-weight: bold }
+
+span.interpreted {
+  font-family: sans-serif }
+
+span.option {
+  white-space: nowrap }
+
+span.pre {
+  white-space: pre }
+
+span.problematic, pre.problematic {
+  color: red }
+
+span.section-subtitle {
+  /* font-size relative to parent (h1..h6 element) */
+  font-size: 80% }
+
+table.citation {
+  border-left: solid 1px gray;
+  margin-left: 1px }
+
+table.docinfo {
+  margin: 2em 4em }
+
+table.docutils {
+  margin-top: 0.5em ;
+  margin-bottom: 0.5em }
+
+table.footnote {
+  border-left: solid 1px black;
+  margin-left: 1px }
+
+table.docutils td, table.docutils th,
+table.docinfo td, table.docinfo th {
+  padding-left: 0.5em ;
+  padding-right: 0.5em ;
+  vertical-align: top }
+
+table.docutils th.field-name, table.docinfo th.docinfo-name {
+  font-weight: bold ;
+  text-align: left ;
+  white-space: nowrap ;
+  padding-left: 0 }
+
+/* "booktabs" style (no vertical lines) */
+table.docutils.booktabs {
+  border: 0px;
+  border-top: 2px solid;
+  border-bottom: 2px solid;
+  border-collapse: collapse;
+}
+table.docutils.booktabs * {
+  border: 0px;
+}
+table.docutils.booktabs th {
+  border-bottom: thin solid;
+  text-align: left;
+}
+
+h1 tt.docutils, h2 tt.docutils, h3 tt.docutils,
+h4 tt.docutils, h5 tt.docutils, h6 tt.docutils {
+  font-size: 100% }
+
+ul.auto-toc {
+  list-style-type: none }
+
+</style>
+</head>
+<body>
+<div class="document">
+
+
+<div class="section" id="ecuador-sri-dispatch-guide">
+<h1>Ecuador SRI Dispatch Guide</h1>
+<!-- !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+!! This file is generated by oca-gen-addon-readme !!
+!! changes will be overwritten.                   !!
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+!! source digest: sha256:76651c4013f650d3ca3af11315c910ecb68d187ecc3278f86557b3b960811b37
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! -->
+<p><a class="reference external image-reference" href="https://odoo-community.org/page/development-status"><img alt="Beta" src="https://img.shields.io/badge/maturity-Beta-yellow.png" /></a> <a class="reference external image-reference" href="http://www.gnu.org/licenses/agpl-3.0-standalone.html"><img alt="License: AGPL-3" src="https://img.shields.io/badge/license-AGPL--3-blue.png" /></a> <a class="reference external image-reference" href="https://github.com/chri5bot/l10n-ecuador-sri/tree/19.0/l10n_ec_sri_stock"><img alt="chri5bot/l10n-ecuador-sri" src="https://img.shields.io/badge/github-chri5bot%2Fl10n--ecuador--sri-lightgray.png?logo=github" /></a></p>
+<p>Warehouse users issue an Ecuadorian electronic dispatch guide (guía de
+remisión, document code 06, schema 1.1.0) from a validated outgoing
+delivery.</p>
+<p>The guide takes its number from the operation type, then follows the
+same signing and sending flow as an invoice. Validating the delivery
+does not issue the guide. The transport data is filled on the delivery,
+and a guide the SRI refuses does not block the stock move.</p>
+<p>Companies that only invoice do not need this module.</p>
+<p><strong>Table of contents</strong></p>
+<div class="contents local topic" id="contents">
+<ul class="simple">
+<li><a class="reference internal" href="#installation" id="toc-entry-1">Installation</a></li>
+<li><a class="reference internal" href="#configuration" id="toc-entry-2">Configuration</a></li>
+<li><a class="reference internal" href="#usage" id="toc-entry-3">Usage</a><ul>
+<li><a class="reference internal" href="#buttons" id="toc-entry-4">Buttons</a></li>
+<li><a class="reference internal" href="#status-banners" id="toc-entry-5">Status banners</a></li>
+<li><a class="reference internal" href="#what-the-module-refuses" id="toc-entry-6">What the module refuses</a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="#known-issues-roadmap" id="toc-entry-7">Known issues / Roadmap</a></li>
+<li><a class="reference internal" href="#bug-tracker" id="toc-entry-8">Bug Tracker</a></li>
+<li><a class="reference internal" href="#credits" id="toc-entry-9">Credits</a><ul>
+<li><a class="reference internal" href="#authors" id="toc-entry-10">Authors</a></li>
+<li><a class="reference internal" href="#contributors" id="toc-entry-11">Contributors</a></li>
+<li><a class="reference internal" href="#maintainers" id="toc-entry-12">Maintainers</a></li>
+</ul>
+</li>
+</ul>
+</div>
+<div class="section" id="installation">
+<h2><a class="toc-backref" href="#toc-entry-1">Installation</a></h2>
+<p>Install the Python package <tt class="docutils literal">sri_ec</tt> before installing the module. From
+the repository root:</p>
+<pre class="literal-block">
+pip install ./core
+</pre>
+<p>The module depends on <tt class="docutils literal">l10n_ec_sri</tt> and <tt class="docutils literal">stock</tt>. Installing
+<tt class="docutils literal">l10n_ec_sri</tt> does not install this module.</p>
+</div>
+<div class="section" id="configuration">
+<h2><a class="toc-backref" href="#toc-entry-2">Configuration</a></h2>
+<p>The company needs the SRI setup used to sign invoices.</p>
+<ul class="simple">
+<li>Set <strong>SRI Environment</strong> to <strong>Testing (celcer)</strong> or <strong>Production</strong>.
+<strong>Production</strong> uses the real SRI when <strong>SRI Endpoint Override</strong> is
+empty and <strong>Use SRI Simulator (development)</strong> is off. The fields are
+in the <strong>Ecuador SRI</strong> section of the accounting settings, visible for
+a company in Ecuador and for the group <strong>SRI Manager</strong>.</li>
+<li>Upload an active signing certificate that has not expired. The path
+named by the module is Invoicing &gt; Configuration &gt; SRI Ecuador &gt;
+Certificates.</li>
+<li>Set a 13-digit RUC on the company tax ID, and a street address on the
+company.</li>
+</ul>
+<p>On each outgoing operation type, open the group <strong>Dispatch Guide
+(SRI)</strong>.</p>
+<ul class="simple">
+<li>Turn on <strong>Dispatch Guide (SRI)</strong>.</li>
+<li>Set <strong>Dispatch Entity</strong> and <strong>Dispatch Emission Point</strong>, 3 digits
+each.</li>
+<li>Set <strong>Last Dispatch Guide Number</strong> when the series already has numbers
+issued outside Odoo. The next guide is that number plus one. The value
+cannot go below a number already issued from this operation type.</li>
+</ul>
+<p>Two operation types of the same company cannot share one establishment
+and emission point. After a guide exists, that establishment and
+emission point cannot change.</p>
+<p><strong>Email Authorized Documents</strong> is on by default. While it is on, set
+<strong>Authorized Dispatch Guide Email</strong> in the same <strong>Ecuador SRI</strong> section.
+The template field is hidden while the option is off. The message is
+sent to the delivery partner’s email. Without that email, nothing is
+sent.</p>
+</div>
+<div class="section" id="usage">
+<h2><a class="toc-backref" href="#toc-entry-3">Usage</a></h2>
+<p>Open a delivery in state Done whose operation type has <strong>Dispatch Guide
+(SRI)</strong> on. On the <strong>Dispatch Guide</strong> tab, fill <strong>Carrier</strong>, <strong>Vehicle
+Plate</strong>, <strong>Transport Start</strong>, <strong>Transport End</strong>, and <strong>Transfer
+Reason</strong>. The reason defaults to Venta. <strong>Route</strong> is optional.</p>
+<p><strong>Carrier</strong> must be a partner with a RUC, cédula, passport, or foreign
+identification.</p>
+<p><strong>Supporting Invoice</strong> is optional. When the delivery’s source document
+has exactly one posted customer invoice of document type 01, for the
+same customer and the same company, that invoice is proposed. Any posted
+customer invoice can be chosen instead. The guide reports it as document
+code 01, with its number and date. The authorization number is included
+only when that invoice is already authorized.</p>
+<p>The goods leave from the warehouse address of the operation type, or
+from the company address when the warehouse has none. That address is
+the departure and the establishment address. The recipient is the
+delivery’s partner, and needs an identification number and an address.
+The lines are the delivered quantities of the done moves, added per
+product in the product’s unit of measure.</p>
+<div class="section" id="buttons">
+<h3><a class="toc-backref" href="#toc-entry-4">Buttons</a></h3>
+<p><strong>Issue Dispatch Guide</strong> numbers the guide, signs it, and queues it for
+the SRI. <strong>Dispatch Guide No.</strong> and <strong>Dispatch Guide Date</strong> are stored
+on the delivery and do not change.</p>
+<p><strong>Send to SRI</strong> sends a guide that is already signed. <strong>Check
+authorization</strong> queries a guide that was sent, is pending, or had a
+transient error. <strong>Retry</strong> is shown when the SRI returned the guide or
+did not authorize it. Fix the transport data, then retry. The number,
+the date, and the access key stay the same.</p>
+<p><strong>Download XML</strong> downloads the authorized file, or the signed file when
+the guide is not authorized yet. <strong>Regenerate RIDE</strong> rebuilds the PDF of
+an authorized guide. The RIDE lists the carrier, the plate, the
+departure, the transport dates, the recipient, the reason, the route,
+the supporting invoice, and the items. It has no prices and no totals.</p>
+<p><strong>Mark as voided in SRI</strong> is shown to an <strong>SRI Manager</strong> on an
+authorized guide. The wizard asks for <strong>Voided On</strong> and an optional
+<strong>Reference or Reason</strong>, then <strong>Mark as voided</strong>. It records a void
+already done in the SRI portal. It does not send an annulment. The
+number and the access key stay, the transport data stays locked, and the
+guide cannot be issued again. A new guide needs a new delivery.</p>
+<p>Once a guide exists, the recipient, the carrier, the transport fields,
+and the supporting invoice are read-only. They can be edited when the
+SRI returned the guide or did not authorize it. A connection problem
+leaves them locked.</p>
+<p>The delivery list can be filtered with <strong>SRI Rejected</strong>, <strong>SRI Voided</strong>,
+and <strong>SRI Pending</strong>. The SRI document shows the delivery in <strong>Picking</strong>.</p>
+<p>Warehouse users and SRI Managers can issue, send, query, retry, and
+regenerate the RIDE. Other users get “Only warehouse users and SRI
+managers can work with dispatch guides.” Spanish: “Solo los usuarios de
+bodega y los gestores del SRI pueden trabajar con guías de remisión.”</p>
+</div>
+<div class="section" id="status-banners">
+<h3><a class="toc-backref" href="#toc-entry-5">Status banners</a></h3>
+<p>The delivery form shows a banner while the guide is returned (DEVUELTA),
+not authorized, still processing at the SRI, or voided in the SRI
+portal. A voided guide keeps its number and access key and cannot be
+issued again.</p>
+</div>
+<div class="section" id="what-the-module-refuses">
+<h3><a class="toc-backref" href="#toc-entry-6">What the module refuses</a></h3>
+<p>Each refusal shows a message that says what to fix; the Spanish text is
+in the <tt class="docutils literal">es</tt> and <tt class="docutils literal">es_EC</tt> translations. Issuing a guide is refused
+until:</p>
+<ul class="simple">
+<li>dispatch guides are enabled on the operation type and its series are
+set;</li>
+<li>the delivery is validated and has delivered quantities;</li>
+<li>the company has a valid 13-digit RUC, a street address and an active,
+unexpired signing certificate;</li>
+<li>the carrier (with a RUC, cédula, passport or foreign identification),
+the vehicle plate, the transport start and end dates and the transfer
+reason are set, and the end date is not before the start date;</li>
+<li>the recipient has an identification and an address;</li>
+<li>the departure address (warehouse or company) is set;</li>
+<li>the supporting invoice, when one is chosen, is posted and numbered.</li>
+</ul>
+<p>A delivery that already has a guide cannot get a second one: use
+<strong>Retry</strong> when the SRI returned it. Once a guide is sent or authorized,
+its recipient, carrier and transport fields are locked. An authorized
+guide cannot be cancelled until it is marked as voided. Only warehouse
+users and SRI managers can work with dispatch guides.</p>
+</div>
+</div>
+<div class="section" id="known-issues-roadmap">
+<h2><a class="toc-backref" href="#toc-entry-7">Known issues / Roadmap</a></h2>
+<p>Sending a guide and reading the authorization were not verified against
+the real SRI. The tests talk to a simulated service.</p>
+<p>Each guide has one recipient, the partner of that delivery.</p>
+<p>A supporting invoice is always reported as document code 01, including
+when the chosen customer invoice has another document type.</p>
+<p>The module cannot be uninstalled while a dispatch guide exists. The SRI
+document cannot be deleted: “SRI documents cannot be deleted.” Spanish:
+“Los documentos SRI no se pueden eliminar.”</p>
+</div>
+<div class="section" id="bug-tracker">
+<h2><a class="toc-backref" href="#toc-entry-8">Bug Tracker</a></h2>
+<p>Bugs are tracked on <a class="reference external" href="https://github.com/chri5bot/l10n-ecuador-sri/issues">GitHub Issues</a>.
+In case of trouble, please check there if your issue has already been reported.
+If you spotted it first, help us to smash it by providing a detailed and welcomed
+<a class="reference external" href="https://github.com/chri5bot/l10n-ecuador-sri/issues/new?body=module:%20l10n_ec_sri_stock%0Aversion:%2019.0%0A%0A**Steps%20to%20reproduce**%0A-%20...%0A%0A**Current%20behavior**%0A%0A**Expected%20behavior**">feedback</a>.</p>
+<p>Do not contact contributors directly about support or help with technical issues.</p>
+</div>
+<div class="section" id="credits">
+<h2><a class="toc-backref" href="#toc-entry-9">Credits</a></h2>
+<div class="section" id="authors">
+<h3><a class="toc-backref" href="#toc-entry-10">Authors</a></h3>
+<ul class="simple">
+<li>Christian Patricio Torres Ávila</li>
+</ul>
+</div>
+<div class="section" id="contributors">
+<h3><a class="toc-backref" href="#toc-entry-11">Contributors</a></h3>
+<ul class="simple">
+<li>Christian Patricio Torres Ávila</li>
+</ul>
+</div>
+<div class="section" id="maintainers">
+<h3><a class="toc-backref" href="#toc-entry-12">Maintainers</a></h3>
+<p>Current maintainer:</p>
+<p><a class="reference external image-reference" href="https://github.com/chri5bot"><img alt="chri5bot" src="https://github.com/chri5bot.png?size=40px" /></a></p>
+<p>This module is part of the <a class="reference external" href="https://github.com/chri5bot/l10n-ecuador-sri/tree/19.0/l10n_ec_sri_stock">chri5bot/l10n-ecuador-sri</a> project on GitHub.</p>
+<p>You are welcome to contribute.</p>
+</div>
+</div>
+</div>
+</div>
+</body>
+</html>

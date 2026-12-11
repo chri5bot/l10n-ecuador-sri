@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<odoo>
+    <record id="privilege_sri" model="res.groups.privilege">
+        <field name="name">Ecuador SRI</field>
+    </record>
+
+    <record id="group_sri_manager" model="res.groups">
+        <field name="name">SRI Manager</field>
+        <field name="privilege_id" ref="privilege_sri" />
+        <field name="implied_ids" eval="[(4, ref('account.group_account_invoice'))]" />
+    </record>
+
+    <!-- Administrators configure the SRI integration too. -->
+    <record id="base.group_system" model="res.groups">
+        <field name="implied_ids" eval="[(4, ref('group_sri_manager'))]" />
+    </record>
+
+    <record id="sri_certificate_company_rule" model="ir.rule">
+        <field name="name">SRI certificate: multi-company</field>
+        <field name="model_id" ref="model_l10n_ec_sri_certificate" />
+        <field name="domain_force">[('company_id', 'in', company_ids)]</field>
+    </record>
+
+    <record id="sri_document_company_rule" model="ir.rule">
+        <field name="name">SRI document: multi-company</field>
+        <field name="model_id" ref="model_l10n_ec_sri_document" />
+        <field name="domain_force">[('company_id', 'in', company_ids)]</field>
+    </record>
+
+    <record id="sri_message_company_rule" model="ir.rule">
+        <field name="name">SRI message: multi-company</field>
+        <field name="model_id" ref="model_l10n_ec_sri_message" />
+        <field
+            name="domain_force"
+        >[('document_id.company_id', 'in', company_ids)]</field>
+    </record>
+
+    <record id="sri_withhold_line_company_rule" model="ir.rule">
+        <field name="name">SRI withholding line: multi-company</field>
+        <field name="model_id" ref="model_l10n_ec_sri_withhold_line" />
+        <field name="domain_force">[('company_id', 'in', company_ids)]</field>
+    </record>
+
+    <record id="sri_reimbursement_company_rule" model="ir.rule">
+        <field name="name">SRI reimbursed document: multi-company</field>
+        <field name="model_id" ref="model_l10n_ec_sri_reimbursement" />
+        <field name="domain_force">[('company_id', 'in', company_ids)]</field>
+    </record>
+
+    <record id="sri_reimbursement_tax_company_rule" model="ir.rule">
+        <field name="name">SRI reimbursed document tax: multi-company</field>
+        <field name="model_id" ref="model_l10n_ec_sri_reimbursement_tax" />
+        <field name="domain_force">[('company_id', 'in', company_ids)]</field>
+    </record>
+
+    <record id="sri_tax_return_company_rule" model="ir.rule">
+        <field name="name">SRI tax form: multi-company</field>
+        <field name="model_id" ref="model_l10n_ec_sri_tax_return" />
+        <field name="domain_force">[('company_id', 'in', company_ids)]</field>
+    </record>
+
+    <record id="sri_tax_return_line_company_rule" model="ir.rule">
+        <field name="name">SRI tax form casillero: multi-company</field>
+        <field name="model_id" ref="model_l10n_ec_sri_tax_return_line" />
+        <field name="domain_force">[('company_id', 'in', company_ids)]</field>
+    </record>
+
+    <record id="sri_tax_return_code_company_rule" model="ir.rule">
+        <field name="name">SRI tax form retention code: multi-company</field>
+        <field name="model_id" ref="model_l10n_ec_sri_tax_return_code" />
+        <field name="domain_force">[('company_id', 'in', company_ids)]</field>
+    </record>
+
+    <record id="sri_tax_return_discrepancy_company_rule" model="ir.rule">
+        <field name="name">SRI tax form discrepancy: multi-company</field>
+        <field name="model_id" ref="model_l10n_ec_sri_tax_return_discrepancy" />
+        <field name="domain_force">[('company_id', 'in', company_ids)]</field>
+    </record>
+</odoo>

@@ -1,0 +1,193 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* l10n_ec_sri_pos
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 19.0-20260926\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-10-28 01:02+0000\n"
+"PO-Revision-Date: 2026-10-28 01:02+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: l10n_ec_sri_pos
+#: model:ir.model.fields,field_description:l10n_ec_sri_pos.field_pos_order__l10n_ec_sri_access_key
+msgid "Access Key"
+msgstr ""
+
+#. module: l10n_ec_sri_pos
+#. odoo-javascript
+#: code:addons/l10n_ec_sri_pos/static/src/app/screens/receipt_screen/order_receipt.xml:0
+msgid "Check your invoice on the SRI portal with the access key."
+msgstr ""
+
+#. module: l10n_ec_sri_pos
+#. odoo-javascript
+#: code:addons/l10n_ec_sri_pos/static/src/app/utils/order_payment_validation.js:0
+msgid "Consumidor final limit"
+msgstr ""
+
+#. module: l10n_ec_sri_pos
+#: model:ir.model,name:l10n_ec_sri_pos.model_res_partner
+msgid "Contact"
+msgstr ""
+
+#. module: l10n_ec_sri_pos
+#: model:ir.model.fields,field_description:l10n_ec_sri_pos.field_l10n_latam_identification_type__display_name
+#: model:ir.model.fields,field_description:l10n_ec_sri_pos.field_pos_config__display_name
+#: model:ir.model.fields,field_description:l10n_ec_sri_pos.field_pos_order__display_name
+#: model:ir.model.fields,field_description:l10n_ec_sri_pos.field_pos_payment_method__display_name
+#: model:ir.model.fields,field_description:l10n_ec_sri_pos.field_pos_session__display_name
+#: model:ir.model.fields,field_description:l10n_ec_sri_pos.field_res_partner__display_name
+msgid "Display Name"
+msgstr ""
+
+#. module: l10n_ec_sri_pos
+#: model:ir.model.fields,field_description:l10n_ec_sri_pos.field_l10n_latam_identification_type__id
+#: model:ir.model.fields,field_description:l10n_ec_sri_pos.field_pos_config__id
+#: model:ir.model.fields,field_description:l10n_ec_sri_pos.field_pos_order__id
+#: model:ir.model.fields,field_description:l10n_ec_sri_pos.field_pos_payment_method__id
+#: model:ir.model.fields,field_description:l10n_ec_sri_pos.field_pos_session__id
+#: model:ir.model.fields,field_description:l10n_ec_sri_pos.field_res_partner__id
+msgid "ID"
+msgstr ""
+
+#. module: l10n_ec_sri_pos
+#: model:ir.model,name:l10n_ec_sri_pos.model_l10n_latam_identification_type
+msgid "Identification Types"
+msgstr ""
+
+#. module: l10n_ec_sri_pos
+#: model:ir.model.fields,field_description:l10n_ec_sri_pos.field_pos_order__l10n_ec_sri_number
+msgid "Invoice Number"
+msgstr ""
+
+#. module: l10n_ec_sri_pos
+#. odoo-javascript
+#: code:addons/l10n_ec_sri_pos/static/src/app/screens/receipt_screen/order_receipt.xml:0
+msgid "Invoice pending issuance."
+msgstr ""
+
+#. module: l10n_ec_sri_pos
+#. odoo-javascript
+#: code:addons/l10n_ec_sri_pos/static/src/app/utils/order_payment_validation.js:0
+msgid "Missing identification"
+msgstr ""
+
+#. module: l10n_ec_sri_pos
+#: model:ir.model.fields,field_description:l10n_ec_sri_pos.field_pos_payment_method__l10n_ec_sri_payment_id
+msgid "Payment Method (SRI)"
+msgstr ""
+
+#. module: l10n_ec_sri_pos
+#: model:ir.model,name:l10n_ec_sri_pos.model_pos_config
+msgid "Point of Sale Configuration"
+msgstr ""
+
+#. module: l10n_ec_sri_pos
+#: model:ir.model,name:l10n_ec_sri_pos.model_pos_order
+msgid "Point of Sale Orders"
+msgstr ""
+
+#. module: l10n_ec_sri_pos
+#: model:ir.model,name:l10n_ec_sri_pos.model_pos_payment_method
+msgid "Point of Sale Payment Methods"
+msgstr ""
+
+#. module: l10n_ec_sri_pos
+#: model:ir.model,name:l10n_ec_sri_pos.model_pos_session
+msgid "Point of Sale Session"
+msgstr ""
+
+#. module: l10n_ec_sri_pos
+#. odoo-javascript
+#: code:addons/l10n_ec_sri_pos/static/src/app/screens/receipt_screen/order_receipt.xml:0
+msgid "Production"
+msgstr ""
+
+#. module: l10n_ec_sri_pos
+#. odoo-javascript
+#: code:addons/l10n_ec_sri_pos/static/src/app/screens/ticket_screen/ticket_screen.js:0
+msgid "Refund not allowed"
+msgstr ""
+
+#. module: l10n_ec_sri_pos
+#: model:ir.model.fields,field_description:l10n_ec_sri_pos.field_pos_order__l10n_ec_sri_environment
+msgid "SRI Environment"
+msgstr ""
+
+#. module: l10n_ec_sri_pos
+#: model:ir.model.fields,field_description:l10n_ec_sri_pos.field_pos_order__l10n_ec_sri_state
+msgid "SRI Status"
+msgstr ""
+
+#. module: l10n_ec_sri_pos
+#. odoo-javascript
+#. odoo-python
+#: code:addons/l10n_ec_sri_pos/models/pos_order.py:0
+#: code:addons/l10n_ec_sri_pos/static/src/app/utils/order_payment_validation.js:0
+msgid ""
+"Sales to consumidor final cannot exceed USD 50. Identify the customer with a"
+" cédula, RUC or passport."
+msgstr ""
+
+#. module: l10n_ec_sri_pos
+#. odoo-python
+#: code:addons/l10n_ec_sri_pos/models/pos_session.py:0
+msgid ""
+"Set the SRI payment method (forma de pago) of these payment methods before "
+"opening the session: %s."
+msgstr ""
+
+#. module: l10n_ec_sri_pos
+#. odoo-javascript
+#. odoo-python
+#: code:addons/l10n_ec_sri_pos/models/pos_order.py:0
+#: code:addons/l10n_ec_sri_pos/static/src/app/screens/ticket_screen/ticket_screen.js:0
+msgid ""
+"Since 2026 the SRI does not allow voiding or issuing credit notes on "
+"invoices to consumidor final."
+msgstr ""
+
+#. module: l10n_ec_sri_pos
+#. odoo-javascript
+#: code:addons/l10n_ec_sri_pos/static/src/app/screens/receipt_screen/order_receipt.xml:0
+msgid "Testing"
+msgstr ""
+
+#. module: l10n_ec_sri_pos
+#: model:ir.model.fields,help:l10n_ec_sri_pos.field_pos_payment_method__l10n_ec_sri_payment_id
+msgid ""
+"The forma de pago the SRI invoice states when this method pays the largest "
+"part of an order. Cash methods default to 01, no use of the financial "
+"system."
+msgstr ""
+
+#. module: l10n_ec_sri_pos
+#. odoo-python
+#: code:addons/l10n_ec_sri_pos/models/pos_config.py:0
+msgid ""
+"The invoice journal %s issues SRI documents: set its establishment and "
+"emission point before using it in a point of sale."
+msgstr ""
+
+#. module: l10n_ec_sri_pos
+#. odoo-javascript
+#. odoo-python
+#: code:addons/l10n_ec_sri_pos/models/pos_order.py:0
+#: code:addons/l10n_ec_sri_pos/static/src/app/utils/order_payment_validation.js:0
+msgid "This customer needs a cédula, RUC or passport for the invoice."
+msgstr ""
+
+#. module: l10n_ec_sri_pos
+#. odoo-python
+#: code:addons/l10n_ec_sri_pos/models/pos_order.py:0
+msgid ""
+"An order cannot mix returns and new products. Record the return and the new "
+"sale separately."
+msgstr ""

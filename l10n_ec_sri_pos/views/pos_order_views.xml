@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<odoo>
+    <record id="view_pos_pos_form" model="ir.ui.view">
+        <field name="name">pos.order.form.l10n_ec_sri_pos</field>
+        <field name="model">pos.order</field>
+        <field name="inherit_id" ref="point_of_sale.view_pos_pos_form" />
+        <field name="arch" type="xml">
+            <group name="order_fields" position="inside">
+                <field name="l10n_ec_sri_number" invisible="not account_move" />
+                <field name="l10n_ec_sri_state" invisible="not account_move" />
+                <field
+                    name="l10n_ec_sri_access_key"
+                    invisible="not l10n_ec_sri_access_key"
+                />
+            </group>
+        </field>
+    </record>
+</odoo>

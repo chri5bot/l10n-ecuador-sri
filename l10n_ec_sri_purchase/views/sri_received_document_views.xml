@@ -1,0 +1,146 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<odoo>
+    <record id="view_sri_received_document_list" model="ir.ui.view">
+        <field name="name">l10n_ec.sri.received.document.list</field>
+        <field name="model">l10n_ec.sri.received.document</field>
+        <field name="arch" type="xml">
+            <list
+                decoration-danger="state in ('rejected', 'error')"
+                decoration-success="state == 'imported'"
+                decoration-muted="state == 'duplicate'"
+                create="0"
+            >
+                <field name="issue_date" />
+                <field name="doc_type" />
+                <field name="issuer_name" />
+                <field name="number" />
+                <field name="total" sum="Total" />
+                <field name="state" widget="badge" />
+                <field name="move_id" />
+                <field name="access_key" optional="hide" />
+                <field name="company_id" groups="base.group_multi_company" />
+                <field name="currency_id" column_invisible="1" />
+            </list>
+        </field>
+    </record>
+
+    <record id="view_sri_received_document_form" model="ir.ui.view">
+        <field name="name">l10n_ec.sri.received.document.form</field>
+        <field name="model">l10n_ec.sri.received.document</field>
+        <field name="arch" type="xml">
+            <form create="0">
+                <header>
+                    <button
+                        name="action_retry"
+                        type="object"
+                        string="Retry"
+                        class="btn-primary"
+                        invisible="state not in ('pending', 'rejected', 'error')"
+                    />
+                    <button
+                        name="action_open_bill"
+                        type="object"
+                        string="Open Bill"
+                        invisible="not move_id"
+                    />
+                    <field
+                        name="state"
+                        widget="statusbar"
+                        statusbar_visible="pending,imported"
+                    />
+                </header>
+                <sheet>
+                    <div
+                        class="alert alert-warning"
+                        role="alert"
+                        invisible="not totals_mismatch"
+                    >
+                        The bill total differs from the voucher total: check the bill lines.
+                    </div>
+                    <group>
+                        <group>
+                            <field name="access_key" />
+                            <field name="doc_type" />
+                            <field name="number" />
+                            <field name="issue_date" />
+                            <field name="currency_id" invisible="1" />
+                            <field name="total" />
+                        </group>
+                        <group>
+                            <field name="issuer_ruc" />
+                            <field name="issuer_name" />
+                            <field name="move_id" />
+                            <field name="xml_attachment_id" />
+                            <field name="attempts" invisible="not attempts" />
+                            <field name="totals_mismatch" invisible="1" />
+                            <field
+                                name="company_id"
+                                groups="base.group_multi_company"
+                            />
+                        </group>
+                    </group>
+                    <group string="SRI Messages" invisible="not messages">
+                        <field name="messages" nolabel="1" colspan="2" />
+                    </group>
+                </sheet>
+            </form>
+        </field>
+    </record>
+
+    <record id="view_sri_received_document_search" model="ir.ui.view">
+        <field name="name">l10n_ec.sri.received.document.search</field>
+        <field name="model">l10n_ec.sri.received.document</field>
+        <field name="arch" type="xml">
+            <search>
+                <field name="access_key" />
+                <field name="issuer_name" />
+                <field name="issuer_ruc" />
+                <field name="number" />
+                <filter
+                    name="pending"
+                    string="Pending"
+                    domain="[('state', '=', 'pending')]"
+                />
+                <filter
+                    name="imported"
+                    string="Imported"
+                    domain="[('state', '=', 'imported')]"
+                />
+                <filter
+                    name="problems"
+                    string="Rejected or Error"
+                    domain="[('state', 'in', ('rejected', 'error'))]"
+                />
+                <filter
+                    name="mismatch"
+                    string="Total Differs"
+                    domain="[('totals_mismatch', '=', True)]"
+                />
+                <group>
+                    <filter
+                        name="group_state"
+                        string="Status"
+                        context="{'group_by': 'state'}"
+                    />
+                    <filter
+                        name="group_issuer"
+                        string="Issuer"
+                        context="{'group_by': 'issuer_name'}"
+                    />
+                    <filter
+                        name="group_type"
+                        string="Type"
+                        context="{'group_by': 'doc_type'}"
+                    />
+                </group>
+            </search>
+        </field>
+    </record>
+
+    <record id="action_sri_received_document" model="ir.actions.act_window">
+        <field name="name">Received Vouchers</field>
+        <field name="res_model">l10n_ec.sri.received.document</field>
+        <field name="view_mode">list,form</field>
+        <field name="context">{'search_default_group_state': 1}</field>
+    </record>
+</odoo>

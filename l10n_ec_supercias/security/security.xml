@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<odoo>
+    <record id="supercias_statement_company_rule" model="ir.rule">
+        <field name="name">Supercias statements: multi-company</field>
+        <field name="model_id" ref="model_l10n_ec_supercias_statement" />
+        <field name="domain_force">[('company_id', 'in', company_ids)]</field>
+    </record>
+
+    <record id="supercias_statement_line_company_rule" model="ir.rule">
+        <field name="name">Supercias statement row: multi-company</field>
+        <field name="model_id" ref="model_l10n_ec_supercias_statement_line" />
+        <field name="domain_force">[('company_id', 'in', company_ids)]</field>
+    </record>
+
+    <record id="supercias_statement_warning_company_rule" model="ir.rule">
+        <field name="name">Supercias statement warning: multi-company</field>
+        <field name="model_id" ref="model_l10n_ec_supercias_statement_warning" />
+        <field name="domain_force">[('company_id', 'in', company_ids)]</field>
+    </record>
+</odoo>

@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<odoo>
+    <record id="view_sri_reimbursement_form" model="ir.ui.view">
+        <field name="name">l10n_ec.sri.reimbursement.form</field>
+        <field name="model">l10n_ec.sri.reimbursement</field>
+        <field name="arch" type="xml">
+            <form string="Reimbursed Document">
+                <field name="company_id" invisible="1" />
+                <field name="currency_id" invisible="1" />
+                <group>
+                    <group string="Supplier">
+                        <field name="supplier_id_type" />
+                        <field name="supplier_identification" />
+                        <field name="supplier_type" />
+                        <field name="country_code" />
+                    </group>
+                    <group string="Document">
+                        <field name="document_type" />
+                        <label for="establishment" string="Number" />
+                        <div class="o_row">
+                            <field name="establishment" placeholder="001" />
+                            <field name="emission_point" placeholder="001" />
+                            <field name="sequential" placeholder="000000001" />
+                        </div>
+                        <field name="issue_date" />
+                        <field name="authorization_number" />
+                    </group>
+                </group>
+                <field name="tax_ids">
+                    <list editable="bottom">
+                        <field name="company_id" column_invisible="1" />
+                        <field name="currency_id" column_invisible="1" />
+                        <field name="tax_id" options="{'no_create': True}" />
+                        <field name="base" sum="Total" />
+                        <field name="amount" sum="Total" />
+                    </list>
+                </field>
+            </form>
+        </field>
+    </record>
+
+    <record id="view_move_form_l10n_ec_reimbursement" model="ir.ui.view">
+        <field name="name">account.move.form.l10n_ec_reimbursement</field>
+        <field name="model">account.move</field>
+        <field name="inherit_id" ref="account.view_move_form" />
+        <field name="arch" type="xml">
+            <xpath expr="//notebook" position="inside">
+                <page
+                    string="Reimbursements"
+                    name="l10n_ec_reimbursement"
+                    invisible="move_type not in ('out_invoice', 'in_invoice')"
+                >
+                    <p
+                        class="text-muted"
+                    >Supplier documents paid on behalf of the customer. The invoice is then sent to the SRI as a reimbursement (codDocReembolso 41).</p>
+                    <field name="l10n_ec_reimbursement_ids" readonly="state != 'draft'">
+                        <list>
+                            <field name="company_id" column_invisible="1" />
+                            <field name="currency_id" column_invisible="1" />
+                            <field name="supplier_identification" />
+                            <field name="document_type" />
+                            <field name="establishment" />
+                            <field name="emission_point" />
+                            <field name="sequential" />
+                            <field name="issue_date" />
+                            <field name="taxable_base" sum="Total" />
+                            <field name="tax_amount" sum="Total" />
+                        </list>
+                    </field>
+                </page>
+            </xpath>
+        </field>
+    </record>
+</odoo>

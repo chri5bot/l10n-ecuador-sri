@@ -1,0 +1,651 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* l10n_ec_sri_purchase
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 19.0-20260926\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-10-27 17:23+0000\n"
+"PO-Revision-Date: 2026-10-27 17:23+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: l10n_ec_sri_purchase
+#. odoo-python
+#: code:addons/l10n_ec_sri_purchase/models/sri_received_document.py:0
+msgid ""
+"%(company)s has no purchase tax for the SRI tax %(code)s, percentage code "
+"%(percentage)s. Create it (or set its SRI percentage code) and import the "
+"voucher again."
+msgstr ""
+
+#. module: l10n_ec_sri_purchase
+#. odoo-python
+#: code:addons/l10n_ec_sri_purchase/models/sri_received_document.py:0
+msgid "%s has no purchase journal."
+msgstr ""
+
+#. module: l10n_ec_sri_purchase
+#. odoo-python
+#: code:addons/l10n_ec_sri_purchase/wizard/sri_received_import_wizard.py:0
+msgid "%(name)s is too large: at most %(count)s XML files of 5 MB are accepted."
+msgstr ""
+
+#. module: l10n_ec_sri_purchase
+#: model:ir.model.fields.selection,name:l10n_ec_sri_purchase.selection__res_company__l10n_ec_sri_purchase_support_code__00
+msgid "00 - Not applicable"
+msgstr ""
+
+#. module: l10n_ec_sri_purchase
+#: model:ir.model.fields.selection,name:l10n_ec_sri_purchase.selection__res_company__l10n_ec_sri_purchase_support_code__01
+msgid ""
+"01 - VAT tax credit for purchases of goods and services other than inventory"
+" and fixed assets"
+msgstr ""
+
+#. module: l10n_ec_sri_purchase
+#: model:ir.model.fields.selection,name:l10n_ec_sri_purchase.selection__res_company__l10n_ec_sri_purchase_support_code__02
+msgid ""
+"02 - Cost or expense for income tax for purchases of goods and services "
+"other than inventory and fixed assets"
+msgstr ""
+
+#. module: l10n_ec_sri_purchase
+#: model:ir.model.fields.selection,name:l10n_ec_sri_purchase.selection__res_company__l10n_ec_sri_purchase_support_code__03
+msgid "03 - Fixed assets - VAT tax credit"
+msgstr ""
+
+#. module: l10n_ec_sri_purchase
+#: model:ir.model.fields.selection,name:l10n_ec_sri_purchase.selection__res_company__l10n_ec_sri_purchase_support_code__04
+msgid "04 - Fixed assets - cost or expense for income tax"
+msgstr ""
+
+#. module: l10n_ec_sri_purchase
+#: model:ir.model.fields.selection,name:l10n_ec_sri_purchase.selection__res_company__l10n_ec_sri_purchase_support_code__05
+msgid ""
+"05 - Settlement of travel, lodging and food expenses for income tax (in the "
+"name of employees, not the company)"
+msgstr ""
+
+#. module: l10n_ec_sri_purchase
+#: model:ir.model.fields.selection,name:l10n_ec_sri_purchase.selection__res_company__l10n_ec_sri_purchase_support_code__06
+msgid "06 - Inventory - VAT tax credit"
+msgstr ""
+
+#. module: l10n_ec_sri_purchase
+#: model:ir.model.fields.selection,name:l10n_ec_sri_purchase.selection__res_company__l10n_ec_sri_purchase_support_code__07
+msgid "07 - Inventory - cost or expense for income tax"
+msgstr ""
+
+#. module: l10n_ec_sri_purchase
+#: model:ir.model.fields.selection,name:l10n_ec_sri_purchase.selection__res_company__l10n_ec_sri_purchase_support_code__08
+msgid "08 - Amount paid to request an expense reimbursement (intermediary)"
+msgstr ""
+
+#. module: l10n_ec_sri_purchase
+#: model:ir.model.fields.selection,name:l10n_ec_sri_purchase.selection__res_company__l10n_ec_sri_purchase_support_code__09
+msgid "09 - Reimbursement for insurance claims"
+msgstr ""
+
+#. module: l10n_ec_sri_purchase
+#: model:ir.model.fields.selection,name:l10n_ec_sri_purchase.selection__res_company__l10n_ec_sri_purchase_support_code__10
+msgid "10 - Distribution of dividends, benefits or profits"
+msgstr ""
+
+#. module: l10n_ec_sri_purchase
+#: model:ir.model.fields.selection,name:l10n_ec_sri_purchase.selection__res_company__l10n_ec_sri_purchase_support_code__11
+msgid "11 - Debit or collection agreements for financial institutions"
+msgstr ""
+
+#. module: l10n_ec_sri_purchase
+#: model:ir.model.fields.selection,name:l10n_ec_sri_purchase.selection__res_company__l10n_ec_sri_purchase_support_code__12
+msgid "12 - Presumptive taxes and withholdings"
+msgstr ""
+
+#. module: l10n_ec_sri_purchase
+#: model:ir.model.fields.selection,name:l10n_ec_sri_purchase.selection__res_company__l10n_ec_sri_purchase_support_code__13
+msgid ""
+"13 - Amounts recognised by public sector entities in favour of taxpayers"
+msgstr ""
+
+#. module: l10n_ec_sri_purchase
+#: model:ir.model.fields.selection,name:l10n_ec_sri_purchase.selection__res_company__l10n_ec_sri_purchase_support_code__14
+msgid ""
+"14 - Amounts invoiced by partners to transport operators (not an operator "
+"expense)"
+msgstr ""
+
+#. module: l10n_ec_sri_purchase
+#: model:ir.model.fields.selection,name:l10n_ec_sri_purchase.selection__res_company__l10n_ec_sri_purchase_support_code__15
+msgid "15 - Payments for own and third-party consumption of digital services"
+msgstr ""
+
+#. module: l10n_ec_sri_purchase
+#: model_terms:ir.ui.view,arch_db:l10n_ec_sri_purchase.view_move_form_l10n_ec_sri_purchase
+msgid ""
+"<strong>Supplier voucher:</strong>\n"
+"                    the total of this bill differs from the total of the voucher it was\n"
+"                    imported from. Check the lines before posting."
+msgstr ""
+
+#. module: l10n_ec_sri_purchase
+#. odoo-python
+#: code:addons/l10n_ec_sri_purchase/models/sri_received_document.py:0
+msgid "A vendor bill with this access key already exists: %s."
+msgstr ""
+
+#. module: l10n_ec_sri_purchase
+#: model:ir.model.fields,field_description:l10n_ec_sri_purchase.field_l10n_ec_sri_received_document__access_key
+msgid "Access Key"
+msgstr ""
+
+#. module: l10n_ec_sri_purchase
+#: model:ir.model.fields,field_description:l10n_ec_sri_purchase.field_l10n_ec_sri_received_import_wizard__access_keys
+msgid "Access Keys"
+msgstr ""
+
+#. module: l10n_ec_sri_purchase
+#: model:ir.model.fields,help:l10n_ec_sri_purchase.field_res_company__l10n_ec_sri_purchase_expense_account_id
+#: model:ir.model.fields,help:l10n_ec_sri_purchase.field_res_config_settings__l10n_ec_sri_purchase_expense_account_id
+msgid ""
+"Account of the bill lines whose product is unknown. Leave empty to use the "
+"default account of the purchase journal."
+msgstr ""
+
+#. module: l10n_ec_sri_purchase
+#: model:ir.model.fields,field_description:l10n_ec_sri_purchase.field_l10n_ec_sri_received_document__attempts
+msgid "Attempts"
+msgstr ""
+
+#. module: l10n_ec_sri_purchase
+#: model:ir.model.fields,field_description:l10n_ec_sri_purchase.field_res_company__l10n_ec_sri_purchase_online_check
+#: model:ir.model.fields,field_description:l10n_ec_sri_purchase.field_res_config_settings__l10n_ec_sri_purchase_online_check
+msgid "Check Received Vouchers at the SRI"
+msgstr ""
+
+#. module: l10n_ec_sri_purchase
+#: model_terms:ir.ui.view,arch_db:l10n_ec_sri_purchase.view_sri_received_import_wizard_form
+msgid "Close"
+msgstr ""
+
+#. module: l10n_ec_sri_purchase
+#: model:ir.model,name:l10n_ec_sri_purchase.model_res_company
+msgid "Companies"
+msgstr ""
+
+#. module: l10n_ec_sri_purchase
+#: model:ir.model.fields,field_description:l10n_ec_sri_purchase.field_l10n_ec_sri_received_document__company_id
+#: model:ir.model.fields,field_description:l10n_ec_sri_purchase.field_l10n_ec_sri_received_import_wizard__company_id
+msgid "Company"
+msgstr ""
+
+#. module: l10n_ec_sri_purchase
+#: model:ir.model,name:l10n_ec_sri_purchase.model_res_config_settings
+msgid "Config Settings"
+msgstr ""
+
+#. module: l10n_ec_sri_purchase
+#: model:ir.model.fields,field_description:l10n_ec_sri_purchase.field_l10n_ec_sri_received_document__create_uid
+#: model:ir.model.fields,field_description:l10n_ec_sri_purchase.field_l10n_ec_sri_received_import_wizard__create_uid
+msgid "Created by"
+msgstr ""
+
+#. module: l10n_ec_sri_purchase
+#: model:ir.model.fields,field_description:l10n_ec_sri_purchase.field_l10n_ec_sri_received_document__create_date
+#: model:ir.model.fields,field_description:l10n_ec_sri_purchase.field_l10n_ec_sri_received_import_wizard__create_date
+msgid "Created on"
+msgstr ""
+
+#. module: l10n_ec_sri_purchase
+#: model:ir.model.fields.selection,name:l10n_ec_sri_purchase.selection__l10n_ec_sri_received_document__doc_type__04
+msgid "Credit Note"
+msgstr ""
+
+#. module: l10n_ec_sri_purchase
+#: model:ir.model.fields,field_description:l10n_ec_sri_purchase.field_l10n_ec_sri_received_document__currency_id
+msgid "Currency"
+msgstr ""
+
+#. module: l10n_ec_sri_purchase
+#: model:ir.model.fields,field_description:l10n_ec_sri_purchase.field_l10n_ec_sri_received_document__issue_date
+msgid "Date"
+msgstr ""
+
+#. module: l10n_ec_sri_purchase
+#: model:ir.model.fields.selection,name:l10n_ec_sri_purchase.selection__l10n_ec_sri_received_document__doc_type__05
+msgid "Debit Note"
+msgstr ""
+
+#. module: l10n_ec_sri_purchase
+#: model:ir.model.fields,field_description:l10n_ec_sri_purchase.field_res_company__l10n_ec_sri_purchase_expense_account_id
+#: model:ir.model.fields,field_description:l10n_ec_sri_purchase.field_res_config_settings__l10n_ec_sri_purchase_expense_account_id
+msgid "Default Expense Account"
+msgstr ""
+
+#. module: l10n_ec_sri_purchase
+#: model:ir.model.fields,field_description:l10n_ec_sri_purchase.field_res_company__l10n_ec_sri_purchase_support_code
+#: model:ir.model.fields,field_description:l10n_ec_sri_purchase.field_res_config_settings__l10n_ec_sri_purchase_support_code
+msgid "Default Support Type (SRI)"
+msgstr ""
+
+#. module: l10n_ec_sri_purchase
+#: model:ir.model.fields,field_description:l10n_ec_sri_purchase.field_l10n_ec_sri_received_document__totals_mismatch
+msgid "Differs from the Bill"
+msgstr ""
+
+#. module: l10n_ec_sri_purchase
+#: model:ir.model.fields,field_description:l10n_ec_sri_purchase.field_account_bank_statement_line__l10n_ec_sri_received_mismatch
+#: model:ir.model.fields,field_description:l10n_ec_sri_purchase.field_account_move__l10n_ec_sri_received_mismatch
+msgid "Differs from the Voucher"
+msgstr ""
+
+#. module: l10n_ec_sri_purchase
+#: model:ir.model.fields,field_description:l10n_ec_sri_purchase.field_account_move__display_name
+#: model:ir.model.fields,field_description:l10n_ec_sri_purchase.field_l10n_ec_sri_received_document__display_name
+#: model:ir.model.fields,field_description:l10n_ec_sri_purchase.field_l10n_ec_sri_received_import_wizard__display_name
+#: model:ir.model.fields,field_description:l10n_ec_sri_purchase.field_res_company__display_name
+#: model:ir.model.fields,field_description:l10n_ec_sri_purchase.field_res_config_settings__display_name
+msgid "Display Name"
+msgstr ""
+
+#. module: l10n_ec_sri_purchase
+#: model:ir.model.fields.selection,name:l10n_ec_sri_purchase.selection__l10n_ec_sri_received_import_wizard__state__done
+msgid "Done"
+msgstr ""
+
+#. module: l10n_ec_sri_purchase
+#: model:ir.model.fields.selection,name:l10n_ec_sri_purchase.selection__l10n_ec_sri_received_import_wizard__state__draft
+msgid "Draft"
+msgstr ""
+
+#. module: l10n_ec_sri_purchase
+#: model:ir.model.fields.selection,name:l10n_ec_sri_purchase.selection__l10n_ec_sri_received_document__state__duplicate
+msgid "Duplicate"
+msgstr ""
+
+#. module: l10n_ec_sri_purchase
+#. odoo-python
+#: code:addons/l10n_ec_sri_purchase/wizard/sri_received_import_wizard.py:0
+msgid "Duplicates"
+msgstr ""
+
+#. module: l10n_ec_sri_purchase
+#: model:ir.model.fields.selection,name:l10n_ec_sri_purchase.selection__l10n_ec_sri_received_document__state__error
+msgid "Error"
+msgstr ""
+
+#. module: l10n_ec_sri_purchase
+#. odoo-python
+#: code:addons/l10n_ec_sri_purchase/wizard/sri_received_import_wizard.py:0
+msgid "Errors"
+msgstr ""
+
+#. module: l10n_ec_sri_purchase
+#: model_terms:ir.ui.view,arch_db:l10n_ec_sri_purchase.res_config_settings_view_form_l10n_ec_sri_purchase
+msgid "How the XML received from suppliers becomes a draft vendor bill."
+msgstr ""
+
+#. module: l10n_ec_sri_purchase
+#: model:ir.model.fields,field_description:l10n_ec_sri_purchase.field_account_move__id
+#: model:ir.model.fields,field_description:l10n_ec_sri_purchase.field_l10n_ec_sri_received_document__id
+#: model:ir.model.fields,field_description:l10n_ec_sri_purchase.field_l10n_ec_sri_received_import_wizard__id
+#: model:ir.model.fields,field_description:l10n_ec_sri_purchase.field_res_company__id
+#: model:ir.model.fields,field_description:l10n_ec_sri_purchase.field_res_config_settings__id
+msgid "ID"
+msgstr ""
+
+#. module: l10n_ec_sri_purchase
+#: model_terms:ir.ui.view,arch_db:l10n_ec_sri_purchase.view_sri_received_import_wizard_form
+msgid "Import"
+msgstr ""
+
+#. module: l10n_ec_sri_purchase
+#: model:ir.actions.act_window,name:l10n_ec_sri_purchase.action_sri_received_import_wizard
+#: model:ir.model,name:l10n_ec_sri_purchase.model_l10n_ec_sri_received_import_wizard
+#: model:ir.ui.menu,name:l10n_ec_sri_purchase.menu_l10n_ec_sri_received_import
+msgid "Import Supplier Vouchers"
+msgstr ""
+
+#. module: l10n_ec_sri_purchase
+#. odoo-python
+#: code:addons/l10n_ec_sri_purchase/wizard/sri_received_import_wizard.py:0
+#: model:ir.model.fields.selection,name:l10n_ec_sri_purchase.selection__l10n_ec_sri_received_document__state__imported
+#: model_terms:ir.ui.view,arch_db:l10n_ec_sri_purchase.view_sri_received_document_search
+msgid "Imported"
+msgstr ""
+
+#. module: l10n_ec_sri_purchase
+#. odoo-python
+#: code:addons/l10n_ec_sri_purchase/models/sri_received_document.py:0
+msgid ""
+"Imported from voucher %(key)s. The bill total %(bill)s differs from the "
+"voucher total %(voucher)s: check the lines."
+msgstr ""
+
+#. module: l10n_ec_sri_purchase
+#: model:ir.model.fields.selection,name:l10n_ec_sri_purchase.selection__l10n_ec_sri_received_document__doc_type__01
+msgid "Invoice"
+msgstr ""
+
+#. module: l10n_ec_sri_purchase
+#: model:ir.model.fields,field_description:l10n_ec_sri_purchase.field_l10n_ec_sri_received_document__issuer_name
+#: model_terms:ir.ui.view,arch_db:l10n_ec_sri_purchase.view_sri_received_document_search
+msgid "Issuer"
+msgstr ""
+
+#. module: l10n_ec_sri_purchase
+#: model:ir.model.fields,field_description:l10n_ec_sri_purchase.field_l10n_ec_sri_received_document__issuer_ruc
+msgid "Issuer RUC"
+msgstr ""
+
+#. module: l10n_ec_sri_purchase
+#. odoo-python
+#: code:addons/l10n_ec_sri_purchase/wizard/sri_received_import_wizard.py:0
+msgid "It is not an XML or ZIP file."
+msgstr ""
+
+#. module: l10n_ec_sri_purchase
+#: model:ir.model,name:l10n_ec_sri_purchase.model_account_move
+msgid "Journal Entry"
+msgstr ""
+
+#. module: l10n_ec_sri_purchase
+#: model:ir.model.fields,field_description:l10n_ec_sri_purchase.field_l10n_ec_sri_received_document__write_uid
+#: model:ir.model.fields,field_description:l10n_ec_sri_purchase.field_l10n_ec_sri_received_import_wizard__write_uid
+msgid "Last Updated by"
+msgstr ""
+
+#. module: l10n_ec_sri_purchase
+#: model:ir.model.fields,field_description:l10n_ec_sri_purchase.field_l10n_ec_sri_received_document__write_date
+#: model:ir.model.fields,field_description:l10n_ec_sri_purchase.field_l10n_ec_sri_received_import_wizard__write_date
+msgid "Last Updated on"
+msgstr ""
+
+#. module: l10n_ec_sri_purchase
+#. odoo-python
+#: code:addons/l10n_ec_sri_purchase/models/sri_received_document.py:0
+msgid "Not checked at the SRI."
+msgstr ""
+
+#. module: l10n_ec_sri_purchase
+#: model:ir.model.fields,field_description:l10n_ec_sri_purchase.field_l10n_ec_sri_received_document__number
+msgid "Number"
+msgstr ""
+
+#. module: l10n_ec_sri_purchase
+#: model_terms:ir.ui.view,arch_db:l10n_ec_sri_purchase.view_sri_received_import_wizard_form
+msgid "One access key per line"
+msgstr ""
+
+#. module: l10n_ec_sri_purchase
+#: model_terms:ir.ui.view,arch_db:l10n_ec_sri_purchase.view_sri_received_document_form
+msgid "Open Bill"
+msgstr ""
+
+#. module: l10n_ec_sri_purchase
+#: model:ir.model.fields,help:l10n_ec_sri_purchase.field_l10n_ec_sri_received_import_wizard__access_keys
+msgid "Paste access keys, one per line or separated by spaces."
+msgstr ""
+
+#. module: l10n_ec_sri_purchase
+#: model:ir.model.fields.selection,name:l10n_ec_sri_purchase.selection__l10n_ec_sri_received_document__state__pending
+#: model_terms:ir.ui.view,arch_db:l10n_ec_sri_purchase.view_sri_received_document_search
+msgid "Pending"
+msgstr ""
+
+#. module: l10n_ec_sri_purchase
+#: model:ir.model.fields,help:l10n_ec_sri_purchase.field_res_company__l10n_ec_sri_purchase_online_check
+#: model:ir.model.fields,help:l10n_ec_sri_purchase.field_res_config_settings__l10n_ec_sri_purchase_online_check
+msgid ""
+"Query the SRI for the access key of every imported XML to discard vouchers "
+"that are not authorized or were voided. Disable it only when the SRI is "
+"unreachable."
+msgstr ""
+
+#. module: l10n_ec_sri_purchase
+#. odoo-python
+#: code:addons/l10n_ec_sri_purchase/wizard/sri_received_import_wizard.py:0
+msgid "Queued"
+msgstr ""
+
+#. module: l10n_ec_sri_purchase
+#: model:ir.model,name:l10n_ec_sri_purchase.model_l10n_ec_sri_received_document
+msgid "Received SRI Voucher"
+msgstr ""
+
+#. module: l10n_ec_sri_purchase
+#: model:ir.model.fields,field_description:l10n_ec_sri_purchase.field_account_bank_statement_line__l10n_ec_sri_received_id
+#: model:ir.model.fields,field_description:l10n_ec_sri_purchase.field_account_move__l10n_ec_sri_received_id
+msgid "Received Voucher"
+msgstr ""
+
+#. module: l10n_ec_sri_purchase
+#: model:ir.actions.act_window,name:l10n_ec_sri_purchase.action_sri_received_document
+msgid "Received Vouchers"
+msgstr ""
+
+#. module: l10n_ec_sri_purchase
+#: model:ir.ui.menu,name:l10n_ec_sri_purchase.menu_l10n_ec_sri_received
+msgid "Received Vouchers (SRI)"
+msgstr ""
+
+#. module: l10n_ec_sri_purchase
+#. odoo-python
+#: code:addons/l10n_ec_sri_purchase/wizard/sri_received_import_wizard.py:0
+#: model:ir.model.fields.selection,name:l10n_ec_sri_purchase.selection__l10n_ec_sri_received_document__state__rejected
+msgid "Rejected"
+msgstr ""
+
+#. module: l10n_ec_sri_purchase
+#: model_terms:ir.ui.view,arch_db:l10n_ec_sri_purchase.view_sri_received_document_search
+msgid "Rejected or Error"
+msgstr ""
+
+#. module: l10n_ec_sri_purchase
+#: model:ir.model.fields,field_description:l10n_ec_sri_purchase.field_l10n_ec_sri_received_import_wizard__report_filename
+msgid "Report Filename"
+msgstr ""
+
+#. module: l10n_ec_sri_purchase
+#: model_terms:ir.ui.view,arch_db:l10n_ec_sri_purchase.view_sri_received_document_form
+msgid "Retry"
+msgstr ""
+
+#. module: l10n_ec_sri_purchase
+#: model:ir.model.fields,field_description:l10n_ec_sri_purchase.field_l10n_ec_sri_received_document__messages
+#: model_terms:ir.ui.view,arch_db:l10n_ec_sri_purchase.view_sri_received_document_form
+msgid "SRI Messages"
+msgstr ""
+
+#. module: l10n_ec_sri_purchase
+#: model:ir.model.fields,field_description:l10n_ec_sri_purchase.field_l10n_ec_sri_received_import_wizard__report_file
+msgid "SRI Report (.txt)"
+msgstr ""
+
+#. module: l10n_ec_sri_purchase
+#: model:ir.actions.server,name:l10n_ec_sri_purchase.ir_cron_fetch_received_ir_actions_server
+msgid "SRI: fetch received supplier vouchers"
+msgstr ""
+
+#. module: l10n_ec_sri_purchase
+#. odoo-python
+#: code:addons/l10n_ec_sri_purchase/models/sri_received_document.py:0
+msgid "Set the RUC of %s before importing vouchers."
+msgstr ""
+
+#. module: l10n_ec_sri_purchase
+#: model:ir.model.fields,field_description:l10n_ec_sri_purchase.field_l10n_ec_sri_received_document__state
+#: model:ir.model.fields,field_description:l10n_ec_sri_purchase.field_l10n_ec_sri_received_import_wizard__state
+msgid "State"
+msgstr ""
+
+#. module: l10n_ec_sri_purchase
+#: model_terms:ir.ui.view,arch_db:l10n_ec_sri_purchase.view_sri_received_document_search
+msgid "Status"
+msgstr ""
+
+#. module: l10n_ec_sri_purchase
+#: model:ir.model.fields,field_description:l10n_ec_sri_purchase.field_l10n_ec_sri_received_import_wizard__summary
+msgid "Summary"
+msgstr ""
+
+#. module: l10n_ec_sri_purchase
+#: model_terms:ir.ui.view,arch_db:l10n_ec_sri_purchase.res_config_settings_view_form_l10n_ec_sri_purchase
+msgid "Supplier vouchers"
+msgstr ""
+
+#. module: l10n_ec_sri_purchase
+#. odoo-python
+#: code:addons/l10n_ec_sri_purchase/models/sri_received_document.py:0
+msgid "The SRI did not answer after %(count)s attempts: %(reason)s"
+msgstr ""
+
+#. module: l10n_ec_sri_purchase
+#. odoo-python
+#: code:addons/l10n_ec_sri_purchase/models/sri_received_document.py:0
+msgid "The SRI has no authorization for this access key."
+msgstr ""
+
+#. module: l10n_ec_sri_purchase
+#. odoo-python
+#: code:addons/l10n_ec_sri_purchase/models/sri_received_document.py:0
+msgid "The bill total %(bill)s differs from the voucher total %(voucher)s."
+msgstr ""
+
+#. module: l10n_ec_sri_purchase
+#: model_terms:ir.ui.view,arch_db:l10n_ec_sri_purchase.view_sri_received_document_form
+msgid "The bill total differs from the voucher total: check the bill lines."
+msgstr ""
+
+#. module: l10n_ec_sri_purchase
+#. odoo-python
+#: code:addons/l10n_ec_sri_purchase/wizard/sri_received_import_wizard.py:0
+msgid "The queued vouchers are fetched in the background in a few minutes."
+msgstr ""
+
+#. module: l10n_ec_sri_purchase
+#: model:ir.model.constraint,message:l10n_ec_sri_purchase.constraint_l10n_ec_sri_received_document_access_key_company_unique
+msgid "This access key was already received by the company."
+msgstr ""
+
+#. module: l10n_ec_sri_purchase
+#. odoo-python
+#: code:addons/l10n_ec_sri_purchase/models/sri_received_document.py:0
+msgid "This voucher was not issued to %s."
+msgstr ""
+
+#. module: l10n_ec_sri_purchase
+#: model:ir.model.fields,field_description:l10n_ec_sri_purchase.field_l10n_ec_sri_received_document__total
+#: model_terms:ir.ui.view,arch_db:l10n_ec_sri_purchase.view_sri_received_document_list
+msgid "Total"
+msgstr ""
+
+#. module: l10n_ec_sri_purchase
+#: model_terms:ir.ui.view,arch_db:l10n_ec_sri_purchase.view_sri_received_document_search
+msgid "Total Differs"
+msgstr ""
+
+#. module: l10n_ec_sri_purchase
+#: model:ir.model.fields,field_description:l10n_ec_sri_purchase.field_l10n_ec_sri_received_document__doc_type
+#: model_terms:ir.ui.view,arch_db:l10n_ec_sri_purchase.view_sri_received_document_search
+msgid "Type"
+msgstr ""
+
+#. module: l10n_ec_sri_purchase
+#. odoo-python
+#: code:addons/l10n_ec_sri_purchase/wizard/sri_received_import_wizard.py:0
+msgid ""
+"Upload XML files or the SRI report, or paste access keys: nothing to import."
+msgstr ""
+
+#. module: l10n_ec_sri_purchase
+#: model_terms:ir.ui.view,arch_db:l10n_ec_sri_purchase.view_sri_received_import_wizard_form
+msgid ""
+"Upload the XML files your suppliers sent (or a ZIP of them), the\n"
+"                        \"comprobantes recibidos\" report downloaded from the SRI portal, or paste\n"
+"                        access keys. Each voucher becomes a draft vendor bill."
+msgstr ""
+
+#. module: l10n_ec_sri_purchase
+#: model:ir.model.fields,field_description:l10n_ec_sri_purchase.field_l10n_ec_sri_received_document__move_id
+msgid "Vendor Bill"
+msgstr ""
+
+#. module: l10n_ec_sri_purchase
+#: model:ir.model.fields,field_description:l10n_ec_sri_purchase.field_l10n_ec_sri_received_import_wizard__result_ids
+msgid "Vouchers"
+msgstr ""
+
+#. module: l10n_ec_sri_purchase
+#. odoo-python
+#: code:addons/l10n_ec_sri_purchase/wizard/sri_received_import_wizard.py:0
+msgid "Waiting for the SRI"
+msgstr ""
+
+#. module: l10n_ec_sri_purchase
+#: model:ir.model.fields,help:l10n_ec_sri_purchase.field_l10n_ec_sri_received_document__messages
+msgid "What the SRI answered, or why the voucher was not imported."
+msgstr ""
+
+#. module: l10n_ec_sri_purchase
+#: model:ir.model.fields,field_description:l10n_ec_sri_purchase.field_l10n_ec_sri_received_document__xml_attachment_id
+msgid "XML"
+msgstr ""
+
+#. module: l10n_ec_sri_purchase
+#: model:ir.model.fields,field_description:l10n_ec_sri_purchase.field_l10n_ec_sri_received_import_wizard__xml_file_ids
+msgid "XML or ZIP Files"
+msgstr ""
+
+#. module: l10n_ec_sri_purchase
+#: model_terms:ir.ui.view,arch_db:l10n_ec_sri_purchase.view_sri_received_import_wizard_form
+msgid "XML or ZIP files"
+msgstr ""
+
+#. module: l10n_ec_sri_purchase
+#: model:ir.model.fields,help:l10n_ec_sri_purchase.field_res_company__l10n_ec_sri_purchase_support_code
+#: model:ir.model.fields,help:l10n_ec_sri_purchase.field_res_config_settings__l10n_ec_sri_purchase_support_code
+msgid ""
+"codSustento set on the imported bills (ATS table 5). Editable on each bill."
+msgstr ""
+
+#. module: l10n_ec_sri_purchase
+#. odoo-python
+#: code:addons/l10n_ec_sri_purchase/models/sri_received_document.py:0
+msgid "Invalid access key."
+msgstr ""
+
+#. module: l10n_ec_sri_purchase
+#. odoo-python
+#: code:addons/l10n_ec_sri_purchase/wizard/sri_received_import_wizard.py:0
+msgid "The ZIP file is corrupt or truncated."
+msgstr ""
+
+#. module: l10n_ec_sri_purchase
+#. odoo-python
+#: code:addons/l10n_ec_sri_purchase/wizard/sri_received_import_wizard.py:0
+msgid "It is not an XML file."
+msgstr ""
+
+#. module: l10n_ec_sri_purchase
+#. odoo-python
+#: code:addons/l10n_ec_sri_purchase/wizard/sri_received_import_wizard.py:0
+msgid "The ZIP entry uses an unsupported compression or is encrypted."
+msgstr ""
+
+#. module: l10n_ec_sri_purchase
+#. odoo-python
+#: code:addons/l10n_ec_sri_purchase/wizard/sri_received_import_wizard.py:0
+msgid "The ZIP entry is corrupt."
+msgstr ""
+
+#. module: l10n_ec_sri_purchase
+#. odoo-python
+#: code:addons/l10n_ec_sri_purchase/wizard/sri_received_import_wizard.py:0
+msgid "Skipped"
+msgstr ""

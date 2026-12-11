@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<odoo>
+    <record id="view_sri_void_wizard_form" model="ir.ui.view">
+        <field name="name">l10n_ec.sri.void.wizard.form</field>
+        <field name="model">l10n_ec.sri.void.wizard</field>
+        <field name="arch" type="xml">
+            <form>
+                <div class="alert alert-warning" role="alert">
+                    <span
+                    >Void the document in the SRI portal first (Anulación de comprobantes electrónicos), then record it here. This does not send anything to the SRI. The document keeps its access key and sequential and can never be issued again. Deadlines and exceptions are set by the SRI: confirm them with your accountant.</span>
+                </div>
+                <group>
+                    <field name="document_id" />
+                    <field name="voided_date" />
+                    <field name="reference" />
+                </group>
+                <footer>
+                    <button
+                        name="action_confirm"
+                        type="object"
+                        string="Mark as voided"
+                        class="btn-primary"
+                        data-hotkey="q"
+                    />
+                    <button string="Cancel" special="cancel" data-hotkey="x" />
+                </footer>
+            </form>
+        </field>
+    </record>
+</odoo>

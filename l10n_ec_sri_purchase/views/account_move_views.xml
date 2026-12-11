@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<odoo>
+    <record id="view_move_form_l10n_ec_sri_purchase" model="ir.ui.view">
+        <field name="name">account.move.form.l10n_ec_sri_purchase</field>
+        <field name="model">account.move</field>
+        <field name="inherit_id" ref="account.view_move_form" />
+        <field name="arch" type="xml">
+            <xpath expr="//sheet" position="before">
+                <field name="l10n_ec_sri_received_mismatch" invisible="1" />
+                <div
+                    class="alert alert-warning mb-0"
+                    role="alert"
+                    invisible="not l10n_ec_sri_received_mismatch"
+                >
+                    <strong>Supplier voucher:</strong>
+                    the total of this bill differs from the total of the voucher it was
+                    imported from. Check the lines before posting.
+                </div>
+            </xpath>
+        </field>
+    </record>
+</odoo>

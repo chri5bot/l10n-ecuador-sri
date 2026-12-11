@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<notaDebito id="comprobante" version="1.0.0">
+  <infoTributaria>
+    <ambiente>1</ambiente>
+    <tipoEmision>1</tipoEmision>
+    <razonSocial>Empresa de Pruebas S.A.</razonSocial>
+    <nombreComercial>Empresa Pruebas</nombreComercial>
+    <ruc>1799000012001</ruc>
+    <claveAcceso>1210202605179900001200110010020000000021234567815</claveAcceso>
+    <codDoc>05</codDoc>
+    <estab>001</estab>
+    <ptoEmi>002</ptoEmi>
+    <secuencial>000000002</secuencial>
+    <dirMatriz>Calle Falsa 123 y Av. Perú, Quito</dirMatriz>
+    <agenteRetencion>1</agenteRetencion>
+    <contribuyenteRimpe>CONTRIBUYENTE RÉGIMEN RIMPE</contribuyenteRimpe>
+  </infoTributaria>
+  <infoNotaDebito>
+    <fechaEmision>12/10/2026</fechaEmision>
+    <dirEstablecimiento>Calle Inventada S/N y Calle Falsa</dirEstablecimiento>
+    <tipoIdentificacionComprador>04</tipoIdentificacionComprador>
+    <razonSocialComprador>PRUEBAS SERVICIO DE RENTAS INTERNAS</razonSocialComprador>
+    <identificacionComprador>1700000019001</identificacionComprador>
+    <contribuyenteEspecial>5368</contribuyenteEspecial>
+    <obligadoContabilidad>SI</obligadoContabilidad>
+    <codDocModificado>01</codDocModificado>
+    <numDocModificado>001-002-000000015</numDocModificado>
+    <fechaEmisionDocSustento>10/10/2026</fechaEmisionDocSustento>
+    <totalSinImpuestos>15.00</totalSinImpuestos>
+    <impuestos>
+      <impuesto>
+        <codigo>2</codigo>
+        <codigoPorcentaje>4</codigoPorcentaje>
+        <tarifa>15.00</tarifa>
+        <baseImponible>15.00</baseImponible>
+        <valor>2.25</valor>
+      </impuesto>
+    </impuestos>
+    <valorTotal>17.25</valorTotal>
+    <pagos>
+      <pago>
+        <formaPago>20</formaPago>
+        <total>17.25</total>
+      </pago>
+    </pagos>
+  </infoNotaDebito>
+  <motivos>
+    <motivo>
+      <razon>Interés por mora</razon>
+      <valor>10.00</valor>
+    </motivo>
+    <motivo>
+      <razon>Gastos de cobranza</razon>
+      <valor>5.00</valor>
+    </motivo>
+  </motivos>
+  <infoAdicional>
+    <campoAdicional nombre="Email">compras@example.com</campoAdicional>
+    <campoAdicional nombre="RUC Proveedor">1790012345001</campoAdicional>
+  </infoAdicional>
+</notaDebito>
