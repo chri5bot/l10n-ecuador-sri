@@ -1,4 +1,4 @@
-# Ecuador SRI electronic invoicing for Odoo
+# Ecuador localization for Odoo: SRI electronic invoicing, Supercias, bank files and payroll
 
 Odoo Community modules for Ecuador: electronic invoices, credit and debit notes,
 withholdings, purchase settlements and dispatch guides for the SRI; supplier vouchers,
