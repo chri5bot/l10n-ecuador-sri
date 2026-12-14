@@ -11,20 +11,23 @@ addons without active maintenance; contributions are welcome there too.
 
 Licence: AGPL-3. Status: beta. The tests use a simulated SRI only (see [Tests](#tests)).
 
-[//]: # "addons"
+<!-- prettier-ignore-start -->
+[//]: # (addons)
 
-## Available addons
+Available addons
+----------------
+addon | version | maintainers | summary
+--- | --- | --- | ---
+[l10n_ec_bank](l10n_ec_bank/) | 19.0.1.0.0 | <a href='https://github.com/chri5bot'><img src='https://github.com/chri5bot.png' width='32' height='32' style='border-radius:50%;' alt='chri5bot'/></a> | Export supplier payments as the CM SHORT bank file (Pichincha, Internacional, BGR)
+[l10n_ec_payroll](l10n_ec_payroll/) | 19.0.1.16.0 | <a href='https://github.com/chri5bot'><img src='https://github.com/chri5bot.png' width='32' height='32' style='border-radius:50%;' alt='chri5bot'/></a> | Ecuadorian payroll on OCA payroll (IESS, décimos, fondos de reserva)
+[l10n_ec_sri](l10n_ec_sri/) | 19.0.1.7.0 | <a href='https://github.com/chri5bot'><img src='https://github.com/chri5bot.png' width='32' height='32' style='border-radius:50%;' alt='chri5bot'/></a> | Electronic invoices, credit and debit notes and withholdings for the SRI (Ecuador)
+[l10n_ec_sri_pos](l10n_ec_sri_pos/) | 19.0.1.0.0 | <a href='https://github.com/chri5bot'><img src='https://github.com/chri5bot.png' width='32' height='32' style='border-radius:50%;' alt='chri5bot'/></a> | Every point of sale order becomes an electronic invoice signed and sent to the SRI
+[l10n_ec_sri_purchase](l10n_ec_sri_purchase/) | 19.0.1.0.0 | <a href='https://github.com/chri5bot'><img src='https://github.com/chri5bot.png' width='32' height='32' style='border-radius:50%;' alt='chri5bot'/></a> | Import the electronic vouchers received from suppliers as draft vendor bills
+[l10n_ec_sri_stock](l10n_ec_sri_stock/) | 19.0.1.1.0 | <a href='https://github.com/chri5bot'><img src='https://github.com/chri5bot.png' width='32' height='32' style='border-radius:50%;' alt='chri5bot'/></a> | Electronic dispatch guide (guía de remisión) for the SRI (Ecuador) from delivery orders
+[l10n_ec_supercias](l10n_ec_supercias/) | 19.0.1.0.0 | <a href='https://github.com/chri5bot'><img src='https://github.com/chri5bot.png' width='32' height='32' style='border-radius:50%;' alt='chri5bot'/></a> | Annual ESF and ERI TXT files for the Superintendencia de Compañías portal
 
-| addon                                         | version    | maintainers                                                                                                                                             | summary                                                                                 |
-| --------------------------------------------- | ---------- | ------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------- |
-| [l10n_ec_bank](l10n_ec_bank/)                 | 19.0.1.0.0 | <a href='https://github.com/chri5bot'><img src='https://github.com/chri5bot.png' width='32' height='32' style='border-radius:50%;' alt='chri5bot'/></a> | Export supplier payments as the CM SHORT bank file (Pichincha, Internacional, BGR)      |
-| [l10n_ec_sri](l10n_ec_sri/)                   | 19.0.1.7.0 | <a href='https://github.com/chri5bot'><img src='https://github.com/chri5bot.png' width='32' height='32' style='border-radius:50%;' alt='chri5bot'/></a> | Electronic invoices, credit and debit notes and withholdings for the SRI (Ecuador)      |
-| [l10n_ec_sri_pos](l10n_ec_sri_pos/)           | 19.0.1.0.0 | <a href='https://github.com/chri5bot'><img src='https://github.com/chri5bot.png' width='32' height='32' style='border-radius:50%;' alt='chri5bot'/></a> | Every point of sale order becomes an electronic invoice signed and sent to the SRI      |
-| [l10n_ec_sri_purchase](l10n_ec_sri_purchase/) | 19.0.1.0.0 | <a href='https://github.com/chri5bot'><img src='https://github.com/chri5bot.png' width='32' height='32' style='border-radius:50%;' alt='chri5bot'/></a> | Import the electronic vouchers received from suppliers as draft vendor bills            |
-| [l10n_ec_sri_stock](l10n_ec_sri_stock/)       | 19.0.1.1.0 | <a href='https://github.com/chri5bot'><img src='https://github.com/chri5bot.png' width='32' height='32' style='border-radius:50%;' alt='chri5bot'/></a> | Electronic dispatch guide (guía de remisión) for the SRI (Ecuador) from delivery orders |
-| [l10n_ec_supercias](l10n_ec_supercias/)       | 19.0.1.0.0 | <a href='https://github.com/chri5bot'><img src='https://github.com/chri5bot.png' width='32' height='32' style='border-radius:50%;' alt='chri5bot'/></a> | Annual ESF and ERI TXT files for the Superintendencia de Compañías portal               |
-
-[//]: # "end addons"
+[//]: # (end addons)
+<!-- prettier-ignore-end -->
 
 ## Install
 
