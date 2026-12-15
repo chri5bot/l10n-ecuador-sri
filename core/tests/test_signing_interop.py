@@ -1,5 +1,6 @@
 """Cross-check our signatures with xmlsec1 (skipped when the CLI is not installed)."""
 
+import re
 import shutil
 import subprocess
 from datetime import datetime
@@ -56,7 +57,8 @@ def test_xmlsec1_accepts_our_signature(name, identity, tmp_path):
     path.write_bytes(signed)
     result = verify(path, ROOTS[name])
     assert result.returncode == 0, result.stderr + result.stdout
-    assert "Verification status: OK" in result.stderr
+    # xmlsec1 1.2 prints "OK", 1.3 prints "Verification status: OK".
+    assert re.search(r"^(Verification status: )?OK$", result.stderr, re.MULTILINE)
 
 
 def test_xmlsec1_rejects_a_tampered_document(identity, tmp_path):
