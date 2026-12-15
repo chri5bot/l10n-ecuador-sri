@@ -1,0 +1,106 @@
+# Adapted from https://github.com/OCA/oca-addons-repo-template
+# Differences with the template:
+# - sri_ec is not on PyPI, so it is installed from core/ before the addons. For the same
+#   reason there is no "unreleased-deps" job.
+# - The log is not checked for errors: several tests provoke failures that are logged.
+# - No test contacts the real SRI: they run against the simulator in sri_ec.fake_sri.
+name: tests
+
+on:
+  pull_request:
+    branches:
+      - "19.0*"
+  push:
+    branches:
+      - "19.0"
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+
+jobs:
+  core:
+    runs-on: ubuntu-22.04
+    name: test sri_ec
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Install uv and xmlsec1
+        run: |
+          pipx install uv
+          sudo apt-get update -qq
+          sudo apt-get install -qq --no-install-recommends xmlsec1
+      - name: Run tests
+        run: scripts/test-core.sh
+  test:
+    runs-on: ubuntu-22.04
+    container: ${{ matrix.container }}
+    name: ${{ matrix.name }}
+    strategy:
+      fail-fast: false
+      matrix:
+        # l10n_ec_sri is tested without the addons that extend it: its tests check the
+        # document types, translations and query counts of the module on its own.
+        include:
+          - container: ghcr.io/oca/oca-ci/py3.10-odoo19.0:latest
+            include: "l10n_ec_sri"
+            name: test l10n_ec_sri with Odoo
+          - container: ghcr.io/oca/oca-ci/py3.10-ocb19.0:latest
+            include: "l10n_ec_sri"
+            name: test l10n_ec_sri with OCB
+          - container: ghcr.io/oca/oca-ci/py3.10-odoo19.0:latest
+            exclude: "l10n_ec_sri"
+            extra: "sale_stock"
+            name: test other addons with Odoo
+          - container: ghcr.io/oca/oca-ci/py3.10-ocb19.0:latest
+            exclude: "l10n_ec_sri"
+            extra: "sale_stock"
+            name: test other addons with OCB
+    services:
+      postgres:
+        image: postgres:13
+        env:
+          POSTGRES_USER: odoo
+          POSTGRES_PASSWORD: odoo
+          POSTGRES_DB: odoo
+        ports:
+          - 5432:5432
+    env:
+      INCLUDE: "${{ matrix.include }}"
+      EXCLUDE: "${{ matrix.exclude }}"
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Install sri_ec
+        # sri_ec needs cryptography>=42, which breaks the older pyOpenSSL and urllib3 that
+        # Odoo pins for this Python version, so they are upgraded together.
+        run: pip install --upgrade pyopenssl "urllib3<2" ./core
+      - name: Install addons and dependencies
+        run: oca_install_addons
+      - name: Check licenses
+        run: manifestoo -d . check-licenses
+      - name: Check development status
+        run: manifestoo -d . check-dev-status --default-dev-status=Beta
+      - name: Initialize test db
+        run: oca_init_test_database
+      - name: Install optional modules the tests integrate with
+        if: ${{ matrix.extra }}
+        run:
+          odoo -d "$PGDATABASE" -i "${{ matrix.extra }}" --http-interface=127.0.0.1
+          --stop-after-init
+      - name: Run tests
+        run: oca_run_tests
+      - name: Coverage
+        run: coverage report --skip-covered --omit="*/tests/*"
+      - name: Upload screenshots from JS tests
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        if: ${{ failure() }}
+        with:
+          name: Screenshots of failed JS tests - ${{ matrix.name }}
+          path: /tmp/odoo_tests/${{ env.PGDATABASE }}
+          if-no-files-found: ignore

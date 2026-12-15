@@ -1,0 +1,2 @@
+# Packages only the tests import. The CI installs them with the addon dependencies.
+pdfminer.six

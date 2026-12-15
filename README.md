@@ -1,5 +1,9 @@
 # Ecuador localization for Odoo: SRI electronic invoicing, Supercias, bank files and payroll
 
+[![Pre-commit Status](https://github.com/chri5bot/l10n-ecuador-sri/actions/workflows/pre-commit.yml/badge.svg?branch=19.0)](https://github.com/chri5bot/l10n-ecuador-sri/actions/workflows/pre-commit.yml?query=branch%3A19.0)
+[![Build Status](https://github.com/chri5bot/l10n-ecuador-sri/actions/workflows/test.yml/badge.svg?branch=19.0)](https://github.com/chri5bot/l10n-ecuador-sri/actions/workflows/test.yml?query=branch%3A19.0)
+[![Open in GitHub Codespaces](https://github.com/codespaces/badge.svg)](https://codespaces.new/chri5bot/l10n-ecuador-sri/tree/19.0)
+
 Odoo Community modules for Ecuador: electronic invoices, credit and debit notes,
 withholdings, purchase settlements and dispatch guides for the SRI; supplier vouchers,
 point of sale, bank payment files, Supercias financial statements and payroll. The SRI
@@ -28,6 +32,18 @@ addon | version | maintainers | summary
 
 [//]: # (end addons)
 <!-- prettier-ignore-end -->
+
+## Try it
+
+[Open the branch in GitHub Codespaces](https://codespaces.new/chri5bot/l10n-ecuador-sri/tree/19.0),
+or in any editor that supports dev containers. The first start takes several minutes: it
+creates a `demo` database with every addon of this branch, an invented company, a
+throwaway signing certificate and the SRI simulator. Then open port 8069 and log in as
+`admin` / `admin`. Invoices you post there go to the simulator, never to the SRI. The
+Odoo log is in `/tmp/odoo.log`; `bash .devcontainer/start.sh` restarts Odoo.
+
+Keep port 8069 private: the password is public. A codespace uses the quota of your own
+GitHub account.
 
 ## Install
 
@@ -80,6 +96,11 @@ scripts/odoo-test.sh l10n_ec_sri      # one addon in Docker, on a fresh database
 
 `scripts/odoo-test.sh` builds `docker/Dockerfile`, installs `l10n_ec` and the module and
 runs its tests. `COVERAGE=1 COVERAGE_MIN=80` adds a coverage gate.
+
+GitHub Actions runs the core tests and the addon tests on each push and pull request,
+against Odoo and OCB, with the [OCA images](https://github.com/OCA/oca-ci) and a
+workflow adapted from the
+[OCA template](https://github.com/OCA/oca-addons-repo-template).
 
 Eight core tests compare the shipped SRI and Supercias tables with the official texts.
 The texts are not in this repository, so those tests are reported as skipped until you
