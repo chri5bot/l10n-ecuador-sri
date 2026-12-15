@@ -4,6 +4,9 @@ services:
     image: ghcr.io/oca/oca-ci/py3.10-odoo19.0:latest
     command: sleep infinity
     init: true
+    # Codespaces forwards the ports in forwardPorts to the host, not to this container.
+    ports:
+      - 127.0.0.1:8069:8069
     depends_on:
       - postgres
     environment:
