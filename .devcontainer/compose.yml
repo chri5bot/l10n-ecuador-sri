@@ -8,9 +8,11 @@ services:
       - postgres
     environment:
       SRI_FAKE_URL: http://127.0.0.1:8090
-      SRI_EC_MASTER_KEY_FILE: /etc/sri-ec-master-key
+      SRI_EC_MASTER_KEY_FILE: /root/.local/share/Odoo/sri-ec-master-key
     volumes:
       - ..:/workspaces/l10n-ecuador-sri
+      # The master key and the filestore must live as long as the database.
+      - odoo-data:/root/.local/share/Odoo
 
   postgres:
     image: postgres:13
@@ -22,4 +24,5 @@ services:
       - postgres-data:/var/lib/postgresql/data
 
 volumes:
+  odoo-data:
   postgres-data:
