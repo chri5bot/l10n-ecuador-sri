@@ -1,0 +1,17 @@
+{
+  "name": "Odoo 16.0 + l10n-ecuador-sri",
+  "dockerComposeFile": "compose.yml",
+  "service": "odoo",
+  "workspaceFolder": "/workspaces/l10n-ecuador-sri",
+  "hostRequirements": {"cpus": 2, "memory": "8gb"},
+  "postCreateCommand": "bash .devcontainer/setup.sh",
+  "postStartCommand": "bash .devcontainer/start.sh",
+  "forwardPorts": [8069],
+  "portsAttributes": {
+    "8069": {"label": "Odoo", "onAutoForward": "notify"},
+    "8090": {"label": "SRI simulator", "onAutoForward": "ignore"}
+  },
+  "customizations": {
+    "vscode": {"extensions": ["ms-python.python", "charliermarsh.ruff"]}
+  }
+}
