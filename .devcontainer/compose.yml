@@ -1,0 +1,25 @@
+# Same image and PostgreSQL version as .github/workflows/test.yml.
+services:
+  odoo:
+    image: ghcr.io/oca/oca-ci/py3.10-odoo16.0:latest
+    command: sleep infinity
+    init: true
+    depends_on:
+      - postgres
+    environment:
+      SRI_FAKE_URL: http://127.0.0.1:8090
+      SRI_EC_MASTER_KEY_FILE: /etc/sri-ec-master-key
+    volumes:
+      - ..:/workspaces/l10n-ecuador-sri
+
+  postgres:
+    image: postgres:12
+    environment:
+      POSTGRES_USER: odoo
+      POSTGRES_PASSWORD: odoo
+      POSTGRES_DB: odoo
+    volumes:
+      - postgres-data:/var/lib/postgresql/data
+
+volumes:
+  postgres-data:
