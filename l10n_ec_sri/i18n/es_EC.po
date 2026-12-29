@@ -2951,6 +2951,12 @@ msgstr "El certificado no tiene archivo o clave."
 
 #. module: l10n_ec_sri
 #. odoo-python
+#: code:addons/l10n_ec_sri/models/account_move.py:0
+msgid "The company has no Provider RUC: this document will be issued without the RUC of the software provider. An SRI manager can set it in Settings, Ecuador SRI section."
+msgstr "La compañía no tiene RUC del proveedor: este documento se emitirá sin el RUC del proveedor del software. Un administrador SRI puede registrarlo en Ajustes, sección SRI Ecuador."
+
+#. module: l10n_ec_sri
+#. odoo-python
 #: code:addons/l10n_ec_sri/tools/builder.py:0
 msgid "The company needs a street address to issue SRI documents."
 msgstr "La compañía necesita una dirección para emitir documentos al SRI."

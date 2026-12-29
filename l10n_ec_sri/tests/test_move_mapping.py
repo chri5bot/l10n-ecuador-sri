@@ -11,6 +11,19 @@ class TestMoveMapping(SriFlowCommon):
     def core(self, move):
         return move._l10n_ec_sri_core_document()
 
+    def test_draft_warns_when_the_company_has_no_provider_ruc(self):
+        alert = "l10n_ec_sri_provider_ruc"
+        move = self.make_invoice(post=False)
+        self.assertNotIn(alert, move._get_alerts())
+        self.company.l10n_ec_sri_provider_ruc = False
+        self.assertEqual(move._get_alerts()[alert]["level"], "warning")
+        self.journal.l10n_ec_sri_enabled = False
+        self.assertNotIn(alert, move._get_alerts())
+        self.journal.l10n_ec_sri_enabled = True
+        move.action_post()  # a warning, never a block
+        self.assertTrue(move.l10n_ec_sri_document_id)
+        self.assertNotIn(alert, move._get_alerts())
+
     def test_invoice_issuer_buyer_and_lines(self):
         move = self.make_invoice(
             lines=[

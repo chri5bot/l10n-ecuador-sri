@@ -33,6 +33,11 @@ class TestDispatchFlow(DispatchCommon):
         self.assertIn("cliente@example.com", mail.email_to + mail.recipient_ids.email)
         self.assertIn("001-005-000000001", mail.subject)
 
+    def test_email_uses_the_module_template_when_the_company_has_none(self):
+        self.company.l10n_ec_sri_dispatch_email_template_id = False
+        picking = self.make_guide()
+        self.assertTrue(self.process(picking.l10n_ec_sri_document_id).email_sent)
+
     def test_email_can_be_disabled(self):
         self.company.l10n_ec_sri_send_email = False
         picking = self.make_guide()
