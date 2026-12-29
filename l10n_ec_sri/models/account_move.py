@@ -253,7 +253,28 @@ class AccountMove(models.Model):
     def _l10n_ec_sri_email_template(self):
         """The mail template of the authorized-document email."""
         self.ensure_one()
-        return self.company_id.sudo().l10n_ec_sri_email_template_id
+        # The field is empty on companies created before the module was installed: its
+        # default ran before the template was loaded.
+        return self.company_id.sudo().l10n_ec_sri_email_template_id or self.env.ref(
+            "l10n_ec_sri.mail_template_authorized", raise_if_not_found=False
+        )
+
+    def _get_alerts(self):
+        alerts = super()._get_alerts()
+        if (
+            self.state == "draft"
+            and self._l10n_ec_sri_applies()
+            and not self.company_id.sudo().l10n_ec_sri_provider_ruc
+        ):
+            alerts["l10n_ec_sri_provider_ruc"] = {
+                "level": "warning",
+                "message": self.env._(
+                    "The company has no Provider RUC: this document will be issued "
+                    "without the RUC of the software provider. An SRI manager can set "
+                    "it in Settings, Ecuador SRI section."
+                ),
+            }
+        return alerts
 
     # --- posting -------------------------------------------------------------------
 

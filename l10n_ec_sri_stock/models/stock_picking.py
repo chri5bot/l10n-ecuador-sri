@@ -247,7 +247,14 @@ class StockPicking(models.Model):
 
     def _l10n_ec_sri_email_template(self):
         self.ensure_one()
-        return self.company_id.sudo().l10n_ec_sri_dispatch_email_template_id
+        # Empty on companies created before the module was installed, as on invoices.
+        return (
+            self.company_id.sudo().l10n_ec_sri_dispatch_email_template_id
+            or self.env.ref(
+                "l10n_ec_sri_stock.mail_template_dispatch_authorized",
+                raise_if_not_found=False,
+            )
+        )
 
     def _l10n_ec_sri_ride_values(self):
         """Same RIDE data as an invoice: read from the signed XML, never from the live

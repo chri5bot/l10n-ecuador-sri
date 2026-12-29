@@ -54,6 +54,18 @@ class TestSriFlow(SriFlowCommon):
         self.assertEqual(len(mail.attachment_ids), 2)
         self.assertIn("cliente@example.com", mail.email_to + mail.recipient_ids.email)
 
+    def test_email_uses_the_module_template_when_the_company_has_none(self):
+        # Companies created before the module was installed have an empty field.
+        self.company.l10n_ec_sri_email_template_id = False
+        move = self.make_invoice()
+        self.process(move.l10n_ec_sri_document_id)
+        self.assertTrue(move.l10n_ec_sri_document_id.email_sent)
+        self.assertTrue(
+            self.env["mail.mail"].search(
+                [("model", "=", "account.move"), ("res_id", "=", move.id)]
+            )
+        )
+
     def test_email_can_be_disabled(self):
         self.company.l10n_ec_sri_send_email = False
         move = self.make_invoice()
@@ -264,6 +276,7 @@ class TestSriFlow(SriFlowCommon):
         )
         self.env["l10n_ec.sri.document"]._cron_process_documents()
         self.assertTrue(doc.needs_review)
+        self.assertEqual(len(self._warnings(move)), 1)
         note_domain = [
             ("model", "=", "account.move"),
             ("res_id", "=", move.id),
@@ -276,6 +289,7 @@ class TestSriFlow(SriFlowCommon):
         self.assertEqual(doc.attempts, attempts_before + 1)
         self.assertEqual(doc.state, "authorized")
         self.assertFalse(doc.needs_review)
+        self.assertFalse(self._warnings(move))
         self.assertEqual(doc.access_key, key)
         self.assertEqual(
             self.env["mail.message"].search_count(note_domain), notes_before
@@ -310,6 +324,44 @@ class TestSriFlow(SriFlowCommon):
         self.process(doc)
         self.assertEqual(doc.state, "error_transient")
         self.assertEqual(doc.attempts, 0)
+
+    def _warnings(self, move):
+        return move.activity_search(["mail.mail_activity_data_warning"])
+
+    def test_retry_closes_the_warning_activity(self):
+        move = self.make_invoice()
+        doc = move.l10n_ec_sri_document_id
+        own = move.activity_schedule(
+            "mail.mail_activity_data_warning", summary="Call the customer"
+        )
+        own.automated = False
+        self.fake.set_scenario(doc.access_key, "returned_35", times=1)
+        self.process(doc)
+        self.assertEqual(doc.state, "rejected")
+        self.assertEqual(len(self._warnings(move)), 1)
+        move.action_l10n_ec_sri_retry()
+        self.assertEqual(doc.state, "authorized")
+        self.assertFalse(self._warnings(move))
+        self.assertTrue(own.exists(), "activities added by a user are kept")
+
+    def test_posting_a_fixed_document_closes_the_warning_activity(self):
+        move = self.make_invoice()
+        doc = move.l10n_ec_sri_document_id
+        self.fake.set_scenario(doc.access_key, "returned_35", times=1)
+        self.process(doc)
+        move.button_draft()
+        move.action_post()
+        self.assertEqual(doc.state, "signed")
+        self.assertFalse(self._warnings(move))
+
+    def test_a_second_rejection_warns_again(self):
+        move = self.make_invoice()
+        doc = move.l10n_ec_sri_document_id
+        self.fake.set_scenario(doc.access_key, "returned_35")
+        self.process(doc)
+        move.action_l10n_ec_sri_retry()
+        self.assertEqual(doc.state, "rejected")
+        self.assertEqual(len(self._warnings(move)), 1)
 
     # -- protections -----------------------------------------------------------------
 

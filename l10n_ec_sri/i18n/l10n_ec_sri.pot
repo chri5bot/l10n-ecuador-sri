@@ -2925,6 +2925,12 @@ msgstr ""
 
 #. module: l10n_ec_sri
 #. odoo-python
+#: code:addons/l10n_ec_sri/models/account_move.py:0
+msgid "The company has no Provider RUC: this document will be issued without the RUC of the software provider. An SRI manager can set it in Settings, Ecuador SRI section."
+msgstr ""
+
+#. module: l10n_ec_sri
+#. odoo-python
 #: code:addons/l10n_ec_sri/tools/builder.py:0
 msgid "The company needs a street address to issue SRI documents."
 msgstr ""

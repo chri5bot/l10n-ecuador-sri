@@ -381,6 +381,14 @@ class SriDocument(models.Model):
                 "needs_review": False,
             }
         )
+        self._close_attention()
+
+    def _close_attention(self):
+        """The problem behind the ``_flag_attention`` activity is solved or retried."""
+        for document in self:
+            document._source().sudo().activity_unlink(
+                ["mail.mail_activity_data_warning"]
+            )
 
     # --- SRI client ----------------------------------------------------------------
 
@@ -635,6 +643,7 @@ class SriDocument(models.Model):
                 "needs_review": False,
             }
         )
+        self._close_attention()
         attachment = (
             self.env["ir.attachment"]
             .sudo()
